@@ -175,16 +175,8 @@
       <div class="order" id="o-id"></div>
       <dl class="sum" id="o-sum"></dl>
       <div id="o-pay">
-        <p class="hint" style="margin-bottom:.9rem">Guarde este número. Le llevamos al pago seguro de Stripe en <b id="o-count">6</b> s.</p>
+        <p class="hint" style="margin-bottom:.9rem" id="o-why">Guarde este número. Le llevamos al pago seguro de Stripe en <b id="o-count">6</b> s.</p>
         <a class="btn btn-primary" id="o-link" href="#" style="width:100%">Ir al pago con tarjeta</a>
-      </div>
-      <div id="o-dm" hidden>
-        <p class="hint" style="margin-bottom:.9rem" id="o-dm-why">Envíenos este mensaje por Instagram y le respondemos con el link de pago. Guarde su número de pedido.</p>
-        <textarea class="msg" id="o-msg" readonly></textarea>
-        <div class="go" style="margin-top:.8rem">
-          <a class="btn btn-primary" id="o-ig" href="https://ig.me/m/bkbfanssv" target="_blank" rel="noopener">Enviar por Instagram</a>
-          <button class="btn btn-ghost" id="o-copy" type="button">Copiar el mensaje</button>
-        </div>
       </div>
     </section>
   </div>
@@ -199,7 +191,6 @@
 
 <script>
   // Pendiente (Nelson): pegar los Payment Links de Stripe (cuenta Hypersolve Technologies FZCO). Ver STRIPE-SETUP.md.
-  // Mientras estén vacíos, el pedido se envía por DM de Instagram.
   var STRIPE_MENSUAL = "";    // p. ej. "https://buy.stripe.com/xxxx"
   var STRIPE_TEMPORADA = "";
   var STRIPE_PASADA = "";
@@ -242,7 +233,7 @@
     $('load-msg').textContent = 'Cargando rosters…'; $('load-msg').hidden = false;
     fetch('assets/rosters/' + s + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (d) { rosters[s] = d; if ($('season').value === s) fillCats(); })
-      .catch(function () { $('load-msg').textContent = 'No se pudo cargar el roster. Recargue la página o escríbanos por Instagram.'; });
+      .catch(function () { $('load-msg').textContent = 'No se pudo cargar el roster. Recargue la página.'; });
   }
 
   function resetFrom(level) {
@@ -351,25 +342,13 @@
     });
     $('f').hidden = true; $('done').hidden = false; window.scrollTo(0, 0);
     var link = PLANS[p].link;
-    if (link && !isManual) {
-      var url = link + (link.indexOf('?') < 0 ? '?' : '&') + 'client_reference_id=' + encodeURIComponent(id) +
-                '&prefilled_email=' + encodeURIComponent($('email').value.trim());
-      $('o-link').href = url; $('o-pay').hidden = false; $('o-dm').hidden = true;
-      var n = 6, t = setInterval(function () { n--; $('o-count').textContent = n; if (n <= 0) { clearInterval(t); location.href = url; } }, 1000);
-    } else {
-      var msg = 'Hola, quiero hacer el pedido ' + id + '.\nPlan: ' + o.plan + '\nTemporada: ' + o.season + '\nCategoría: ' + o.cat +
-                '\nEquipo: ' + o.team + '\nDorsal: #' + o.bib + '\nCódigo del jugador/a: ' + o.code;
-      $('o-pay').hidden = true; $('o-dm').hidden = false; $('o-msg').value = msg;
-      if (isManual) $('o-dm-why').textContent = 'Envíenos este mensaje por Instagram. Verificamos a su jugador/a y sus partidos con video, y después le mandamos el link de pago. Guarde su número de pedido.';
-      $('o-ig').href = 'https://ig.me/m/bkbfanssv?text=' + encodeURIComponent(msg);
-    }
+    var url = link + (link.indexOf('?') < 0 ? '?' : '&') + 'client_reference_id=' + encodeURIComponent(id) +
+              '&prefilled_email=' + encodeURIComponent($('email').value.trim());
+    $('o-link').href = url;
+    if (isManual) $('o-why').innerHTML = 'Guarde este número. Antes de entregar verificamos a su jugador/a y sus partidos con video; si no tiene ninguno, le devolvemos el pago completo. Le llevamos al pago seguro de Stripe en <b id="o-count">6</b> s.';
+    var n = 6, t = setInterval(function () { n--; $('o-count').textContent = n; if (n <= 0) { clearInterval(t); location.href = url; } }, 1000);
   }
 
-  $('o-copy').addEventListener('click', function () {
-    var m = $('o-msg'); m.select();
-    (navigator.clipboard ? navigator.clipboard.writeText(m.value) : Promise.reject()).then(function () { $('o-copy').textContent = 'Copiado'; })
-      .catch(function () { try { document.execCommand('copy'); $('o-copy').textContent = 'Copiado'; } catch (err) {} });
-  });
   document.querySelectorAll('input[name=plan]').forEach(function (r) { r.addEventListener('change', function () { fillSeason(); update(); }); });
   $('past').addEventListener('change', function () { fillSeason(); update(); });
   $('season').addEventListener('change', function () { $('past').value = $('season').value; loadSeason(); update(); });
@@ -388,7 +367,7 @@
     if (PLANS[qp]) document.querySelector('input[name=plan][value=' + qp + ']').checked = true;
     if (qs && pastSeasons().some(function (s) { return s.season === qs; })) $('past').value = qs;
     fillSeason(); update();
-  }).catch(function () { $('load-msg').textContent = 'No se pudo cargar el roster. Recargue la página o escríbanos por Instagram.'; });
+  }).catch(function () { $('load-msg').textContent = 'No se pudo cargar el roster. Recargue la página.'; });
   update();
 </script>
 </body>

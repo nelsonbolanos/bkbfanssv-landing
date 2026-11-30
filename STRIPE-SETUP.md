@@ -2,7 +2,7 @@
 
 `pedido.html` arma un número de pedido `BKB-XXXXXX` y redirige a
 `<payment link>?client_reference_id=BKB-XXXXXX&prefilled_email=<correo del responsable>`.
-Mientras las constantes estén vacías, el pedido se manda por DM de Instagram.
+Todo el pedido termina en Stripe: sin estas constantes el botón de pago no funciona, así que el sitio no se publica hasta tenerlas.
 
 ## 1. Productos y precios (Dashboard → Catálogo de productos → Añadir producto)
 
