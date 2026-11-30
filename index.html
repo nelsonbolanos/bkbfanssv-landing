@@ -3,255 +3,470 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BKB Fans SV — Baloncesto Salvadoreño</title>
-  <meta name="description" content="Estadísticas en tiempo real, análisis con inteligencia artificial y cobertura completa del baloncesto salvadoreño." />
-  <meta property="og:title" content="BKB Fans SV" />
-  <meta property="og:description" content="Estadísticas e IA para el baloncesto salvadoreño." />
-  <meta property="og:image" content="https://bkbfanssv.info/og.png" />
-  <meta property="og:url" content="https://bkbfanssv.info" />
+  <title>bkbfanssv · Highlights de su jugador/a cada mes · $20/mes</title>
+  <meta name="description" content="Paquete mensual de highlights para niñas y niños que juegan en las ligas FESABAL: jugadas con zoom, estadísticas oficiales, link del partido completo y corte para reclutadores. $20 al mes." />
+  <meta name="theme-color" content="#0b1020" />
+  <link rel="canonical" href="https://bkbfanssv.info/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="bkbfanssv" />
+  <meta property="og:title" content="Los highlights de su jugador/a, cada mes · bkbfanssv" />
+  <meta property="og:description" content="Jugadas con zoom, estadísticas oficiales de FESABAL y el link del partido completo. Para la familia, el club y el camino a una beca. $20/mes." />
+  <meta property="og:image" content="https://bkbfanssv.info/assets/img/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://bkbfanssv.info/" />
+  <meta property="og:locale" content="es_SV" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <meta name="twitter:title" content="Los highlights de su jugador/a, cada mes · bkbfanssv" />
+  <meta name="twitter:description" content="Jugadas con zoom, estadísticas oficiales y link del partido completo. $20/mes." />
+  <meta name="twitter:image" content="https://bkbfanssv.info/assets/img/og.png" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%2335d0ff' stroke-width='5'/%3E%3Cpath d='M14 32h36M32 14v36' stroke='%2335d0ff' stroke-width='4'/%3E%3C/svg%3E" />
+  <link rel="preload" href="assets/fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
   <style>
+    @font-face { font-family: 'Big Shoulders'; font-weight: 900; font-display: swap; src: url(assets/fonts/big-shoulders-display-latin-900-normal.woff2) format('woff2'); }
+    @font-face { font-family: 'Archivo'; font-weight: 400; font-display: swap; src: url(assets/fonts/archivo-latin-400-normal.woff2) format('woff2'); }
+    @font-face { font-family: 'Archivo'; font-weight: 700; font-display: swap; src: url(assets/fonts/archivo-latin-700-normal.woff2) format('woff2'); }
+
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
     :root {
-      --bg:       #0a0d12;
-      --surface:  #12161e;
-      --border:   #1e2433;
-      --orange:   #f97316;
-      --orange-d: #ea6c0e;
-      --text:     #f1f5f9;
-      --muted:    #94a3b8;
+      --bg: #0b1020; --panel: #131b33; --panel2: #1d2748; --line: #263156;
+      --ink: #f4f1ea; --muted: #8f9bb8;
+      --cyan: #35d0ff; --gold: #ffc94a; --pink: #ff5a8a;
+      --head: 'Big Shoulders', 'Archivo Narrow', Impact, sans-serif;
+      --body: 'Archivo', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      --w: 1080px; --pad: 1.25rem;
     }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { font-family: var(--body); background: var(--bg); color: var(--ink); line-height: 1.55; overflow-x: hidden; }
+    body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background: radial-gradient(60% 40% at 15% 0%, rgba(53,208,255,.14), transparent 70%),
+                  radial-gradient(50% 40% at 100% 20%, rgba(255,201,74,.10), transparent 70%); }
+    img { max-width: 100%; display: block; }
+    [hidden] { display: none !important; }
+    a { color: var(--cyan); }
+    h1, h2, h3, .num { font-family: var(--head); font-weight: 900; letter-spacing: .01em; line-height: .95; text-transform: uppercase; }
+    h2 { font-size: clamp(2rem, 6vw, 3rem); margin-bottom: .5rem; }
+    .lead { color: var(--muted); font-size: 1.05rem; max-width: 60ch; }
+    .wrap { width: min(100% - 2 * var(--pad), var(--w)); margin-inline: auto; }
+    section { padding: 3.25rem 0; }
+    .kicker { display: inline-flex; align-items: center; gap: .5rem; color: var(--gold); font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin-bottom: .75rem; }
+    .kicker::before { content: ''; width: 18px; height: 3px; background: var(--gold); border-radius: 2px; }
 
-    html { scroll-behavior: smooth; }
+    /* nav */
+    .nav { position: sticky; top: 0; z-index: 10; background: rgba(11,16,32,.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 58px; }
+    .brand { font-family: var(--head); font-size: 1.6rem; text-decoration: none; color: var(--ink); letter-spacing: .01em; }
+    .brand b { color: var(--cyan); font-weight: 900; }
+    .nav ul { display: none; list-style: none; gap: 1.5rem; }
+    .nav ul a { color: var(--muted); text-decoration: none; font-size: .9rem; font-weight: 700; }
+    .nav ul a:hover { color: var(--ink); }
 
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100dvh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 2rem 1.25rem;
-      overflow-x: hidden;
-    }
+    /* buttons */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .95rem 1.4rem; border-radius: .8rem; font-weight: 700; font-size: 1rem; text-decoration: none; border: 0; cursor: pointer; transition: transform .1s, filter .15s; font-family: var(--body); }
+    .btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn-primary { background: var(--pink); color: #fff; box-shadow: 0 10px 30px rgba(255,90,138,.3); }
+    .btn-ghost { background: rgba(255,255,255,.06); color: var(--ink); border: 1px solid var(--line); }
+    .btn-sm { padding: .6rem 1rem; font-size: .9rem; }
+    .btn svg { width: 20px; height: 20px; fill: currentColor; flex-shrink: 0; }
 
-    /* Subtle background glow */
-    body::before {
-      content: '';
-      position: fixed;
-      top: -20%;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 600px;
-      height: 600px;
-      background: radial-gradient(circle, rgba(249,115,22,.12) 0%, transparent 70%);
-      pointer-events: none;
-      z-index: 0;
-    }
+    /* hero */
+    .hero { padding: 2.5rem 0 3rem; }
+    .hero .wrap { display: grid; gap: 2.25rem; align-items: center; }
+    .hero h1 { font-size: clamp(2.9rem, 12vw, 5.2rem); }
+    .hero h1 em { font-style: normal; color: var(--cyan); }
+    .hero .lead { margin: 1rem 0 1.5rem; font-size: 1.1rem; }
+    .hero .cta { display: flex; flex-wrap: wrap; gap: .75rem; }
+    .hero .note { margin-top: 1rem; color: var(--muted); font-size: .85rem; }
+    .pills { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.25rem; }
+    .pill { font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: .35rem .7rem; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); background: rgba(255,255,255,.03); }
 
-    .card {
-      position: relative;
-      z-index: 1;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 1.5rem;
-      padding: 3rem 2.5rem;
-      max-width: 520px;
-      width: 100%;
-      text-align: center;
-      box-shadow: 0 0 0 1px rgba(249,115,22,.06), 0 24px 64px rgba(0,0,0,.5);
-    }
+    /* phone mockup (CSS; the only photo is a blurred court band) */
+    .phone-wrap { display: flex; justify-content: center; }
+    .phone { width: min(300px, 78vw); aspect-ratio: 9 / 17; border-radius: 2.2rem; background: #000; padding: 10px; box-shadow: 0 30px 80px rgba(0,0,0,.6), 0 0 0 1px #2a3356, inset 0 0 0 2px #0f1426; position: relative; }
+    .screen { width: 100%; height: 100%; border-radius: 1.7rem; overflow: hidden; background: #0d1226; display: flex; flex-direction: column; font-size: 10px; }
+    .screen .top { display: flex; justify-content: space-between; align-items: center; padding: 9% 7% 0; font-weight: 700; }
+    .screen .top .lg { display: flex; align-items: center; gap: 4px; font-size: 1.15em; }
+    .screen .top .lg i { width: 7px; height: 7px; border-radius: 50%; background: var(--pink); display: inline-block; }
+    .screen .top span { color: var(--muted); font-size: .72em; letter-spacing: .12em; }
+    .screen .play { padding: 11% 7% 6%; }
+    .screen .play small { display: block; color: var(--muted); letter-spacing: .14em; font-weight: 700; font-size: .8em; }
+    .screen .play b { font-family: var(--head); font-size: 3.3em; color: var(--pink); line-height: 1; letter-spacing: .02em; }
+    .screen .court { position: relative; border-top: 2px solid var(--pink); border-bottom: 2px solid var(--pink); }
+    .screen .court img { width: 100%; aspect-ratio: 9/5; object-fit: cover; }
+    .screen .court .tag { position: absolute; left: 6%; top: 6%; background: rgba(0,0,0,.65); color: #fff; font-weight: 700; padding: 2px 6px; border-radius: 4px; font-size: .85em; letter-spacing: .08em; }
+    .screen .card { padding: 8% 7%; display: flex; flex-direction: column; gap: 6px; }
+    .screen .card .who { display: flex; align-items: center; gap: 8px; }
+    .screen .card .who i { width: 26px; height: 26px; border-radius: 50%; background: #fff; display: inline-block; flex-shrink: 0; position: relative; }
+    .screen .card .who i::after { content: ''; position: absolute; inset: 7px; border-radius: 50%; background: var(--panel2); }
+    .screen .card .who b { font-family: var(--head); font-size: 2em; line-height: 1; letter-spacing: .02em; }
+    .screen .card .who small { display: block; color: var(--muted); letter-spacing: .1em; font-weight: 700; font-size: .75em; }
+    .screen .chips { display: flex; gap: 6px; margin-top: 4px; }
+    .screen .chips span { background: var(--panel2); padding: 4px 8px; border-radius: 5px; font-weight: 700; }
+    .screen .chips span em { font-style: normal; color: var(--pink); }
+    .phone-wrap figcaption { display: none; }
 
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: .4rem;
-      background: rgba(249,115,22,.12);
-      border: 1px solid rgba(249,115,22,.25);
-      color: var(--orange);
-      font-size: .72rem;
-      font-weight: 600;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      padding: .3rem .8rem;
-      border-radius: 999px;
-      margin-bottom: 1.75rem;
-    }
+    /* grids & cards */
+    .grid { display: grid; gap: 1rem; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 1.1rem; padding: 1.35rem; }
+    .card h3 { font-size: 1.5rem; margin: .6rem 0 .35rem; }
+    .card p { color: var(--muted); font-size: .95rem; }
+    .ico { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-size: 1.3rem; background: rgba(53,208,255,.12); border: 1px solid rgba(53,208,255,.25); }
+    .ico.g { background: rgba(255,201,74,.12); border-color: rgba(255,201,74,.3); }
+    .ico.p { background: rgba(255,90,138,.12); border-color: rgba(255,90,138,.3); }
 
-    .ball {
-      font-size: 1rem;
-      line-height: 1;
-    }
+    /* includes */
+    .check { list-style: none; display: grid; gap: .7rem; }
+    .check li { display: flex; gap: .75rem; align-items: flex-start; }
+    .check li::before { content: '✓'; flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: rgba(53,208,255,.15); color: var(--cyan); font-weight: 700; font-size: .85rem; margin-top: .1rem; }
+    .check li.no::before { content: '–'; background: rgba(255,255,255,.06); color: var(--muted); }
+    .check b { display: block; }
+    .check span { color: var(--muted); font-size: .92rem; }
+    .two { display: grid; gap: 1.5rem; }
 
-    h1 {
-      font-size: clamp(2rem, 6vw, 2.75rem);
-      font-weight: 900;
-      letter-spacing: -.03em;
-      line-height: 1.1;
-      margin-bottom: .75rem;
-    }
+    /* example */
+    .example { display: grid; gap: 1.25rem; }
+    .ficha { background: linear-gradient(180deg, #0f1731, #0b1020); border: 1px solid var(--line); border-radius: 1.1rem; padding: 1.25rem; position: relative; overflow: hidden; }
+    .ficha .lbl { display: inline-block; background: var(--gold); color: #1a1300; font-weight: 700; font-size: .7rem; letter-spacing: .1em; padding: .25rem .7rem; border-radius: 999px; text-transform: uppercase; }
+    .ficha .name { font-family: var(--head); text-transform: uppercase; font-size: 2.6rem; line-height: .95; margin: .75rem 0 .25rem; }
+    .ficha .name span { color: var(--muted); font-family: var(--body); font-weight: 700; font-size: .85rem; letter-spacing: .1em; display: block; margin-top: .4rem; }
+    .ficha .avatar { position: absolute; right: 1rem; top: 1rem; width: 84px; height: 110px; border-radius: 12px; background: linear-gradient(180deg, #2a3560, #1a2240); border: 1px dashed var(--line); display: grid; place-items: center; color: var(--muted); font-size: .62rem; text-align: center; padding: .4rem; line-height: 1.25; }
+    .stats4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; margin: 1rem 0; }
+    .stats4 div { background: var(--panel); border-radius: .7rem; padding: .6rem .3rem; text-align: center; border-top: 3px solid var(--cyan); }
+    .stats4 div:nth-child(2) { border-color: var(--gold); } .stats4 div:nth-child(3) { border-color: var(--pink); } .stats4 div:nth-child(4) { border-color: var(--ink); }
+    .stats4 .num { font-size: 2rem; }
+    .stats4 small { color: var(--muted); font-size: .65rem; letter-spacing: .1em; font-weight: 700; }
+    .rows { font-size: .88rem; }
+    .rows div { display: flex; justify-content: space-between; padding: .4rem 0; border-top: 1px solid var(--line); }
+    .rows span:first-child { color: var(--muted); }
+    .rows span:last-child { font-family: var(--head); font-size: 1.15rem; }
+    .ficha .src { color: var(--muted); font-size: .72rem; margin-top: .75rem; text-align: center; }
+    .legal-note { color: var(--muted); font-size: .85rem; border-left: 3px solid var(--gold); padding-left: .75rem; }
 
-    h1 span {
-      background: linear-gradient(135deg, var(--orange) 0%, #fb923c 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
+    /* steps */
+    .steps { counter-reset: s; display: grid; gap: 1rem; }
+    .step { display: grid; grid-template-columns: 52px 1fr; gap: 1rem; align-items: start; }
+    .step::before { counter-increment: s; content: counter(s); font-family: var(--head); font-size: 2rem; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: var(--panel2); color: var(--gold); border: 1px solid var(--line); }
+    .step h3 { font-size: 1.4rem; margin-bottom: .2rem; }
+    .step p { color: var(--muted); font-size: .95rem; }
 
-    .subtitle {
-      color: var(--muted);
-      font-size: 1rem;
-      line-height: 1.65;
-      margin-bottom: 2.25rem;
-      max-width: 400px;
-      margin-inline: auto;
-    }
+    /* price */
+    .price { background: linear-gradient(160deg, #141d3a, #0f1631); border: 1px solid var(--line); border-radius: 1.4rem; padding: 1.75rem 1.5rem; position: relative; overflow: hidden; }
+    .price::after { content: ''; position: absolute; width: 260px; height: 260px; right: -90px; top: -90px; border-radius: 50%; background: radial-gradient(circle, rgba(255,90,138,.25), transparent 70%); pointer-events: none; }
+    .price .amt { display: flex; align-items: baseline; gap: .35rem; margin: .5rem 0 .25rem; }
+    .price .amt .num { font-size: 4.5rem; color: var(--ink); }
+    .price .amt span { color: var(--muted); font-weight: 700; }
+    .price ul { list-style: none; display: grid; gap: .45rem; margin: 1.25rem 0; color: var(--ink); font-size: .95rem; }
+    .price li::before { content: '•'; color: var(--pink); margin-right: .5rem; }
+    .price .cta { display: grid; gap: .6rem; }
+    .price .fine { color: var(--muted); font-size: .8rem; margin-top: 1rem; }
+    .alt { display: grid; gap: .6rem; }
+    .alt .btn { width: 100%; }
 
-    .features {
-      display: flex;
-      flex-direction: column;
-      gap: .75rem;
-      margin-bottom: 2.5rem;
-      text-align: left;
-    }
+    /* faq */
+    .faq details { border-top: 1px solid var(--line); }
+    .faq details:last-child { border-bottom: 1px solid var(--line); }
+    .faq summary { cursor: pointer; list-style: none; padding: 1rem 2rem 1rem 0; font-weight: 700; position: relative; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: '+'; position: absolute; right: 0; top: .85rem; font-family: var(--head); font-size: 1.6rem; color: var(--cyan); }
+    .faq details[open] summary::after { content: '–'; }
+    .faq p { color: var(--muted); padding: 0 0 1rem; font-size: .95rem; }
 
-    .feature {
-      display: flex;
-      align-items: flex-start;
-      gap: .75rem;
-      background: rgba(255,255,255,.03);
-      border: 1px solid var(--border);
-      border-radius: .75rem;
-      padding: .875rem 1rem;
-    }
+    /* coverage */
+    .cov { display: grid; gap: .75rem; grid-template-columns: repeat(2, 1fr); }
+    .cov > div { background: var(--panel); border: 1px solid var(--line); border-radius: .9rem; padding: .9rem; }
+    .cov .num { font-size: 2.2rem; color: var(--cyan); }
+    .cov small { color: var(--muted); font-size: .8rem; }
 
-    .feature-icon {
-      font-size: 1.25rem;
-      line-height: 1;
-      flex-shrink: 0;
-      margin-top: .05rem;
-    }
+    /* soon */
+    .soon .card { opacity: .9; }
+    .soon .tag { font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
 
-    .feature-text strong {
-      display: block;
-      font-size: .9rem;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: .15rem;
-    }
+    footer { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; color: var(--muted); font-size: .85rem; }
+    footer .wrap { display: grid; gap: .75rem; }
+    footer a { color: var(--muted); }
 
-    .feature-text span {
-      font-size: .8rem;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    .cta {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: .6rem;
-      background: var(--orange);
-      color: #fff;
-      font-weight: 700;
-      font-size: .95rem;
-      text-decoration: none;
-      padding: .875rem 2rem;
-      border-radius: .75rem;
-      width: 100%;
-      transition: background .15s, transform .1s;
-    }
-
-    .cta:hover { background: var(--orange-d); transform: translateY(-1px); }
-    .cta:active { transform: translateY(0); }
-
-    .cta-icon {
-      width: 20px;
-      height: 20px;
-      fill: #fff;
-      flex-shrink: 0;
-    }
-
-    .footer {
-      position: relative;
-      z-index: 1;
-      margin-top: 1.75rem;
-      color: var(--muted);
-      font-size: .78rem;
-      text-align: center;
-    }
-
-    .footer a {
-      color: var(--muted);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(148,163,184,.3);
-      transition: color .15s;
-    }
-
-    .footer a:hover { color: var(--text); }
-
-    @media (max-width: 480px) {
-      .card { padding: 2rem 1.25rem; }
+    @media (min-width: 720px) {
+      .nav ul { display: flex; }
+      .hero .wrap { grid-template-columns: 1.15fr .85fr; }
+      .grid.c3 { grid-template-columns: repeat(3, 1fr); }
+      .two { grid-template-columns: 1fr 1fr; }
+      .example { grid-template-columns: 1fr 1fr; align-items: start; }
+      .steps { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+      .price-wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 1.5rem; align-items: start; }
+      .cov { grid-template-columns: repeat(4, 1fr); }
+      footer .wrap { grid-template-columns: 1fr auto; align-items: center; }
+      section { padding: 4.5rem 0; }
     }
   </style>
 </head>
 <body>
 
-  <div class="card">
-    <div class="badge">
-      <span class="ball">🏀</span>
-      El Salvador
-    </div>
-
-    <h1>Baloncesto<br>salvadoreño,<br><span>con IA.</span></h1>
-
-    <p class="subtitle">
-      Estadísticas en tiempo real de todas las ligas FESABAL, analizadas por inteligencia artificial.
-    </p>
-
-    <div class="features">
-      <div class="feature">
-        <span class="feature-icon">📊</span>
-        <div class="feature-text">
-          <strong>Estadísticas completas</strong>
-          <span>Puntos, rebotes, asistencias, PIR y métricas avanzadas de cada partido.</span>
-        </div>
-      </div>
-      <div class="feature">
-        <span class="feature-icon">🤖</span>
-        <div class="feature-text">
-          <strong>Asistente con IA</strong>
-          <span>Consulta cualquier dato de temporada — jugadores, equipos o ligas — en lenguaje natural.</span>
-        </div>
-      </div>
-      <div class="feature">
-        <span class="feature-icon">🏆</span>
-        <div class="feature-text">
-          <strong>10 ligas activas</strong>
-          <span>Liga Mayor, U14, U16, U18 y U21 — rama femenina y masculina.</span>
-        </div>
-      </div>
-    </div>
-
-    <a class="cta" href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener noreferrer">
-      <!-- Instagram icon -->
-      <svg class="cta-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-      </svg>
-      Síguenos en Instagram
-    </a>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#"><b>bkb</b>fanssv</a>
+    <ul>
+      <li><a href="#incluye">Qué incluye</a></li>
+      <li><a href="#como">Cómo funciona</a></li>
+      <li><a href="#precio">Precio</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm" href="#precio">$20/mes</a>
   </div>
+</nav>
 
-  <footer class="footer">
-    &copy; 2026 BKB Fans SV &nbsp;·&nbsp;
-    <a href="https://fesabal.org" target="_blank" rel="noopener">FESABAL</a>
-  </footer>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Ligas FESABAL · U14 · U16 · U18 · U21</div>
+      <h1>Los highlights de <em>su hijo o hija</em>, cada mes.</h1>
+      <p class="lead">Las mejores jugadas de cada partido con zoom y rótulo, las estadísticas oficiales y el link del partido completo. Para la familia, para el club y para el camino a una beca deportiva.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#precio">Quiero el paquete · $20/mes</a>
+        <a class="btn btn-ghost" href="#ejemplo">Ver un ejemplo</a>
+      </div>
+      <div class="pills">
+        <span class="pill">Reel 9:16 para Instagram</span>
+        <span class="pill">Corte 16:9 para reclutadores</span>
+        <span class="pill">Stats del PBP oficial</span>
+        <span class="pill">Entrega en 72 h</span>
+      </div>
+      <p class="note">Sin contratos largos. Cancela cuando quiera. Si un mes no hay partidos con video, no se cobra.</p>
+    </div>
 
+    <figure class="phone-wrap" aria-label="Ejemplo de reel de highlights (anonimizado)">
+      <div class="phone"><div class="screen">
+        <div class="top"><div class="lg"><i></i>bkbfanssv</div><span>SCOUTING · U16</span></div>
+        <div class="play"><small>JUGADA 3 DE 10</small><b>ROBO Y CANASTA</b></div>
+        <div class="court"><img src="assets/img/court-blur-sm.jpg" width="480" height="267" alt="Jugada del partido (imagen desenfocada por privacidad)" /><span class="tag">#00</span></div>
+        <div class="card">
+          <div class="who"><i></i><div><b>SU JUGADOR/A</b><small>#00 · SU EQUIPO</small></div></div>
+          <div class="chips"><span>2C · 4:12</span><span>LOCAL 27 – <em>19</em> VISITA</span></div>
+        </div>
+      </div></div>
+      <figcaption>Maqueta con imagen desenfocada: no mostramos a ningún menor sin permiso de su familia.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section id="para">
+  <div class="wrap">
+    <div class="kicker">Para quién es</div>
+    <h2>Un archivo de su carrera, desde ya</h2>
+    <p class="lead">Grabar, buscar el video, cortar las jugadas y sacar las estadísticas toma horas. Nosotros ya lo hacemos para las ligas de FESABAL. Ahora lo hacemos para su jugador/a.</p>
+    <div class="grid c3" style="margin-top:1.5rem">
+      <div class="card"><div class="ico">👨‍👩‍👧</div><h3>Para la familia</h3><p>Cada partido en un reel listo para compartir con abuelos, amigos y en su propia cuenta. Con su nombre, su número y el marcador.</p></div>
+      <div class="card"><div class="ico g">🏀</div><h3>Para el club y el entrenador</h3><p>Jugadas completas con el minuto exacto y el link del partido. Sirve para corregir, para motivar y para las convocatorias a selección.</p></div>
+      <div class="card"><div class="ico p">🎓</div><h3>Para una beca deportiva</h3><p>Los reclutadores piden un video horizontal sin música, con el jugador identificado, estadísticas y el partido completo. Lo entregamos en ese formato, cada mes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="incluye">
+  <div class="wrap">
+    <div class="kicker">Qué incluye</div>
+    <h2>El paquete mensual</h2>
+    <div class="two" style="margin-top:1.25rem">
+      <ul class="check">
+        <li><div><b>Hasta 4 partidos al mes</b><span>Todos los partidos de su jugador/a que tengan video público (Aloud Sports TV o FESABAL Streaming) y planilla oficial.</span></div></li>
+        <li><div><b>Reel vertical 9:16 por partido</b><span>Portada, tarjeta del jugador/a, cada jugada con zoom y rótulo (canasta, asistencia, robo, tapón, rebote), marcador final y ficha del partido. Listo para Instagram o TikTok.</span></div></li>
+        <li><div><b>Corte horizontal 16:9 para reclutadores</b><span>Las mismas jugadas en plano completo, sin música, con el número señalado y el minuto del partido. Es el formato que piden los entrenadores de colleges y academias.</span></div></li>
+        <li><div><b>Ficha de estadísticas oficiales</b><span>Puntos, rebotes, asistencias, robos, tapones, porcentajes de tiro y faltas recibidas de cada partido, y el acumulado del mes. Fuente: play by play oficial de FESABAL.</span></div></li>
+        <li><div><b>Link y minuto del partido completo</b><span>Para que un entrenador vea el juego entero después de los highlights.</span></div></li>
+        <li><div><b>Perfil privado del jugador/a</b><span>Una página con link privado (no sale en buscadores) con su perfil, sus stats acumuladas y todos sus videos. Es lo que se le manda a un reclutador.</span></div></li>
+        <li><div><b>Revisión con la familia</b><span>Antes de entregar, le mandamos las jugadas para que confirme que son de su jugador/a. La planilla oficial a veces se equivoca; nosotros no.</span></div></li>
+      </ul>
+      <div>
+        <ul class="check">
+          <li class="no"><div><b>No incluye</b><span>Grabar partidos que no tienen transmisión; editar videos de celular; asesoría o trámites de becas; contacto con entrenadores.</span></div></li>
+          <li class="no"><div><b>No prometemos becas</b><span>Entregamos el material en el formato que los reclutadores piden. La beca depende del jugador/a, de sus notas y de muchas otras cosas.</span></div></li>
+          <li class="no"><div><b>No publicamos sin su permiso</b><span>El material es suyo. Solo sale en @bkbfanssv si usted lo autoriza, pieza por pieza.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ejemplo">
+  <div class="wrap">
+    <div class="kicker">Ejemplo real</div>
+    <h2>Así se ve un partido</h2>
+    <p class="lead">Este es el formato que entregamos, con los datos del jugador/a tapados. El ejemplo completo lo publicaremos con la autorización de su familia.</p>
+    <div class="example" style="margin-top:1.5rem">
+      <div class="ficha">
+        <span class="lbl">Ficha del partido</span>
+        <div class="avatar">foto del<br>jugador/a<br>(con permiso)</div>
+        <div class="name">Nombre<br>Apellido<span>#00 · SU EQUIPO · U16</span></div>
+        <div class="stats4">
+          <div><div class="num">17</div><small>PUNTOS</small></div>
+          <div><div class="num">10</div><small>REBOTES</small></div>
+          <div><div class="num">3</div><small>ROBOS</small></div>
+          <div><div class="num">1</div><small>TAPONES</small></div>
+        </div>
+        <div class="rows">
+          <div><span>Tiros de campo</span><span>8/22 (36 %)</span></div>
+          <div><span>Triples</span><span>0/1</span></div>
+          <div><span>Tiros libres</span><span>1/4</span></div>
+          <div><span>Rebotes ofensivos / defensivos</span><span>7 / 3</span></div>
+          <div><span>Faltas recibidas</span><span>4</span></div>
+        </div>
+        <p class="src">Datos: play by play oficial de FESABAL · Imágenes: FESABAL Streaming / Aloud Sports TV</p>
+      </div>
+      <div>
+        <ul class="check">
+          <li><div><b>10 jugadas en 2 minutos</b><span>Canastas, asistencias, robos, tapones y rebotes clave. Cada una con rótulo, cuarto, minuto y marcador en ese momento.</span></div></li>
+          <li><div><b>Zoom que sigue la jugada</b><span>La cámara se acerca a su jugador/a sin perder el contexto de la cancha. En el corte para reclutadores se mantiene el plano completo.</span></div></li>
+          <li><div><b>Crédito a la transmisión</b><span>Cada pieza acredita a Aloud Sports TV o FESABAL Streaming y enlaza al partido completo.</span></div></li>
+        </ul>
+        <p class="legal-note" style="margin-top:1.25rem">Nunca mostramos a un niño o niña sin la autorización firmada de su padre, madre o responsable. Por eso en esta página los ejemplos van tapados.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <div class="kicker">Cómo funciona</div>
+    <h2>Cuatro pasos</h2>
+    <div class="steps" style="margin-top:1.5rem">
+      <div class="step"><div><h3>Se suscribe y nos cuenta quién es</h3><p>Nombre, equipo, categoría y número. Firma la autorización de uso de imagen (usted es el padre, madre o responsable).</p></div></div>
+      <div class="step"><div><h3>Nosotros seguimos sus partidos</h3><p>Cuando Aloud o FESABAL publican el video, cortamos sus jugadas y sacamos sus números de la planilla oficial.</p></div></div>
+      <div class="step"><div><h3>Usted confirma las jugadas</h3><p>Le mandamos un link con los clips. En un minuto marca cuáles son suyas y si falta alguna.</p></div></div>
+      <div class="step"><div><h3>Recibe el paquete</h3><p>Reel 9:16, corte 16:9 y ficha por WhatsApp o DM, y todo queda en su perfil privado. Máximo 72 h después de publicado el video.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="precio">
+  <div class="wrap">
+    <div class="kicker">Precio</div>
+    <h2>Un solo plan, sin letra chiquita</h2>
+    <div class="price-wrap" style="margin-top:1.5rem">
+      <div class="price">
+        <span class="kicker" style="margin:0">Paquete mensual · 1 jugador/a</span>
+        <div class="amt"><span class="num">$20</span><span>/ mes</span></div>
+        <ul>
+          <li>Hasta 4 partidos con video al mes</li>
+          <li>Reel 9:16 + corte 16:9 por partido</li>
+          <li>Ficha de stats por partido y acumulada</li>
+          <li>Perfil privado del jugador/a</li>
+          <li>Cancela cuando quiera</li>
+        </ul>
+        <div class="cta">
+          <!-- STRIPE: pegar aquí el Payment Link de Stripe (cuenta Hypersolve) en la constante STRIPE_LINK del script del final.
+               Mientras esté vacío, el botón lleva al DM de Instagram. -->
+          <a class="btn btn-primary" id="btn-stripe" href="#precio">Suscribirme con tarjeta</a>
+          <a class="btn btn-ghost" id="btn-dm" href="https://ig.me/m/bkbfanssv" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3c1.2-.1 1.6-.1 4.8-.1zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
+            Escríbanos por Instagram
+          </a>
+          <a class="btn btn-ghost" id="btn-wa" href="#" target="_blank" rel="noopener" hidden>
+            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+            Escríbanos por WhatsApp
+          </a>
+        </div>
+        <p class="fine">Pago mensual con tarjeta, procesado de forma segura por Stripe. Puede cancelar o pausar desde el mismo link de pago. El mes en que su jugador/a no tenga partidos con video no se cobra. Precio en dólares; factura electrónica (DTE) disponible.</p>
+      </div>
+      <div class="alt">
+        <div class="card">
+          <div class="ico g">🏆</div>
+          <h3>¿Equipo completo o temporada?</h3>
+          <p>Si es entrenador o dirigente y quiere el paquete para todo el roster, o prefiere pagar la temporada completa de una vez, escríbanos y armamos el plan.</p>
+        </div>
+        <div class="card">
+          <div class="ico">🎯</div>
+          <h3>Categorías cubiertas</h3>
+          <p>Liga de Desarrollo U14, U16, U18 y U21 femenino y masculino, Liga Mayor y Liga Mayor Femenina. Solo partidos con transmisión de Aloud Sports TV o FESABAL Streaming.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="kicker">Preguntas frecuentes</div>
+    <h2>Lo que nos preguntan</h2>
+    <div style="margin-top:1.25rem">
+      <details>
+        <summary>¿Esto sirve para conseguir una beca en Estados Unidos?</summary>
+        <p>Sirve para tener listo lo que un reclutador pide: un video horizontal de 3 a 5 minutos con las mejores jugadas al inicio, el jugador bien identificado, sin música, estadísticas y el link del partido completo. Con el paquete lo va acumulando cada mes y al final de la temporada tiene el material para armar el video de reclutamiento. Lo que no hacemos es prometer becas: eso depende del nivel del jugador/a, de sus notas, de su inglés y del proceso de elegibilidad (NCAA, NAIA, JUCO), que lo lleva la familia.</p>
+      </details>
+      <details>
+        <summary>¿Desde qué edad tiene sentido?</summary>
+        <p>Los colleges no reclutan a niños de U14; a esa edad el valor es familiar, del club y de las selecciones. En U16 empiezan a mirar prep schools y academias, y en U18 la ventana está abierta. Empezar antes sirve para tener un historial completo y ver la evolución.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa si un mes mi hijo/a no juega o el partido no tiene video?</summary>
+        <p>Si en el mes no hubo ningún partido con video público y planilla oficial, ese mes no se cobra: pausamos la suscripción y la reanudamos cuando vuelva a jugar. Si hubo partidos pero solo algunos con video, entregamos los que sí tienen y las stats de todos.</p>
+      </details>
+      <details>
+        <summary>¿Puedo cancelar?</summary>
+        <p>Sí, en cualquier momento y sin dar explicaciones, desde el link de pago. El mes ya entregado no se reembolsa; no se cobra nada más después de cancelar.</p>
+      </details>
+      <details>
+        <summary>¿Cómo cuidan la privacidad de mi hijo/a?</summary>
+        <p>El cliente es siempre el padre, madre o responsable. Nunca publicamos ni compartimos colegio, dirección, teléfono ni correo del menor. El perfil del jugador/a tiene un link privado que solo usted comparte. Nada sale en @bkbfanssv sin su autorización por escrito. Puede pedir que borremos todo cuando querás.</p>
+      </details>
+      <details>
+        <summary>¿De quién es el video?</summary>
+        <p>Las imágenes son de Aloud Sports TV y FESABAL Streaming, y las estadísticas de la planilla oficial de FESABAL. Cada pieza los acredita y enlaza al partido completo. Lo que entregamos es para uso personal y de reclutamiento de la familia.</p>
+      </details>
+      <details>
+        <summary>¿Y si la planilla oficial se equivoca?</summary>
+        <p>Pasa: a veces una canasta queda anotada a otro jugador o un tapón aparece en otro minuto. Por eso antes de entregar le mandamos las jugadas para que las confirme, y las stats que entregamos dicen siempre que vienen del play by play oficial.</p>
+      </details>
+      <details>
+        <summary>¿Puedo publicarlo en la cuenta de mi hijo/a?</summary>
+        <p>Sí. El reel vertical está hecho para eso. Solo le pedimos que mantenga el crédito a la transmisión que aparece en el video.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="bkbfanssv">
+  <div class="wrap">
+    <div class="kicker">Quiénes somos</div>
+    <h2>Ya cubrimos el baloncesto salvadoreño</h2>
+    <p class="lead">bkbfanssv publica cada semana resultados, estadísticas, jugadores del partido, top de jugadas y narración en vivo de las ligas FESABAL. El paquete de highlights nace de ahí: las mismas herramientas, ahora para su jugador/a.</p>
+    <div class="cov" style="margin:1.5rem 0">
+      <div><div class="num">10</div><small>ligas FESABAL cubiertas</small></div>
+      <div><div class="num">U14–U21</div><small>Liga de Desarrollo, femenino y masculino</small></div>
+      <div><div class="num">PBP</div><small>estadísticas del play by play oficial</small></div>
+      <div><div class="num">En vivo</div><small>narración de partidos en Instagram</small></div>
+    </div>
+    <a class="btn btn-ghost" href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">Síganos en Instagram · @bkbfanssv</a>
+  </div>
+</section>
+
+<section id="pronto" class="soon">
+  <div class="wrap">
+    <div class="kicker">Próximamente</div>
+    <h2>Lo que viene</h2>
+    <div class="grid c3" style="margin-top:1.25rem">
+      <div class="card"><span class="tag">Temporada</span><h3>Paquete de temporada</h3><p>Apertura o Clausura completos a precio cerrado, con el reel de fin de temporada incluido.</p></div>
+      <div class="card"><span class="tag">Reclutamiento</span><h3>Perfil de reclutamiento</h3><p>Página pública y PDF en inglés con perfil, medidas, stats de temporada y video, listo para enviar a entrenadores.</p></div>
+      <div class="card"><span class="tag">Cierre</span><h3>Reel de fin de temporada</h3><p>Las mejores jugadas de todos los partidos en un solo video de 3 a 5 minutos, en vertical y horizontal.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; 2026 bkbfanssv · San Salvador, El Salvador · Imágenes de Aloud Sports TV y FESABAL Streaming, con crédito · Datos de <a href="https://fesabal.org" target="_blank" rel="noopener">FESABAL</a></div>
+    <div><a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a></div>
+  </div>
+</footer>
+
+<script>
+  // Pendiente (Nelson): pegar el Payment Link de Stripe (cuenta Hypersolve) y el número de WhatsApp de ventas.
+  var STRIPE_LINK = "";                 // p. ej. "https://buy.stripe.com/xxxx"
+  var WHATSAPP = "";                    // p. ej. "50370000000" (solo dígitos, con código de país)
+  var s = document.getElementById('btn-stripe');
+  if (STRIPE_LINK) { s.href = STRIPE_LINK; s.target = '_blank'; s.rel = 'noopener'; }
+  else { s.href = 'https://ig.me/m/bkbfanssv'; s.target = '_blank'; s.rel = 'noopener'; s.textContent = 'Reservar mi cupo'; }
+  var w = document.getElementById('btn-wa');
+  if (WHATSAPP) { w.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('Hola, quiero el paquete de highlights de $20/mes'); w.hidden = false; }
+</script>
 </body>
 </html>
