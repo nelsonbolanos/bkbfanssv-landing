@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Masked rosters for pedido.html: assets/rosters/<season>.json + assets/rosters/index.json.
 
-usage: python -I scripts/build_rosters.py [--studio ~/work/bkbfanssv-studio] [--unmatched out.txt]
+usage: python -I scripts/build_rosters.py [--studio ~/work/bkbfanssv-studio] [--no-fesabal] [--unmatched out.txt]
 - Games and players: <studio>/data/<season>/<code>/games/*.json (date, teams, players[{id, bib, name, team, played}]).
 - Video: a game has video when
   a) an Aloud replay line "<youtube id>|<title>" (highlights/aloud/<season>/<cat>.txt; current season:
@@ -9,10 +9,17 @@ usage: python -I scripts/build_rosters.py [--studio ~/work/bkbfanssv-studio] [--
      (LMB, LMBF or Liga de Desarrollo) and both sides similar to the two team names (accents, category suffix and
      filler words removed), or
   b) the archive manifest (highlights/raw/aloud-manifest.json, written by archive.py / aloud_live.py) links an Aloud
-     replay or live recording to its FESABAL game id.
+     replay or live recording to its FESABAL game id, or
+  c) (backup, only for games Aloud does not cover) a FESABAL Streaming YouTube line "<youtube id>|<title>"
+     (scripts/data/fesabal_streams.txt and fesabal_videos.txt, the /streams and /videos tabs of @FESABAL_STREAMING,
+     newest first; refresh with yt-dlp --flat-playlist --print "%(id)s|%(title)s" <channel>/streams > ...) matches it
+     the same way. The title has no year: it comes from the list order (newest = this year, one year back each time
+     the month jumps forward) and the season's game dates then confirm it (+-1 day). Category comes from the title:
+     SUB 21 [FEM], LFB (LMBF), LNBS / LMB, LD or a 14F..18M suffix; maxi, Segunda and Tercera are skipped.
 - One row per player and team with at least one game played: cat, team, bib, masked name, stable short id, games
   played, games played with video. The real name is never written: masked = per word first letter + "***" + last.
-- Prints the match rate per season; --unmatched writes the Aloud titles with no FESABAL game (for review).
+- Per season: video source counts ("sources": aloud / fesabal) and per category stats ("by_cat").
+- Prints the match rate per season and category; --unmatched writes the video titles with no FESABAL game (for review).
 """
 import glob, hashlib, json, os, re, sys, unicodedata
 from datetime import date, timedelta
@@ -23,6 +30,8 @@ STUDIO = os.path.expanduser(opt("--studio", "~/work/bkbfanssv-studio"))
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "rosters")
 SEASONS = ["apertura-2024", "clausura-2024", "apertura-2025", "clausura-2025", "apertura-2026", "clausura-2026"]
 CURRENT = json.load(open(os.path.join(STUDIO, "highlights", "archive.json")))["aloud"]["current_season"]
+FESABAL = [] if "--no-fesabal" in a else [os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", f"fesabal_{t}.txt")
+                                          for t in ("streams", "videos")]
 MONTHS = {"ENE": 1, "FEB": 2, "MAR": 3, "ABR": 4, "MAY": 5, "JUN": 6, "JUL": 7, "AGO": 8, "SEP": 9, "OCT": 10, "NOV": 11, "DIC": 12}
 CATS = {"14f": "U14 Femenino", "14m": "U14 Masculino", "16f": "U16 Femenino", "16m": "U16 Masculino",
         "18f": "U18 Femenino", "18m": "U18 Masculino", "21f": "U21 Femenino", "21m": "U21 Masculino",
@@ -40,6 +49,7 @@ def season_label(s):
 def norm(s):
     s = unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
     s = re.sub(r"[^a-z0-9 ]", " ", s)
+    s = re.sub(r"(?<=[a-z])(?=(14|16|18|21)[fm]?\b)", " ", s)  # "AML14F"
     s = re.sub(r"\b(u ?)?(14|16|18|21) ?[fm]?\b|\b\d+\b", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
     for k, v in ALIAS.items(): s = re.sub(rf"\b{k}\b", v, s)
@@ -112,28 +122,76 @@ def aloud_lines(season):
                 yield yt, title.upper(), "lmb" if fcat == "lmb" else "lmbf" if fcat == "lmbf" else "ld"
 
 
+def fesabal_codes(title):
+    """Store categories a FESABAL Streaming title can belong to (empty = not a league we have)."""
+    t = " " + re.sub(r"[^A-Z0-9 ]", " ", unicodedata.normalize("NFD", title).encode("ascii", "ignore").decode()) + " "
+    if re.search(r" (MAXI\w*|PANAMERICANO|SEGUNDA|TERCERA|[23]A) ", t): return set()
+    fem = bool(re.search(r" (FEM\w*|F|LFB) ", t))
+    if re.search(r" (SUB|U) ?21 ", t): return {"21f"} if fem else {"21m"}
+    if " LFB " in t: return {"lmbf"}
+    if re.search(r" (LNBS|LMB) ", t): return {"lmb"}
+    suf = {m.lower() for m in re.findall(r" ?(1[468][FM]) ", t)}
+    if suf: return suf
+    if " LD " in t: return {"14f", "14m", "16f", "16m", "18f", "18m"}
+    return set()
+
+
+def fesabal_lines():
+    """(youtube id, title, codes, year) per FESABAL Streaming title."""
+    for f in FESABAL:
+        if not os.path.exists(f): continue
+        y, prev = date.today().year, None
+        for line in open(f, encoding="utf-8"):
+            if "|" not in line: continue
+            yt, title = line.strip().split("|", 1)
+            title = title.upper()
+            m = re.match(r"\s*\d{1,2} ?(ENE|FEB|MAR|ABR|MAY|JUN|JUL|AGO|SEP|OCT|NOV|DIC)", title)
+            if not m: continue
+            mo = MONTHS[m.group(1)]
+            if prev and mo > prev + 2: y -= 1  # older than January: previous year
+            prev = mo
+            yield yt, title, fesabal_codes(title), y
+
+
+def find(title, season, games, ok, taken):
+    d, sides = title_date(title, season), title_sides(title)
+    if not d or not sides: return None, False
+    best, bs = None, 0
+    for G in games.values():
+        if not ok(G["code"]) or abs((G["day"] - d).days) > 1 or G["id"] in taken: continue
+        t0, t1 = G["teams"][0]["name"], G["teams"][1]["name"]
+        for x, y in ((t0, t1), (t1, t0)):
+            s0, s1 = sim(sides[0], x), sim(sides[1], y)
+            if s0 > 0 and s1 > 0 and s0 + s1 >= 1:
+                sc = s0 + s1 - abs((G["day"] - d).days) * 0.01
+                if sc > bs: best, bs = G, sc
+    return best, True
+
+
 def match(season, games, unmatched):
-    video = set()
+    """{game id: "aloud" | "fesabal"}."""
+    video = {}
     for yt, title, lg in aloud_lines(season):
-        d, sides = title_date(title, season), title_sides(title)
-        if not d or not sides:
-            unmatched.append(f"{season}\t{title}\t(sin fecha o equipos)"); continue
-        best, bs = None, 0
-        for G in games.values():
-            if league(G["code"]) != lg or abs((G["day"] - d).days) > 1 or G["id"] in video: continue
-            t0, t1 = G["teams"][0]["name"], G["teams"][1]["name"]
-            for x, y in ((t0, t1), (t1, t0)):
-                s0, s1 = sim(sides[0], x), sim(sides[1], y)
-                if s0 > 0 and s1 > 0 and s0 + s1 >= 1:
-                    sc = s0 + s1 - abs((G["day"] - d).days) * 0.01
-                    if sc > bs: best, bs = G, sc
-        if best: video.add(best["id"])
-        else: unmatched.append(f"{season}\t{title}")
+        best, parsed = find(title, season, games, lambda c: league(c) == lg, video)
+        if best: video[best["id"]] = "aloud"
+        else: unmatched.append(f"{season}\taloud\t{title}" + ("" if parsed else "\t(sin fecha o equipos)"))
     try:
         mani = json.load(open(os.path.join(STUDIO, "highlights", "raw", "aloud-manifest.json"), encoding="utf-8"))
     except (OSError, ValueError):
         mani = {}
-    video |= {e["game"] for e in mani.values() if e.get("season") == season and e.get("game") in games}
+    for e in mani.values():
+        if e.get("season") == season and e.get("game") in games: video[e["game"]] = "aloud"
+    days = {(G["code"], G["day"]) for G in games.values()}
+    taken = set()
+    for yt, title, codes, y in fesabal_lines():
+        d = title_date(title, season)
+        if not codes or not d or d.year != y: continue
+        if not any((c, d + timedelta(days=k)) in days for c in codes for k in (-1, 0, 1)): continue  # other season
+        best, parsed = find(title, season, games, lambda c: c in codes, taken)
+        if best:
+            taken.add(best["id"])
+            video.setdefault(best["id"], "fesabal")  # Aloud first
+        else: unmatched.append(f"{season}\tfesabal\t{title}" + ("" if parsed else "\t(sin fecha o equipos)"))
     return video
 
 
@@ -156,9 +214,18 @@ def build(season, unmatched):
                 r["bib"], r["_last"] = str(p["bib"]).strip(), G["day"]
     players = sorted(rows.values(), key=lambda r: (r["cat"], r["team"], int(r["bib"]) if r["bib"].isdigit() else 999, r["id"]))
     for r in players: r.pop("_last")
+    by_cat = {}
+    for G in games.values():
+        c = by_cat.setdefault(CATS[G["code"]], dict(games=0, games_video=0, aloud=0, fesabal=0))
+        c["games"] += 1
+        if G["id"] in video:
+            c["games_video"] += 1
+            c[video[G["id"]]] += 1
     stats = dict(games=len(games), games_video=len(video), n_players=len(players),
-                 players_video=sum(1 for r in players if r["video"]))
-    return dict(season=season, label=season_label(season), current=season == CURRENT, **stats, players=players)
+                 players_video=sum(1 for r in players if r["video"]),
+                 sources={s: sum(1 for v in video.values() if v == s) for s in ("aloud", "fesabal")})
+    return dict(season=season, label=season_label(season), current=season == CURRENT, **stats,
+                by_cat=dict(sorted(by_cat.items())), players=players)
 
 
 def main():
@@ -174,10 +241,14 @@ def main():
                           games=R["games"], games_video=R["games_video"], players_video=R["players_video"]))
         pct = 100 * R["games_video"] / max(1, R["games"])
         print(f"{s:14} partidos {R['games']:4}  con video {R['games_video']:4} ({pct:4.1f} %)  "
-              f"jugadores {R["n_players"]:5}  con >=1 video {R['players_video']:5}")
+              f"jugadores {R['n_players']:5}  con >=1 video {R['players_video']:5}  "
+              f"aloud {R['sources']['aloud']}  fesabal {R['sources']['fesabal']}")
+        for cat, c in R["by_cat"].items():
+            print(f"    {cat:20} {c['games_video']:3}/{c['games']:3} ({100 * c['games_video'] / max(1, c['games']):5.1f} %)"
+                  f"  aloud {c['aloud']:3}  fesabal {c['fesabal']:3}")
     with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as f:
         json.dump(dict(current=CURRENT, seasons=index), f, ensure_ascii=False, separators=(",", ":"))
-    print(f"títulos Aloud sin partido FESABAL: {len(unmatched)}")
+    print(f"títulos de video sin partido FESABAL: {len(unmatched)}")
     if opt("--unmatched"):
         open(opt("--unmatched"), "w", encoding="utf-8").write("\n".join(unmatched) + "\n")
 
