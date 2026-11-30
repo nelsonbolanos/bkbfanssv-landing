@@ -160,6 +160,10 @@
     .price li::before { content: '•'; color: var(--pink); margin-right: .5rem; }
     .price .cta { display: grid; gap: .6rem; }
     .price .fine { color: var(--muted); font-size: .8rem; margin-top: 1rem; }
+    .season { margin-top: 1rem; }
+    .season .price .amt .num { font-size: 3.4rem; }
+    .season .price ul { margin: 1rem 0; }
+    @media (min-width: 760px) { .season { grid-template-columns: repeat(2, 1fr); } }
     .alt { display: grid; gap: .6rem; }
     .alt .btn { width: 100%; }
 
@@ -340,7 +344,7 @@
 <section id="precio">
   <div class="wrap">
     <div class="kicker">Precio</div>
-    <h2>Un solo plan, sin letra chiquita</h2>
+    <h2>Tres planes, sin letra chiquita</h2>
     <div class="price-wrap" style="margin-top:1.5rem">
       <div class="price">
         <span class="kicker" style="margin:0">Paquete mensual · 1 jugador/a</span>
@@ -370,14 +374,39 @@
       <div class="alt">
         <div class="card">
           <div class="ico g">🏆</div>
-          <h3>¿Equipo completo o temporada?</h3>
-          <p>Si es entrenador o dirigente y quiere el paquete para todo el roster, o prefiere pagar la temporada completa de una vez, escríbanos y armamos el plan.</p>
+          <h3>¿Equipo completo?</h3>
+          <p>Si es entrenador o dirigente y quiere el paquete para todo el roster, escríbanos y armamos el plan del equipo.</p>
         </div>
         <div class="card">
           <div class="ico">🎯</div>
           <h3>Categorías cubiertas</h3>
           <p>Liga de Desarrollo U14, U16, U18 y U21 femenino y masculino, Liga Mayor y Liga Mayor Femenina. Solo partidos con transmisión de Aloud Sports TV o FESABAL Streaming.</p>
         </div>
+      </div>
+    </div>
+    <div class="grid season">
+      <div class="price">
+        <span class="kicker" style="margin:0">Temporada actual · Clausura 2026 · 1 jugador/a</span>
+        <div class="amt"><span class="num">$60</span><span>pago único</span></div>
+        <ul>
+          <li>Todo lo del paquete mensual, para todos sus partidos con video de la temporada (desde el primero, aunque ya se hayan jugado)</li>
+          <li>Reel de fin de temporada: sus mejores jugadas en 3 a 5 minutos, en vertical y horizontal</li>
+          <li>Ficha de stats de la temporada completa</li>
+          <li>Carpeta privada en Google Drive</li>
+        </ul>
+        <div class="cta"><a class="btn btn-primary" href="https://ig.me/m/bkbfanssv" target="_blank" rel="noopener">Pedir la temporada</a></div>
+      </div>
+      <div class="price">
+        <span class="kicker" style="margin:0">Temporadas pasadas · por temporada · 1 jugador/a</span>
+        <div class="amt"><span class="num">$30</span><span>pago único</span></div>
+        <ul>
+          <li>Reel de la temporada con sus mejores jugadas, en vertical y horizontal (corte para reclutadores, sin música)</li>
+          <li>Ficha de stats oficiales de la temporada y link a cada partido completo</li>
+          <li>Disponible desde el Clausura 2024 en Liga de Desarrollo y desde el Apertura 2024 en Liga Mayor, para los partidos que tienen video</li>
+          <li>Ideal para armar la historia completa en un video de reclutamiento</li>
+        </ul>
+        <div class="cta"><a class="btn btn-primary" href="https://ig.me/m/bkbfanssv" target="_blank" rel="noopener">Pedir temporadas pasadas</a></div>
+        <p class="fine">Antes de cobrar le confirmamos cuántos partidos con video tiene su jugador/a en esa temporada.</p>
       </div>
     </div>
   </div>
@@ -444,9 +473,8 @@
     <div class="kicker">Próximamente</div>
     <h2>Lo que viene</h2>
     <div class="grid c3" style="margin-top:1.25rem">
-      <div class="card"><span class="tag">Temporada</span><h3>Paquete de temporada</h3><p>Apertura o Clausura completos a precio cerrado, con el reel de fin de temporada incluido.</p></div>
-      <div class="card"><span class="tag">Reclutamiento</span><h3>Perfil de reclutamiento</h3><p>Página pública y PDF en inglés con perfil, medidas, stats de temporada y video, listo para enviar a entrenadores.</p></div>
-      <div class="card"><span class="tag">Cierre</span><h3>Reel de fin de temporada</h3><p>Las mejores jugadas de todos los partidos en un solo video de 3 a 5 minutos, en vertical y horizontal.</p></div>
+            <div class="card"><span class="tag">Reclutamiento</span><h3>Perfil de reclutamiento</h3><p>Página pública y PDF en inglés con perfil, medidas, stats de temporada y video, listo para enviar a entrenadores.</p></div>
+      <div class="card"><span class="tag">Clubes</span><h3>Paquete de club</h3><p>El roster completo con un solo pago por temporada, más el reel del equipo para sus redes.</p></div>
     </div>
   </div>
 </section>
