@@ -189,6 +189,7 @@
     footer { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; color: var(--muted); font-size: .85rem; }
     footer .wrap { display: grid; gap: .75rem; }
     footer a { color: var(--muted); }
+    footer .links { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; }
 
     @media (min-width: 720px) {
       .nav ul { display: flex; }
@@ -333,10 +334,10 @@
     <div class="kicker">Cómo funciona</div>
     <h2>Cuatro pasos</h2>
     <div class="steps" style="margin-top:1.5rem">
-      <div class="step"><div><h3>Se suscribe y nos cuenta quién es</h3><p>Nombre, liga, equipo y número. Firma la autorización de uso de imagen (usted es el padre, madre o responsable).</p></div></div>
+      <div class="step"><div><h3>Hace el pedido en 3 pasos</h3><p>Elige el plan, busca a su jugador/a por categoría, equipo y dorsal (ve cuántos de sus partidos tienen video antes de pagar), acepta los términos como madre, padre o tutor/a, y paga con tarjeta.</p></div></div>
       <div class="step"><div><h3>Seguimos su liga, sin que nos avise</h3><p>Al suscribirse elige su liga y su equipo. Cada partido de esa liga que Aloud o FESABAL transmiten ya lo grabamos: cuando juega su equipo, cortamos sus jugadas y sacamos sus números de la planilla oficial, sin que usted tenga que avisarnos.</p></div></div>
       <div class="step"><div><h3>Usted confirma las jugadas</h3><p>Le mandamos un link con los clips. En un minuto marca cuáles son suyas y si falta alguna.</p></div></div>
-      <div class="step"><div><h3>Recibe el paquete</h3><p>Le llega un correo con el link: reel 9:16, corte 16:9 y ficha quedan en su carpeta privada de Google Drive. Máximo 72 h después de publicado el video.</p></div></div>
+      <div class="step"><div><h3>Recibe el paquete</h3><p>Planes de temporada: el anuario en PDF llega a su correo al pagar y los clips y reels en máximo 24 horas. Plan mensual: cada partido en máximo 72 h después de publicado el video. Todo queda en su carpeta privada de Google Drive.</p></div></div>
     </div>
   </div>
 </section>
@@ -357,9 +358,8 @@
           <li>Cancela cuando quiera</li>
         </ul>
         <div class="cta">
-          <!-- STRIPE: pegar aquí el Payment Link de Stripe (cuenta Hypersolve) en la constante STRIPE_LINK del script del final.
-               Mientras esté vacío, el botón lleva al DM de Instagram. -->
-          <a class="btn btn-primary" id="btn-stripe" href="#precio">Suscribirme con tarjeta</a>
+          <!-- STRIPE: los Payment Links van en las constantes STRIPE_* de pedido.html (ver STRIPE-SETUP.md). -->
+          <a class="btn btn-primary" href="pedido.html?plan=mensual">Suscribirme · hacer el pedido</a>
           <a class="btn btn-ghost" id="btn-dm" href="https://ig.me/m/bkbfanssv" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3c1.2-.1 1.6-.1 4.8-.1zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
             Escríbanos por Instagram
@@ -395,20 +395,22 @@
           <li>Reel de fin de temporada: sus mejores jugadas en 3 a 5 minutos, en vertical y horizontal</li>
           <li>Anuario de la temporada: informe en PDF con cómo cerró la temporada y cómo mejoró, radar del inicio contra el final, mapa de tiros (desde dónde anotó y falló) y sus mejores partidos</li>
           <li>Carpeta privada en Google Drive</li>
+          <li>Entrega: el anuario con lo jugado hasta hoy llega al pagar; los clips, en máximo 24 horas. Los partidos que faltan, 24 h después de publicado su video</li>
         </ul>
-        <div class="cta"><a class="btn btn-primary" href="https://ig.me/m/bkbfanssv" target="_blank" rel="noopener">Pedir la temporada</a></div>
+        <div class="cta"><a class="btn btn-primary" href="pedido.html?plan=temporada">Pedir la temporada</a></div>
       </div>
       <div class="price">
         <span class="kicker" style="margin:0">Temporadas pasadas · por temporada · 1 jugador/a</span>
-        <div class="amt"><span class="num">$30</span><span>pago único</span></div>
+        <div class="amt"><span class="num">$60</span><span>pago único, por temporada</span></div>
         <ul>
-          <li>Reel de la temporada con sus mejores jugadas, en vertical y horizontal (corte para reclutadores, sin música)</li>
-          <li>Anuario de esa temporada (ficha, radar, mapa de tiros) y link a cada partido completo</li>
-          <li>Disponible desde el Clausura 2024 en Liga de Desarrollo y desde el Apertura 2024 en Liga Mayor, para los partidos que tienen video</li>
-          <li>Ideal para armar la historia completa en un video de reclutamiento</li>
+          <li>El mismo contenido que la temporada completa: todos sus partidos con video de esa temporada</li>
+          <li>Clips de todas sus participaciones, reel 9:16 + corte 16:9 de cada partido y reel de fin de temporada</li>
+          <li>Anuario de esa temporada (ficha de cierre, evolución, radar, mapa de tiros) y carpeta privada en Google Drive</li>
+          <li>Liga Mayor desde el Apertura 2024; Liga de Desarrollo desde el Apertura 2025</li>
+          <li>Entrega: el anuario al pagar; los clips, en máximo 24 horas</li>
         </ul>
-        <div class="cta"><a class="btn btn-primary" href="https://ig.me/m/bkbfanssv" target="_blank" rel="noopener">Pedir temporadas pasadas</a></div>
-        <p class="fine">Antes de cobrar le confirmamos cuántos partidos con video tiene su jugador/a en esa temporada.</p>
+        <div class="cta"><a class="btn btn-primary" href="pedido.html?plan=pasada">Pedir una temporada pasada</a></div>
+        <p class="fine">Una temporada por pedido. Al hacer el pedido ve cuántos partidos con video tiene su jugador/a en esa temporada antes de pagar.</p>
       </div>
     </div>
   </div>
@@ -432,12 +434,20 @@
         <p>Si en el mes no hubo ningún partido con video público y planilla oficial, ese mes no se cobra: pausamos la suscripción y la reanudamos cuando vuelva a jugar. Si hubo partidos pero solo algunos con video, entregamos los que sí tienen y las stats de todos.</p>
       </details>
       <details>
+        <summary>¿Cuándo recibo el material?</summary>
+        <p>En los planes de temporada (actual o pasada), el anuario en PDF llega a su correo en minutos después de pagar, y los clips, reels y cortes para reclutadores quedan en su carpeta en máximo 24 horas. En la temporada actual, cada partido nuevo llega en máximo 24 horas después de publicado su video. En el plan mensual, cada partido llega en máximo 72 horas después de publicado el video.</p>
+      </details>
+      <details>
+        <summary>¿Cómo sé si mi jugador/a tiene partidos con video?</summary>
+        <p>Al hacer el pedido elige su categoría, equipo y dorsal, y la página le muestra cuántos de sus partidos tienen video. Si no aparece, nos deja el equipo y el dorsal y lo verificamos antes de cobrar. En los planes de temporada, si no tiene ningún partido con video, le devolvemos el total.</p>
+      </details>
+      <details>
         <summary>¿Puedo cancelar?</summary>
         <p>Sí, en cualquier momento y sin dar explicaciones, desde el link de pago. El mes ya entregado no se reembolsa; no se cobra nada más después de cancelar.</p>
       </details>
       <details>
         <summary>¿Cómo cuidan la privacidad de mi hijo/a?</summary>
-        <p>El cliente es siempre el padre, madre o responsable. Nunca publicamos ni compartimos colegio, dirección, teléfono ni correo del menor. La carpeta de Drive se comparte solo con su correo; no es un link público y solo usted decide a quién se la pasa. Nada sale en @bkbfanssv sin su autorización por escrito. Puede pedir que borremos todo cuando querás.</p>
+        <p>El cliente es siempre el padre, madre o responsable. Nunca publicamos ni compartimos colegio, dirección, teléfono ni correo del menor. La carpeta de Drive se comparte solo con su correo; no es un link público y solo usted decide a quién se la pasa. Nada sale en @bkbfanssv sin su autorización por escrito. Puede pedir que borremos todo cuando quiera.</p>
       </details>
       <details>
         <summary>¿De quién es el video?</summary>
@@ -484,17 +494,13 @@
 <footer>
   <div class="wrap">
     <div>&copy; 2026 bkbfanssv · San Salvador, El Salvador · Imágenes de Aloud Sports TV y FESABAL Streaming, con crédito · Datos de <a href="https://fesabal.org" target="_blank" rel="noopener">FESABAL</a></div>
-    <div><a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a></div>
+    <div class="links"><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a></div>
   </div>
 </footer>
 
 <script>
-  // Pendiente (Nelson): pegar el Payment Link de Stripe (cuenta Hypersolve Technologies FZCO) y el número de WhatsApp de ventas.
-  var STRIPE_LINK = "";                 // p. ej. "https://buy.stripe.com/xxxx"
+  // Pendiente (Nelson): número de WhatsApp de ventas. Los Payment Links de Stripe van en pedido.html.
   var WHATSAPP = "";                    // p. ej. "50370000000" (solo dígitos, con código de país)
-  var s = document.getElementById('btn-stripe');
-  if (STRIPE_LINK) { s.href = STRIPE_LINK; s.target = '_blank'; s.rel = 'noopener'; }
-  else { s.href = 'https://ig.me/m/bkbfanssv'; s.target = '_blank'; s.rel = 'noopener'; s.textContent = 'Reservar mi cupo'; }
   var w = document.getElementById('btn-wa');
   if (WHATSAPP) { w.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('Hola, quiero el paquete de highlights de $20/mes'); w.hidden = false; }
 </script>

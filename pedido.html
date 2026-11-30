@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hacer el pedido · Highlights de su jugador/a · bkbfanssv</title>
+  <meta name="description" content="Elija el plan, identifique a su jugador/a por equipo y dorsal, acepte los términos y pague con tarjeta." />
+  <meta name="theme-color" content="#0b1020" />
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="https://bkbfanssv.info/pedido.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%2335d0ff' stroke-width='5'/%3E%3Cpath d='M14 32h36M32 14v36' stroke='%2335d0ff' stroke-width='4'/%3E%3C/svg%3E" />
+  <link rel="preload" href="assets/fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/site.css" />
+  <style>
+    form { display: grid; gap: 1.25rem; margin-top: 1.75rem; }
+    fieldset { border: 1px solid var(--line); background: var(--panel); border-radius: 1.1rem; padding: 1.35rem 1.2rem 1.4rem; min-width: 0; }
+    fieldset[disabled] { opacity: .5; }
+    legend { display: contents; }
+    .step-h { display: flex; align-items: center; gap: .75rem; margin-bottom: 1rem; }
+    .step-h .n { font-family: var(--head); font-size: 1.6rem; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--panel2); color: var(--gold); border: 1px solid var(--line); flex-shrink: 0; }
+    .step-h h2 { margin: 0; }
+    .q { font-weight: 700; margin: 1.1rem 0 .5rem; display: block; }
+    .q:first-of-type { margin-top: 0; }
+    .hint { color: var(--muted); font-size: .85rem; margin-top: .35rem; }
+
+    .plans { display: grid; gap: .65rem; }
+    .opt { display: flex; gap: .8rem; align-items: flex-start; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: .9rem; background: rgba(255,255,255,.02); cursor: pointer; }
+    .opt:has(input:checked) { border-color: var(--cyan); background: rgba(53,208,255,.07); }
+    .opt input { margin-top: .3rem; accent-color: var(--pink); width: 18px; height: 18px; flex-shrink: 0; }
+    .opt b { display: block; }
+    .opt .pr { font-family: var(--head); font-size: 1.5rem; color: var(--ink); line-height: 1; }
+    .opt span { color: var(--muted); font-size: .9rem; }
+    .who { display: grid; gap: .5rem; grid-template-columns: 1fr 1fr; }
+    .who .opt { padding: .7rem .8rem; align-items: center; }
+    .who .opt input { margin-top: 0; }
+    .who .opt.full { grid-column: 1 / -1; }
+
+    .row { display: grid; gap: .8rem; }
+    label.f { display: grid; gap: .35rem; font-weight: 700; font-size: .92rem; min-width: 0; }
+    input[type=email], input[type=tel], input[type=text], select { width: 100%; min-width: 0; font: inherit; font-weight: 400; color: var(--ink); background: #0e1530; border: 1px solid var(--line); border-radius: .7rem; padding: .8rem .85rem; }
+    select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%); background-position: calc(100% - 18px) 55%, calc(100% - 13px) 55%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 2.2rem; text-overflow: ellipsis; }
+    select:disabled { opacity: .55; }
+    input:focus, select:focus { outline: 2px solid var(--cyan); outline-offset: 1px; }
+    option:disabled { color: #6c7591; }
+
+    .alert { border-left: 3px solid var(--gold); background: rgba(255,201,74,.08); padding: .75rem .9rem; border-radius: 0 .6rem .6rem 0; font-size: .92rem; margin-top: .8rem; }
+    .alert.stop { border-color: var(--pink); background: rgba(255,90,138,.1); }
+    .picked { margin-top: .9rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+    .chip { font-size: .8rem; font-weight: 700; padding: .35rem .7rem; border-radius: 999px; border: 1px solid var(--line); background: var(--panel2); }
+    .chip em { font-style: normal; color: var(--cyan); }
+
+    .terms { display: grid; gap: .55rem; }
+    .terms label { display: flex; gap: .7rem; align-items: flex-start; font-size: .93rem; cursor: pointer; }
+    .terms input { margin-top: .25rem; accent-color: var(--pink); width: 18px; height: 18px; flex-shrink: 0; }
+
+    .go { display: grid; gap: .6rem; }
+    .go .btn { width: 100%; }
+    .missing { color: var(--muted); font-size: .85rem; text-align: center; }
+
+    #done { margin-top: 1.75rem; }
+    .order { font-family: var(--head); font-size: clamp(2.4rem, 10vw, 3.6rem); color: var(--cyan); line-height: 1; margin: .4rem 0 1rem; letter-spacing: .02em; }
+    dl.sum { display: grid; grid-template-columns: auto 1fr; gap: .45rem 1rem; font-size: .95rem; margin-bottom: 1.25rem; }
+    dl.sum dt { color: var(--muted); }
+    dl.sum dd { font-weight: 700; min-width: 0; overflow-wrap: anywhere; }
+    .msg { width: 100%; min-height: 7rem; font: inherit; font-size: .88rem; color: var(--ink); background: #0e1530; border: 1px solid var(--line); border-radius: .7rem; padding: .7rem; resize: vertical; }
+
+    @media (min-width: 720px) {
+      fieldset { padding: 1.6rem 1.75rem 1.75rem; }
+      .plans { grid-template-columns: repeat(3, 1fr); }
+      .plans .opt { flex-direction: column; gap: .4rem; }
+      .who { grid-template-columns: repeat(4, 1fr); }
+      .row.c2 { grid-template-columns: 1fr 1fr; }
+      .go { grid-template-columns: 1fr; justify-items: center; }
+      .go .btn { width: auto; min-width: 320px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><b>bkb</b>fanssv</a>
+    <a class="btn btn-ghost btn-sm" href="index.html#precio">Ver planes</a>
+  </div>
+</nav>
+
+<main>
+  <div class="narrow">
+    <div class="kicker">Pedido · 3 pasos</div>
+    <h1>El paquete de su jugador/a</h1>
+    <p class="lead">Elija el plan, identifique a su jugador/a por equipo y dorsal, y acepte los términos. Después paga con tarjeta en Stripe. No le pedimos el nombre del jugador/a: lo identificamos por su código.</p>
+
+    <form id="f" novalidate>
+      <!-- Paso 1 -->
+      <fieldset id="p1">
+        <legend><div class="step-h"><span class="n">1</span><h2>Plan</h2></div></legend>
+        <div class="plans" role="radiogroup" aria-label="Plan">
+          <label class="opt"><input type="radio" name="plan" value="mensual" /><div><b>Mensual</b><span class="pr">$20</span> <span>/ mes · hasta 4 partidos con video al mes · entrega en 72 h</span></div></label>
+          <label class="opt"><input type="radio" name="plan" value="temporada" /><div><b>Temporada completa</b><span class="pr">$60</span> <span>pago único · <span class="cur-label">temporada actual</span> · anuario de inmediato, clips en máximo 24 h</span></div></label>
+          <label class="opt"><input type="radio" name="plan" value="pasada" /><div><b>Temporada pasada</b><span class="pr">$60</span> <span>pago único · una temporada por pedido · anuario de inmediato, clips en máximo 24 h</span></div></label>
+        </div>
+        <div id="past-wrap" hidden>
+          <label class="f" style="margin-top:1rem">¿Qué temporada?
+            <select id="past"></select>
+          </label>
+          <p class="hint">Liga Mayor desde el Apertura 2024; Liga de Desarrollo desde el Apertura 2025. Para otra temporada, pida un pedido aparte.</p>
+        </div>
+      </fieldset>
+
+      <!-- Paso 2 -->
+      <fieldset id="p2">
+        <legend><div class="step-h"><span class="n">2</span><h2>Responsable</h2></div></legend>
+        <span class="q">¿Quién hace el pedido?</span>
+        <div class="who" role="radiogroup" aria-label="Quién hace el pedido">
+          <label class="opt"><input type="radio" name="who" value="madre" />Madre</label>
+          <label class="opt"><input type="radio" name="who" value="padre" />Padre</label>
+          <label class="opt"><input type="radio" name="who" value="tutor" />Tutor/a legal</label>
+          <label class="opt"><input type="radio" name="who" value="mayor" />El jugador/a, mayor de 18</label>
+          <label class="opt full"><input type="radio" name="who" value="menor" />Soy el jugador/a y tengo menos de 18 años</label>
+        </div>
+        <div class="alert stop" id="minor" hidden>Este pedido lo tiene que hacer su madre, su padre o su tutor/a legal. Pídales que entren a esta página: así cuidamos sus datos y su imagen.</div>
+
+        <div id="rest">
+          <div class="row c2" style="margin-top:1.1rem">
+            <label class="f">Correo del responsable
+              <input type="email" id="email" autocomplete="email" inputmode="email" placeholder="nombre@correo.com" />
+            </label>
+            <label class="f">WhatsApp del responsable
+              <input type="tel" id="wa" autocomplete="tel" inputmode="tel" placeholder="+503 7000 0000" />
+            </label>
+          </div>
+          <p class="hint">Ahí le llegan el anuario y el link de su carpeta privada. Nunca le pedimos el contacto del menor.</p>
+
+          <span class="q" style="margin-top:1.4rem">Jugador/a</span>
+          <div class="row c2">
+            <label class="f">Temporada <select id="season"></select></label>
+            <label class="f">Categoría <select id="cat" disabled><option value="">Elija la categoría</option></select></label>
+            <label class="f">Equipo <select id="team" disabled><option value="">Elija el equipo</option></select></label>
+            <label class="f">Dorsal <select id="bib" disabled><option value="">Elija el dorsal</option></select></label>
+          </div>
+          <p class="hint" id="load-msg">Cargando rosters…</p>
+          <div class="picked" id="picked" hidden></div>
+
+          <div id="manual" hidden>
+            <div class="row c2" style="margin-top:1rem">
+              <label class="f">Equipo <input type="text" id="m-team" maxlength="60" placeholder="Nombre del equipo" /></label>
+              <label class="f">Dorsal <input type="text" id="m-bib" maxlength="4" inputmode="numeric" placeholder="Número" /></label>
+            </div>
+            <div class="alert">Lo verificamos a mano antes de cobrar: le escribimos para confirmar sus partidos con video y luego le mandamos el link de pago.</div>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Paso 3 -->
+      <fieldset id="p3">
+        <legend><div class="step-h"><span class="n">3</span><h2>Términos</h2></div></legend>
+        <div class="terms">
+          <label><input type="checkbox" class="t" /><span>Soy madre, padre o tutor/a legal del jugador/a, o soy el jugador/a y tengo 18 años o más.</span></label>
+          <label><input type="checkbox" class="t" /><span>Autorizo el uso de la imagen y las estadísticas del jugador/a solo para preparar este paquete privado.</span></label>
+          <label><input type="checkbox" class="t" /><span>Entiendo que los videos vienen de transmisiones públicas de Aloud Sports TV y FESABAL Streaming, se entregan con crédito y son para uso personal y de reclutamiento, no para revender ni republicar como propios.</span></label>
+          <label><input type="checkbox" class="t" /><span>Entiendo que no se garantiza ninguna beca ni resultado deportivo.</span></label>
+          <label><input type="checkbox" class="t" /><span>Acepto los <a href="terminos.html" target="_blank" rel="noopener">Términos</a> y la <a href="privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>.</span></label>
+        </div>
+      </fieldset>
+
+      <div class="go">
+        <button class="btn btn-primary" id="go" type="submit" disabled>Continuar al pago</button>
+        <p class="missing" id="missing"></p>
+      </div>
+    </form>
+
+    <section id="done" class="card" hidden aria-live="polite">
+      <div class="kicker" style="margin:0">Su número de pedido</div>
+      <div class="order" id="o-id"></div>
+      <dl class="sum" id="o-sum"></dl>
+      <div id="o-pay">
+        <p class="hint" style="margin-bottom:.9rem">Guarde este número. Le llevamos al pago seguro de Stripe en <b id="o-count">6</b> s.</p>
+        <a class="btn btn-primary" id="o-link" href="#" style="width:100%">Ir al pago con tarjeta</a>
+      </div>
+      <div id="o-dm" hidden>
+        <p class="hint" style="margin-bottom:.9rem" id="o-dm-why">Envíenos este mensaje por Instagram y le respondemos con el link de pago. Guarde su número de pedido.</p>
+        <textarea class="msg" id="o-msg" readonly></textarea>
+        <div class="go" style="margin-top:.8rem">
+          <a class="btn btn-primary" id="o-ig" href="https://ig.me/m/bkbfanssv" target="_blank" rel="noopener">Enviar por Instagram</a>
+          <button class="btn btn-ghost" id="o-copy" type="button">Copiar el mensaje</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; 2026 bkbfanssv · San Salvador, El Salvador · Cobro en dólares por Hypersolve Technologies FZCO vía Stripe</div>
+    <div class="links"><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a></div>
+  </div>
+</footer>
+
+<script>
+  // Pendiente (Nelson): pegar los Payment Links de Stripe (cuenta Hypersolve Technologies FZCO). Ver STRIPE-SETUP.md.
+  // Mientras estén vacíos, el pedido se envía por DM de Instagram.
+  var STRIPE_MENSUAL = "";    // p. ej. "https://buy.stripe.com/xxxx"
+  var STRIPE_TEMPORADA = "";
+  var STRIPE_PASADA = "";
+
+  var PLANS = { mensual: { name: 'Mensual $20/mes', link: STRIPE_MENSUAL },
+                temporada: { name: 'Temporada completa $60', link: STRIPE_TEMPORADA },
+                pasada: { name: 'Temporada pasada $60', link: STRIPE_PASADA } };
+  var CAT_ORDER = ['U14 Femenino', 'U14 Masculino', 'U16 Femenino', 'U16 Masculino', 'U18 Femenino', 'U18 Masculino',
+                   'U21 Femenino', 'U21 Masculino', 'Liga Mayor Femenina', 'Liga Mayor'];
+  var NOT_LISTED = '__no__';
+  var $ = function (id) { return document.getElementById(id); };
+  var idx = null, rosters = {}, player = null;
+
+  function opt(value, text, disabled) {
+    var o = document.createElement('option'); o.value = value; o.textContent = text; if (disabled) o.disabled = true; return o;
+  }
+  function radio(name) { var r = document.querySelector('input[name=' + name + ']:checked'); return r ? r.value : ''; }
+  function plan() { return radio('plan'); }
+  function pastSeasons() { return idx ? idx.seasons.filter(function (s) { return !s.current; }).reverse() : []; }
+  function current() { return idx ? idx.seasons.filter(function (s) { return s.current; })[0] : null; }
+  function label(season) { var s = idx && idx.seasons.filter(function (x) { return x.season === season; })[0]; return s ? s.label : season; }
+
+  function fillSeason() {
+    var sel = $('season'), p = plan(), keep = sel.value;
+    sel.innerHTML = '';
+    if (!idx) return;
+    if (p === 'pasada') {
+      pastSeasons().forEach(function (s) { sel.appendChild(opt(s.season, s.label)); });
+      sel.value = $('past').value || keep; sel.disabled = false;
+    } else {
+      var c = current(); sel.appendChild(opt(c.season, c.label + (p ? '' : ' (temporada actual)'))); sel.disabled = true;
+    }
+    if (sel.value !== keep) loadSeason();
+  }
+
+  function loadSeason() {
+    var s = $('season').value; resetFrom('cat');
+    if (!s) return;
+    if (rosters[s]) return fillCats();
+    $('load-msg').textContent = 'Cargando rosters…'; $('load-msg').hidden = false;
+    fetch('assets/rosters/' + s + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { rosters[s] = d; if ($('season').value === s) fillCats(); })
+      .catch(function () { $('load-msg').textContent = 'No se pudo cargar el roster. Recargue la página o escríbanos por Instagram.'; });
+  }
+
+  function resetFrom(level) {
+    var levels = ['cat', 'team', 'bib'], txt = { cat: 'Elija la categoría', team: 'Elija el equipo', bib: 'Elija el dorsal' };
+    levels.slice(levels.indexOf(level)).forEach(function (l) { var e = $(l); e.innerHTML = ''; e.appendChild(opt('', txt[l])); e.disabled = true; });
+    player = null; $('manual').hidden = true; $('picked').hidden = true;
+  }
+
+  function rows() { return (rosters[$('season').value] || {}).players || []; }
+
+  function fillCats() {
+    var d = rosters[$('season').value]; resetFrom('cat');
+    var cats = {}; d.players.forEach(function (p) { cats[p.cat] = 1; });
+    CAT_ORDER.filter(function (c) { return cats[c]; }).forEach(function (c) { $('cat').appendChild(opt(c, c)); });
+    $('cat').disabled = false;
+    var pct = Math.round(100 * d.games_video / Math.max(1, d.games));
+    $('load-msg').textContent = d.label + ': ' + d.games_video + ' de ' + d.games + ' partidos tienen video (' + pct + ' %).';
+    $('load-msg').hidden = false;
+  }
+
+  function fillTeams() {
+    resetFrom('team'); var c = $('cat').value; if (!c) return update();
+    var teams = {}; rows().forEach(function (p) { if (p.cat === c) teams[p.team] = 1; });
+    Object.keys(teams).sort().forEach(function (t) { $('team').appendChild(opt(t, t)); });
+    $('team').appendChild(opt(NOT_LISTED, 'No aparece mi equipo'));
+    $('team').disabled = false; update();
+  }
+
+  function fillBibs() {
+    resetFrom('bib'); var c = $('cat').value, t = $('team').value; if (!t) return update();
+    if (t === NOT_LISTED) { $('manual').hidden = false; return update(); }
+    rows().filter(function (p) { return p.cat === c && p.team === t; })
+      .sort(function (a, b) { return (parseInt(a.bib, 10) || 999) - (parseInt(b.bib, 10) || 999); })
+      .forEach(function (p) {
+        var info = p.video ? p.video + ' de ' + p.games + ' partidos con video' : 'sin video';
+        $('bib').appendChild(opt(p.id, '#' + (p.bib || '?') + ' · ' + p.masked + ' · ' + info, !p.video));
+      });
+    $('bib').appendChild(opt(NOT_LISTED, 'No aparece mi jugador/a'));
+    $('bib').disabled = false; update();
+  }
+
+  function pickBib() {
+    var v = $('bib').value; player = null; $('manual').hidden = v !== NOT_LISTED; $('picked').hidden = true;
+    if (v && v !== NOT_LISTED) {
+      player = rows().filter(function (p) { return p.id === v; })[0] || null;
+      if (player) {
+        $('picked').innerHTML = '';
+        [['Código', player.id], ['Partidos jugados', player.games], ['Con video', player.video]].forEach(function (x) {
+          var s = document.createElement('span'); s.className = 'chip'; s.textContent = x[0] + ': '; var e = document.createElement('em'); e.textContent = x[1]; s.appendChild(e); $('picked').appendChild(s);
+        });
+        $('picked').hidden = false;
+      }
+    }
+    update();
+  }
+
+  function manual() { return $('team').value === NOT_LISTED || $('bib').value === NOT_LISTED; }
+
+  function missing() {
+    var m = [], who = radio('who');
+    if (!plan()) m.push('el plan');
+    if (!who) m.push('quién hace el pedido');
+    if (who === 'menor') return ['que el pedido lo haga su madre, padre o tutor/a'];
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($('email').value.trim())) m.push('un correo válido');
+    if ($('wa').value.replace(/\D/g, '').length < 8) m.push('el WhatsApp');
+    if (manual()) {
+      if (($('team').value === NOT_LISTED ? !$('m-team').value.trim() : false) || !$('m-bib').value.trim()) m.push('el equipo y el dorsal');
+    } else if (!player) m.push('el jugador/a');
+    var t = document.querySelectorAll('.t'), all = true; for (var i = 0; i < t.length; i++) if (!t[i].checked) all = false;
+    if (!all) m.push('aceptar los 5 términos');
+    return m;
+  }
+
+  function update() {
+    var p = plan(), who = radio('who');
+    $('past-wrap').hidden = p !== 'pasada';
+    $('minor').hidden = who !== 'menor';
+    $('rest').hidden = who === 'menor';
+    $('p3').disabled = who === 'menor';
+    $('m-team').closest('label').hidden = $('team').value !== NOT_LISTED;
+    var m = missing();
+    $('go').disabled = m.length > 0;
+    $('missing').textContent = m.length ? 'Falta: ' + m.join(', ') + '.' : '';
+  }
+
+  function orderId() {
+    var a = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', b = new Uint8Array(6), s = '';
+    crypto.getRandomValues(b); for (var i = 0; i < 6; i++) s += a[b[i] % a.length];
+    return 'BKB-' + s;
+  }
+
+  function submit(e) {
+    e.preventDefault(); if (missing().length) return update();
+    var p = plan(), id = orderId(), isManual = manual(), season = $('season').value;
+    var team = $('team').value === NOT_LISTED ? $('m-team').value.trim() : $('team').value;
+    var bib = isManual ? $('m-bib').value.trim() : player.bib;
+    var o = { id: id, plan: PLANS[p].name, season: label(season), cat: $('cat').value, team: team, bib: bib,
+              code: isManual ? 'por verificar' : player.id,
+              video: isManual ? 'por verificar' : player.video + ' de ' + player.games, at: new Date().toISOString() };
+    try { localStorage.setItem('bkb-pedido', JSON.stringify(o)); } catch (err) {}
+    $('o-id').textContent = id;
+    var sum = $('o-sum'); sum.innerHTML = '';
+    [['Plan', o.plan], ['Temporada', o.season], ['Categoría', o.cat], ['Equipo', o.team], ['Dorsal', '#' + o.bib],
+     ['Código del jugador/a', o.code], ['Partidos con video', o.video]].forEach(function (x) {
+      var dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = x[0]; dd.textContent = x[1]; sum.appendChild(dt); sum.appendChild(dd);
+    });
+    $('f').hidden = true; $('done').hidden = false; window.scrollTo(0, 0);
+    var link = PLANS[p].link;
+    if (link && !isManual) {
+      var url = link + (link.indexOf('?') < 0 ? '?' : '&') + 'client_reference_id=' + encodeURIComponent(id) +
+                '&prefilled_email=' + encodeURIComponent($('email').value.trim());
+      $('o-link').href = url; $('o-pay').hidden = false; $('o-dm').hidden = true;
+      var n = 6, t = setInterval(function () { n--; $('o-count').textContent = n; if (n <= 0) { clearInterval(t); location.href = url; } }, 1000);
+    } else {
+      var msg = 'Hola, quiero hacer el pedido ' + id + '.\nPlan: ' + o.plan + '\nTemporada: ' + o.season + '\nCategoría: ' + o.cat +
+                '\nEquipo: ' + o.team + '\nDorsal: #' + o.bib + '\nCódigo del jugador/a: ' + o.code;
+      $('o-pay').hidden = true; $('o-dm').hidden = false; $('o-msg').value = msg;
+      if (isManual) $('o-dm-why').textContent = 'Envíenos este mensaje por Instagram. Verificamos a su jugador/a y sus partidos con video, y después le mandamos el link de pago. Guarde su número de pedido.';
+      $('o-ig').href = 'https://ig.me/m/bkbfanssv?text=' + encodeURIComponent(msg);
+    }
+  }
+
+  $('o-copy').addEventListener('click', function () {
+    var m = $('o-msg'); m.select();
+    (navigator.clipboard ? navigator.clipboard.writeText(m.value) : Promise.reject()).then(function () { $('o-copy').textContent = 'Copiado'; })
+      .catch(function () { try { document.execCommand('copy'); $('o-copy').textContent = 'Copiado'; } catch (err) {} });
+  });
+  document.querySelectorAll('input[name=plan]').forEach(function (r) { r.addEventListener('change', function () { fillSeason(); update(); }); });
+  $('past').addEventListener('change', function () { fillSeason(); update(); });
+  $('season').addEventListener('change', function () { $('past').value = $('season').value; loadSeason(); update(); });
+  $('cat').addEventListener('change', fillTeams);
+  $('team').addEventListener('change', fillBibs);
+  $('bib').addEventListener('change', pickBib);
+  $('f').addEventListener('input', update);
+  $('f').addEventListener('change', update);
+  $('f').addEventListener('submit', submit);
+
+  fetch('assets/rosters/index.json').then(function (r) { return r.json(); }).then(function (d) {
+    idx = d;
+    pastSeasons().forEach(function (s) { $('past').appendChild(opt(s.season, s.label)); });
+    var c = current(); document.querySelectorAll('.cur-label').forEach(function (e) { e.textContent = c.label; });
+    var q = new URLSearchParams(location.search), qp = q.get('plan'), qs = q.get('temporada');
+    if (PLANS[qp]) document.querySelector('input[name=plan][value=' + qp + ']').checked = true;
+    if (qs && pastSeasons().some(function (s) { return s.season === qs; })) $('past').value = qs;
+    fillSeason(); update();
+  }).catch(function () { $('load-msg').textContent = 'No se pudo cargar el roster. Recargue la página o escríbanos por Instagram.'; });
+  update();
+</script>
+</body>
+</html>

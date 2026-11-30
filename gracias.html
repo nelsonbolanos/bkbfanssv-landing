@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pago recibido · bkbfanssv</title>
+  <meta name="theme-color" content="#0b1020" />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%2335d0ff' stroke-width='5'/%3E%3Cpath d='M14 32h36M32 14v36' stroke='%2335d0ff' stroke-width='4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+  <style>
+    .order { font-family: var(--head); font-size: clamp(2.4rem, 10vw, 3.6rem); color: var(--cyan); line-height: 1; margin: .3rem 0 .6rem; letter-spacing: .02em; }
+    .next { list-style: none; display: grid; gap: .9rem; margin: 1.5rem 0; }
+    .next li { display: grid; grid-template-columns: 42px 1fr; gap: .9rem; align-items: start; }
+    .next .n { font-family: var(--head); font-size: 1.5rem; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--panel2); color: var(--gold); border: 1px solid var(--line); }
+    .next b { display: block; }
+    .next span { color: var(--muted); font-size: .95rem; }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><b>bkb</b>fanssv</a>
+  </div>
+</nav>
+
+<main>
+  <div class="narrow">
+    <div class="kicker">Pago recibido</div>
+    <h1>¡Gracias! Ya estamos trabajando</h1>
+    <p class="lead">Stripe le envía el recibo por correo. Esto es lo que sigue:</p>
+
+    <div class="card" id="box" style="margin-top:1.5rem" hidden>
+      <div class="kicker" style="margin:0">Su número de pedido</div>
+      <div class="order" id="oid"></div>
+      <p class="hint" style="color:var(--muted);font-size:.9rem">Guárdelo: con él le atendemos más rápido por Instagram.</p>
+    </div>
+
+    <ol class="next">
+      <li><span class="n">1</span><div><b>El anuario, en minutos</b><span>En los planes de temporada, el informe en PDF de la temporada llega al correo que usó en el pago en unos minutos. Revise también la carpeta de spam.</span></div></li>
+      <li><span class="n">2</span><div><b>Los clips, en máximo 24 horas</b><span>Reels, cortes para reclutadores y clips de cada partido con video quedan en su carpeta privada de Google Drive, compartida solo con su correo. En el plan mensual, cada partido llega en máximo 72 h después de publicado su video.</span></div></li>
+      <li><span class="n">3</span><div><b>Usted confirma las jugadas</b><span>Le mandamos los clips para que confirme que son de su jugador/a. Si la planilla oficial se equivocó, lo corregimos.</span></div></li>
+    </ol>
+
+    <p class="lead">¿Algo no llegó o tiene una duda? Escríbanos por Instagram con su número de pedido.</p>
+    <a class="btn btn-ghost" href="https://ig.me/m/bkbfanssv" target="_blank" rel="noopener" style="margin-top:1rem">Escribir a @bkbfanssv</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; 2026 bkbfanssv · San Salvador, El Salvador · Cobro en dólares por Hypersolve Technologies FZCO vía Stripe</div>
+    <div class="links"><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a></div>
+  </div>
+</footer>
+
+<script>
+  try {
+    var o = JSON.parse(localStorage.getItem('bkb-pedido') || 'null');
+    if (o && o.id) { document.getElementById('oid').textContent = o.id; document.getElementById('box').hidden = false; }
+  } catch (e) {}
+</script>
+</body>
+</html>
