@@ -75,6 +75,8 @@
       .go .btn { width: auto; min-width: 320px; }
     }
   </style>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="19bfafce-2279-466e-95ea-44ace9c3e5b8" data-domains="bkbfanssv.info"></script>
+  <script defer src="assets/js/medicion.js"></script>
 </head>
 <body>
 
@@ -328,7 +330,20 @@
     $('go').disabled = m.length > 0;
     $('missing').textContent = m.length ? 'Falta: ' + m.join(', ') + '.' : '';
     $('ig-msg').hidden = igUser().ok;
+    pasos(m);
   }
+
+  // Medición (Umami): cada paso del formulario completo, una vez por visita. Solo el plan, sin datos personales.
+  var hechos = {};
+  function pasos(m) {
+    var p = plan(); if (!p) return;
+    var falta2 = m.filter(function (x) { return x !== 'el plan' && x !== 'aceptar los 5 términos'; }).length;
+    [[1, true], [2, !falta2], [3, !m.length]].forEach(function (s) {
+      if (s[1] && !hechos[s[0]] && (s[0] === 1 || hechos[s[0] - 1])) { hechos[s[0]] = 1; medir('pedido_paso_' + s[0], { plan: p }); }
+    });
+  }
+  function medir(n, d) { if (window.bkbTrack) window.bkbTrack(n, d); }
+  function origen() { try { return JSON.parse(sessionStorage.getItem('bkb-origen') || '{}'); } catch (e) { return {}; } }
 
   function igUser() {
     var v = $('ig').value.replace(/\s+/g, '').replace(/^(https?:\/\/)?(www\.)?instagram\.com\//i, '').replace(/^@/, '').replace(/[/?#].*$/, '');
@@ -367,7 +382,8 @@
     });
     var body = { id: id, plan: p, season: season, season_label: o.season, cat: o.cat, team: team, bib: bib,
                  code: isManual ? '' : player.id, manual: isManual, email: $('email').value.trim(), wa: $('wa').value.trim(),
-                 ig: ig, who: radio('who'), terms: terms };
+                 ig: ig, who: radio('who'), terms: terms, origen: origen() };
+    medir('pedido_enviado', { plan: p });
     var ctl = window.AbortController ? new AbortController() : null;
     if (ctl) setTimeout(function () { ctl.abort(); }, 8000);
     fetch(VENTA + '/pedido', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),

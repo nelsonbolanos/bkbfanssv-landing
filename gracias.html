@@ -16,6 +16,8 @@
     .next b { display: block; }
     .next span { color: var(--muted); font-size: .95rem; }
   </style>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="19bfafce-2279-466e-95ea-44ace9c3e5b8" data-domains="bkbfanssv.info" data-exclude-search="true"></script>
+  <script defer src="assets/js/medicion.js"></script>
 </head>
 <body>
 
@@ -60,6 +62,10 @@
     var o = JSON.parse(localStorage.getItem('bkb-pedido') || 'null');
     if (o && o.id) { document.getElementById('oid').textContent = o.id; document.getElementById('box').hidden = false; }
   } catch (e) {}
+  // Medición (Umami): solo el plan, sin datos personales.
+  addEventListener('DOMContentLoaded', function () {
+    if (window.bkbTrack) window.bkbTrack('pedido_completado', { plan: (o && o.plan) || '' });
+  });
 </script>
 </body>
 </html>
