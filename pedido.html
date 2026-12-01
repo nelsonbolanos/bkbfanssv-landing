@@ -190,7 +190,11 @@
 </footer>
 
 <script>
-  // Payment Links de Stripe.
+  // Servicio de venta (Cloud Run): registra el pedido y los términos aceptados y crea el checkout con 3D Secure.
+  // Si no responde, se usa el Payment Link de respaldo.
+  var VENTA = (function () { try { return localStorage.getItem('bkb-venta') || ''; } catch (e) { return ''; } })() ||
+              "https://bkb-venta-354774281747.us-central1.run.app";
+  // Payment Links de Stripe (respaldo).
   var STRIPE_MENSUAL = "https://buy.stripe.com/6oU14pfFWgFS6AE6wHbAs00";
   var STRIPE_TEMPORADA = "https://buy.stripe.com/fZu7sNalCexK9MQcV5bAs01";
   var STRIPE_PASADA = "https://buy.stripe.com/eVq5kFbpGdtG6AEf3dbAs02";
@@ -345,6 +349,19 @@
     var url = link + (link.indexOf('?') < 0 ? '?' : '&') + 'client_reference_id=' + encodeURIComponent(id) +
               '&prefilled_email=' + encodeURIComponent($('email').value.trim());
     $('o-link').href = url;
+    var terms = [].map.call(document.querySelectorAll('.t'), function (t) {
+      return { checked: t.checked, text: t.closest('label').textContent.trim() };
+    });
+    var body = { id: id, plan: p, season: season, season_label: o.season, cat: o.cat, team: team, bib: bib,
+                 code: isManual ? '' : player.id, manual: isManual, email: $('email').value.trim(), wa: $('wa').value.trim(),
+                 who: radio('who'), terms: terms };
+    var ctl = window.AbortController ? new AbortController() : null;
+    if (ctl) setTimeout(function () { ctl.abort(); }, 8000);
+    fetch(VENTA + '/pedido', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
+                               signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { return r.json(); })
+      .then(function (d) { if (d && d.url) { url = d.url; $('o-link').href = url; } })
+      .catch(function () {});
     if (isManual) $('o-why').innerHTML = 'Guarde este número. Antes de entregar verificamos a su jugador/a y sus partidos con video; si no tiene ninguno, le devolvemos el pago completo. Le llevamos al pago seguro de Stripe en <b id="o-count">6</b> s.';
     var n = 6, t = setInterval(function () { n--; $('o-count').textContent = n; if (n <= 0) { clearInterval(t); location.href = url; } }, 1000);
   }
