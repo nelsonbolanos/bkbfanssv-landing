@@ -149,6 +149,12 @@
             </div>
             <div class="alert">Lo verificamos a mano antes de cobrar: le escribimos para confirmar sus partidos con video y luego le mandamos el link de pago.</div>
           </div>
+
+          <label class="f" style="margin-top:1rem">Instagram del jugador/a (opcional)
+            <input type="text" id="ig" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="31" placeholder="@usuario" />
+          </label>
+          <p class="hint">Si tiene perfil, lo usamos para completar su trayectoria en el anuario (equipos, selecciones, logros). No lo seguimos, etiquetamos ni le escribimos sin su permiso.</p>
+          <p class="hint" id="ig-msg" hidden>Ese usuario no parece válido (solo letras, números, punto y guion bajo). Puede seguir sin él.</p>
         </div>
       </fieldset>
 
@@ -321,6 +327,12 @@
     var m = missing();
     $('go').disabled = m.length > 0;
     $('missing').textContent = m.length ? 'Falta: ' + m.join(', ') + '.' : '';
+    $('ig-msg').hidden = igUser().ok;
+  }
+
+  function igUser() {
+    var v = $('ig').value.replace(/\s+/g, '').replace(/^(https?:\/\/)?(www\.)?instagram\.com\//i, '').replace(/^@/, '').replace(/[/?#].*$/, '');
+    return { v: v, ok: !v || /^[A-Za-z0-9._]{1,30}$/.test(v) };
   }
 
   function orderId() {
@@ -334,14 +346,15 @@
     var p = plan(), id = orderId(), isManual = manual(), season = $('season').value;
     var team = $('team').value === NOT_LISTED ? $('m-team').value.trim() : $('team').value;
     var bib = isManual ? $('m-bib').value.trim() : player.bib;
+    var ig = igUser(); ig = ig.ok ? ig.v : '';
     var o = { id: id, plan: PLANS[p].name, season: label(season), cat: $('cat').value, team: team, bib: bib,
               code: isManual ? 'por verificar' : player.id,
-              video: isManual ? 'por verificar' : player.video + ' de ' + player.games, at: new Date().toISOString() };
+              video: isManual ? 'por verificar' : player.video + ' de ' + player.games, ig: ig, at: new Date().toISOString() };
     try { localStorage.setItem('bkb-pedido', JSON.stringify(o)); } catch (err) {}
     $('o-id').textContent = id;
     var sum = $('o-sum'); sum.innerHTML = '';
     [['Plan', o.plan], ['Temporada', o.season], ['Categoría', o.cat], ['Equipo', o.team], ['Dorsal', '#' + o.bib],
-     ['Código del jugador/a', o.code], ['Partidos con video', o.video]].forEach(function (x) {
+     ['Código del jugador/a', o.code], ['Partidos con video', o.video]].concat(ig ? [['Instagram', '@' + ig]] : []).forEach(function (x) {
       var dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = x[0]; dd.textContent = x[1]; sum.appendChild(dt); sum.appendChild(dd);
     });
     $('f').hidden = true; $('done').hidden = false; window.scrollTo(0, 0);
@@ -354,7 +367,7 @@
     });
     var body = { id: id, plan: p, season: season, season_label: o.season, cat: o.cat, team: team, bib: bib,
                  code: isManual ? '' : player.id, manual: isManual, email: $('email').value.trim(), wa: $('wa').value.trim(),
-                 who: radio('who'), terms: terms };
+                 ig: ig, who: radio('who'), terms: terms };
     var ctl = window.AbortController ? new AbortController() : null;
     if (ctl) setTimeout(function () { ctl.abort(); }, 8000);
     fetch(VENTA + '/pedido', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
