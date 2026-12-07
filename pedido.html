@@ -260,7 +260,11 @@
   function fillCats() {
     var d = rosters[$('season').value]; resetFrom('cat');
     var cats = {}; d.players.forEach(function (p) { cats[p.cat] = 1; });
-    CAT_ORDER.filter(function (c) { return cats[c]; }).forEach(function (c) { $('cat').appendChild(opt(c, c)); });
+    // temporada pasada: una categoría sin ningún partido con video no se puede pedir (ni por «No aparece»)
+    CAT_ORDER.filter(function (c) { return cats[c]; }).forEach(function (c) {
+      var none = !d.current && d.by_cat && d.by_cat[c] && !d.by_cat[c].games_video;
+      $('cat').appendChild(opt(c, none ? c + ' · sin video esta temporada' : c, none));
+    });
     $('cat').disabled = false;
     var pct = Math.round(100 * d.games_video / Math.max(1, d.games));
     $('load-msg').textContent = d.label + ': ' + d.games_video + ' de ' + d.games + ' partidos tienen video (' + pct + ' %).';
@@ -269,8 +273,13 @@
 
   function fillTeams() {
     resetFrom('team'); var c = $('cat').value; if (!c) return update();
-    var teams = {}; rows().forEach(function (p) { if (p.cat === c) teams[p.team] = 1; });
-    Object.keys(teams).sort().forEach(function (t) { $('team').appendChild(opt(t, t)); });
+    var d = rosters[$('season').value], teams = {};
+    rows().forEach(function (p) { if (p.cat === c) teams[p.team] = (teams[p.team] || 0) + (p.video ? 1 : 0); });
+    // temporada pasada: un equipo sin ninguna jugadora/jugador con video tampoco se puede pedir
+    Object.keys(teams).sort().forEach(function (t) {
+      var none = !d.current && !teams[t];
+      $('team').appendChild(opt(t, none ? t + ' · sin video esta temporada' : t, none));
+    });
     $('team').appendChild(opt(NOT_LISTED, 'No aparece mi equipo'));
     $('team').disabled = false; update();
   }
