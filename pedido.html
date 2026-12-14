@@ -184,7 +184,7 @@
       <div class="order" id="o-id"></div>
       <dl class="sum" id="o-sum"></dl>
       <div id="o-pay">
-        <p class="hint" style="margin-bottom:.9rem" id="o-why">Guarde este número. Le llevamos al pago seguro de Stripe en <b id="o-count">6</b> s.</p>
+        <p class="hint" style="margin-bottom:.9rem" id="o-why">Guarde este número. Le llevamos al pago seguro en <b id="o-count">6</b> s.</p>
         <a class="btn btn-primary" id="o-link" href="#" style="width:100%">Ir al pago con tarjeta</a>
       </div>
     </section>
@@ -386,7 +386,6 @@
     var link = PLANS[p].link;
     var url = link + (link.indexOf('?') < 0 ? '?' : '&') + 'client_reference_id=' + encodeURIComponent(id) +
               '&prefilled_email=' + encodeURIComponent($('email').value.trim());
-    $('o-link').href = url;
     var terms = [].map.call(document.querySelectorAll('.t'), function (t) {
       return { checked: t.checked, text: t.closest('label').textContent.trim() };
     });
@@ -394,15 +393,22 @@
                  code: isManual ? '' : player.id, manual: isManual, email: $('email').value.trim(), wa: $('wa').value.trim(),
                  ig: ig, who: radio('who'), terms: terms, origen: origen() };
     medir('pedido_enviado', { plan: p });
+    // the service answers with the Wompi link (main) and can take ~10 s on a cold start: never leave before it answers;
+    // the generic Stripe link is only the fallback if it fails or does not answer in 25 s
     var ctl = window.AbortController ? new AbortController() : null;
-    if (ctl) setTimeout(function () { ctl.abort(); }, 8000);
+    if (ctl) setTimeout(function () { ctl.abort(); }, 25000);
+    var ready = false, n = 6;
     fetch(VENTA + '/pedido', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
                                signal: ctl ? ctl.signal : undefined })
       .then(function (r) { return r.json(); })
       .then(function (d) { if (d && d.url) { url = d.url; $('o-link').href = url; } })
-      .catch(function () {});
-    if (isManual) $('o-why').innerHTML = 'Guarde este número. Antes de entregar verificamos a su jugador/a y sus partidos con video; si no tiene ninguno, le devolvemos el pago completo. Le llevamos al pago seguro de Stripe en <b id="o-count">6</b> s.';
-    var n = 6, t = setInterval(function () { n--; $('o-count').textContent = n; if (n <= 0) { clearInterval(t); location.href = url; } }, 1000);
+      .catch(function () {})
+      .then(function () { ready = true; $('o-link').href = url; if (n <= 0) location.href = url; });
+    if (isManual) $('o-why').innerHTML = 'Guarde este número. Antes de entregar verificamos a su jugador/a y sus partidos con video; si no tiene ninguno, le devolvemos el pago completo. Le llevamos al pago seguro en <b id="o-count">6</b> s.';
+    var t = setInterval(function () {
+      if (n > 0) { n--; $('o-count').textContent = n; }
+      if (n <= 0) { clearInterval(t); if (ready) location.href = url; else $('o-count').textContent = 'unos segundos'; }
+    }, 1000);
   }
 
   document.querySelectorAll('input[name=plan]').forEach(function (r) { r.addEventListener('change', function () { fillSeason(); update(); }); });
