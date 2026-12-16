@@ -1,0 +1,1316 @@
+{
+ "_nota": "Catálogo neutral de academias de las Ligas de Desarrollo fesabal (Clausura 2026). Orden alfabético. instagram: solo handles confirmados (lista vacía = por confirmar). lat/lng: centro aproximado del municipio, solo cuando el nombre del club deja clara la ubicación (null = por confirmar). equipos: categoría + rama (M/F).",
+ "temporada": "Clausura 2026",
+ "actualizado": "2026-12-16",
+ "academias": [
+  {
+   "nombre": "Academia Ballers",
+   "categorias": [
+    "U14"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U14M"
+   ],
+   "nombres_fesabal": [
+    "ACADEMIA BALLERS"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "academiaballers_bkb"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Academia Duke",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "ACADEMIA DUKE"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Águilas Sonsonate (Águilas B.C. / Águilas Academy)",
+   "categorias": [
+    "U14"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M"
+   ],
+   "nombres_fesabal": [
+    "ÁGUILAS ACADEMY",
+    "ÁGUILAS B.C."
+   ],
+   "municipio": "Sonsonate",
+   "departamento": "Sonsonate",
+   "lat": 13.7189,
+   "lng": -89.7242,
+   "aproximado": true,
+   "instagram": [
+    "aguilassonsonate2026"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "AML",
+   "categorias": [
+    "U14",
+    "U16"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M",
+    "U16M"
+   ],
+   "nombres_fesabal": [
+    "AML"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "aml_bkb_club"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "APG Bulldogs",
+   "categorias": [
+    "U18",
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U18M",
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "APG BULLDOGS"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "apgbulldogs_sv"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Batanecas",
+   "categorias": [
+    "U14"
+   ],
+   "ramas": [
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F"
+   ],
+   "nombres_fesabal": [
+    "BATANECAS"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "batanecas.bc"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Biomedical BKB",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "BIOMEDICAL BKB"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Brujos de Izalco",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "BRUJOS DE IZALCO"
+   ],
+   "municipio": "Izalco",
+   "departamento": "Sonsonate",
+   "lat": 13.7447,
+   "lng": -89.6731,
+   "aproximado": true,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Bulldogs",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "BULLDOGS"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": "En U21 masculino juegan APG Bulldogs y Bulldogs como equipos distintos."
+  },
+  {
+   "nombre": "Capitalinos 503 / CAPS",
+   "categorias": [
+    "U14",
+    "U16",
+    "U21"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M",
+    "U16F",
+    "U16M",
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "CAPITALINOS 503",
+    "CAPS"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "capitalinos503_bkb_club"
+   ],
+   "buscando_jugadores": null,
+   "notas": "CAPS es el segundo equipo de Capitalinos 503."
+  },
+  {
+   "nombre": "Club BKB Jaguares",
+   "categorias": [
+    "U14"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M"
+   ],
+   "nombres_fesabal": [
+    "CLUB BKB JAGUARES"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "club.jaguares.bkb.sv"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Club FSB",
+   "categorias": [
+    "U18"
+   ],
+   "ramas": [
+    "Femenino"
+   ],
+   "equipos": [
+    "U18F"
+   ],
+   "nombres_fesabal": [
+    "CLUB FSB"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "club_fsb"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Cojute",
+   "categorias": [
+    "U16"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U16M"
+   ],
+   "nombres_fesabal": [
+    "COJUTE"
+   ],
+   "municipio": "Cojutepeque",
+   "departamento": "Cuscatlán",
+   "lat": 13.7167,
+   "lng": -88.9333,
+   "aproximado": true,
+   "instagram": [
+    "cojute_sub16"
+   ],
+   "buscando_jugadores": null,
+   "notas": "Instagram de su equipo U16."
+  },
+  {
+   "nombre": "Colegio San Francisco de Asís",
+   "categorias": [
+    "U14",
+    "U16"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M",
+    "U16F",
+    "U16M"
+   ],
+   "nombres_fesabal": [
+    "COL. SAN FCO DE ASÍS"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "c.s.f.a._agape"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Cougars",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "COUGARS"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Delgadense School",
+   "categorias": [
+    "U14",
+    "U16"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U16M"
+   ],
+   "nombres_fesabal": [
+    "DELGADENSE SCHOOL"
+   ],
+   "municipio": "Ciudad Delgado",
+   "departamento": "San Salvador",
+   "lat": 13.7244,
+   "lng": -89.1703,
+   "aproximado": true,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Don Bosco",
+   "categorias": [
+    "U14",
+    "U16"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U14M",
+    "U16M"
+   ],
+   "nombres_fesabal": [
+    "DON BOSCO"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Dragons",
+   "categorias": [
+    "U14",
+    "U18"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U18M"
+   ],
+   "nombres_fesabal": [
+    "DRAGONS"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "dragons.sub14fem",
+    "sub18.dragons"
+   ],
+   "buscando_jugadores": null,
+   "notas": "Una cuenta por equipo: U14 femenino y U18 masculino (también @dragons_sub21)."
+  },
+  {
+   "nombre": "Eagles Basketball",
+   "categorias": [
+    "U18"
+   ],
+   "ramas": [
+    "Femenino"
+   ],
+   "equipos": [
+    "U18F"
+   ],
+   "nombres_fesabal": [
+    "EAGLES BASKETBALL"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "El Cambio B.C.",
+   "categorias": [
+    "U16",
+    "U18"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U16M",
+    "U18M"
+   ],
+   "nombres_fesabal": [
+    "EL CAMBIO B.C."
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "bkb.elcambio"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "El Origen B.C.",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "EL ORIGEN B.C."
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Fusalmo",
+   "categorias": [
+    "U14",
+    "U16",
+    "U18",
+    "U21"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M",
+    "U16F",
+    "U18M",
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "FUSALMO"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "adfusalmo"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Gorillaz",
+   "categorias": [
+    "U14",
+    "U16",
+    "U18"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M",
+    "U16F",
+    "U16M",
+    "U18F",
+    "U18M"
+   ],
+   "nombres_fesabal": [
+    "GORILLAZ"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "goriladeportess"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Juayúa B.C.",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "JUAYÚA B.C."
+   ],
+   "municipio": "Juayúa",
+   "departamento": "Sonsonate",
+   "lat": 13.8411,
+   "lng": -89.7456,
+   "aproximado": true,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "La Paz Este",
+   "categorias": [
+    "U14",
+    "U18"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M",
+    "U18F",
+    "U18M"
+   ],
+   "nombres_fesabal": [
+    "LA PAZ ESTE"
+   ],
+   "municipio": "La Paz Este",
+   "departamento": "La Paz",
+   "lat": 13.5,
+   "lng": -88.8667,
+   "aproximado": true,
+   "instagram": [
+    "lapazeste_u18"
+   ],
+   "buscando_jugadores": null,
+   "notas": "Instagram de su equipo U18 (también tienen @lapazeste_u21); no conocemos cuenta de U14."
+  },
+  {
+   "nombre": "Leones N&A",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "LEONES N&A"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Lobos de Quezalte",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "LOBOS DE QUEZALTE"
+   ],
+   "municipio": "Quezaltepeque",
+   "departamento": "La Libertad",
+   "lat": 13.835,
+   "lng": -89.2744,
+   "aproximado": true,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Masferrer / CECAM",
+   "categorias": [
+    "U14",
+    "U16",
+    "U18"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M",
+    "U16F",
+    "U16M",
+    "U18M"
+   ],
+   "nombres_fesabal": [
+    "CECAM",
+    "MASFERRER"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": "Centro Escolar Católico Alberto Masferrer; en fesabal juegan como Masferrer y CECAM."
+  },
+  {
+   "nombre": "Mystics Belén",
+   "categorias": [
+    "U14"
+   ],
+   "ramas": [
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F"
+   ],
+   "nombres_fesabal": [
+    "MYSTICS BELÉN"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Nejapa B.C.",
+   "categorias": [
+    "U18",
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U18M",
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "NEJAPA B.C."
+   ],
+   "municipio": "Nejapa",
+   "departamento": "San Salvador",
+   "lat": 13.8167,
+   "lng": -89.2333,
+   "aproximado": true,
+   "instagram": [
+    "nejapabc_"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "On Fire",
+   "categorias": [
+    "U14",
+    "U16"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14M",
+    "U16F",
+    "U16M"
+   ],
+   "nombres_fesabal": [
+    "ON FIRE"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "academia_onfire_"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Ravens San Julián",
+   "categorias": [
+    "U16"
+   ],
+   "ramas": [
+    "Femenino"
+   ],
+   "equipos": [
+    "U16F"
+   ],
+   "nombres_fesabal": [
+    "RAVENS SAN JULIÁN"
+   ],
+   "municipio": "San Julián",
+   "departamento": "Sonsonate",
+   "lat": 13.7,
+   "lng": -89.5667,
+   "aproximado": true,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Salvadoreñas B.C. / Capitalinas B.C.",
+   "categorias": [
+    "U16"
+   ],
+   "ramas": [
+    "Femenino"
+   ],
+   "equipos": [
+    "U16F"
+   ],
+   "nombres_fesabal": [
+    "CAPITALINAS B.C.",
+    "SALVADOREÑAS B.C."
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "salvadorenas.bc",
+    "capitalinasbc"
+   ],
+   "buscando_jugadores": null,
+   "notas": "Capitalinas B.C. y Salvadoreñas B.C. son el mismo club."
+  },
+  {
+   "nombre": "Salvadoreños B.C.",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "SALVADOREÑOS B.C."
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "San Marcos",
+   "categorias": [
+    "U18"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U18M"
+   ],
+   "nombres_fesabal": [
+    "SAN MARCOS"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "San Salvador B.C.",
+   "categorias": [
+    "U14",
+    "U16",
+    "U18",
+    "U21"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M",
+    "U16M",
+    "U18M",
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "SAN SALVADOR B.C."
+   ],
+   "municipio": "San Salvador",
+   "departamento": "San Salvador",
+   "lat": 13.6929,
+   "lng": -89.2182,
+   "aproximado": true,
+   "instagram": [
+    "sansalvadorbc"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "San Salvador Sur",
+   "categorias": [
+    "U16",
+    "U18"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U16M",
+    "U18M"
+   ],
+   "nombres_fesabal": [
+    "SAN SALVADOR SUR"
+   ],
+   "municipio": "San Salvador Sur",
+   "departamento": "San Salvador",
+   "lat": 13.6589,
+   "lng": -89.1825,
+   "aproximado": true,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Santa Ana City",
+   "categorias": [
+    "U14"
+   ],
+   "ramas": [
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F"
+   ],
+   "nombres_fesabal": [
+    "SANTA ANA CITY"
+   ],
+   "municipio": "Santa Ana",
+   "departamento": "Santa Ana",
+   "lat": 13.9942,
+   "lng": -89.5597,
+   "aproximado": true,
+   "instagram": [
+    "santaanacitybasketballacademy"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Santa Inés",
+   "categorias": [
+    "U14",
+    "U18"
+   ],
+   "ramas": [
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U18F"
+   ],
+   "nombres_fesabal": [
+    "SANTA INÉS"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "santaines.csi"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Santa Tecla Elite",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "SANTA TECLA ELITE"
+   ],
+   "municipio": "Santa Tecla",
+   "departamento": "La Libertad",
+   "lat": 13.6769,
+   "lng": -89.2797,
+   "aproximado": true,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Santa Tecla IMDELS",
+   "categorias": [
+    "U14",
+    "U16",
+    "U18",
+    "U21"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M",
+    "U16F",
+    "U16M",
+    "U18M",
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "SANTA TECLA IMDELS"
+   ],
+   "municipio": "Santa Tecla",
+   "departamento": "La Libertad",
+   "lat": 13.6769,
+   "lng": -89.2797,
+   "aproximado": true,
+   "instagram": [
+    "santateclabkb"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Santanecos B.C.",
+   "categorias": [
+    "U14",
+    "U16",
+    "U18",
+    "U21"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M",
+    "U16F",
+    "U16M",
+    "U18M",
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "SANTANECOS B.C."
+   ],
+   "municipio": "Santa Ana",
+   "departamento": "Santa Ana",
+   "lat": 13.9942,
+   "lng": -89.5597,
+   "aproximado": true,
+   "instagram": [
+    "santanecosbasketballclub"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Santiagueño B.C.",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "SANTIAGUEÑO B.C."
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Seven / Seven Academy",
+   "categorias": [
+    "U14",
+    "U16",
+    "U18",
+    "U21"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14M",
+    "U16M",
+    "U18F",
+    "U18M",
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "SEVEN",
+    "SEVEN ACADEMY"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "se7enbkbclub"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Sivar Sports Academy / CTC BKB Club",
+   "categorias": [
+    "U14",
+    "U16",
+    "U18"
+   ],
+   "ramas": [
+    "Masculino",
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U14M",
+    "U16F",
+    "U16M",
+    "U18F",
+    "U18M"
+   ],
+   "nombres_fesabal": [
+    "CTC BKB CLUB",
+    "SIVAR SPORTS ACADEMY"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "sivarsportsacademy"
+   ],
+   "buscando_jugadores": null,
+   "notas": "Sivar Sports Academy y CTC BKB Club comparten academia; en fesabal juegan como equipos separados."
+  },
+  {
+   "nombre": "Sprtns",
+   "categorias": [
+    "U16",
+    "U18"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U16M",
+    "U18M"
+   ],
+   "nombres_fesabal": [
+    "SPRTNS"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "sprtns_basketball_sv"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Tigres",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "TIGRES"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "tigreselsalvador"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Wolves Academy",
+   "categorias": [
+    "U21"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U21M"
+   ],
+   "nombres_fesabal": [
+    "WOLVES ACADEMY"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "academy_wolves_sv"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  },
+  {
+   "nombre": "Wonder BKB Academy",
+   "categorias": [
+    "U14",
+    "U16"
+   ],
+   "ramas": [
+    "Femenino"
+   ],
+   "equipos": [
+    "U14F",
+    "U16F"
+   ],
+   "nombres_fesabal": [
+    "WONDER BKB ACADEMY"
+   ],
+   "municipio": null,
+   "departamento": null,
+   "lat": null,
+   "lng": null,
+   "aproximado": false,
+   "instagram": [
+    "wonderbasketballacademy"
+   ],
+   "buscando_jugadores": null,
+   "notas": ""
+  }
+ ]
+}
