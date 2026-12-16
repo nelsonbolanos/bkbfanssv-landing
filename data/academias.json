@@ -1,5 +1,5 @@
 {
- "_nota": "Catálogo neutral de academias de las Ligas de Desarrollo fesabal (Clausura 2026). Orden alfabético. instagram: solo handles confirmados (lista vacía = por confirmar). lat/lng: centro aproximado del municipio, solo cuando el nombre del club deja clara la ubicación (null = por confirmar). equipos: categoría + rama (M/F).",
+ "_nota": "Catálogo neutral de academias de las Ligas de Desarrollo fesabal (Clausura 2026). Orden alfabético. instagram: solo handles confirmados (lista vacía = por confirmar). lat/lng: centro aproximado del municipio, solo cuando el nombre del club deja clara la ubicación (null = por confirmar). equipos: categoría + rama (M/F). precision: \"municipio\" = el punto es el centro del municipio (aprox.); \"sede\" = coordenadas exactas de la cancha o sede (pin propio, sin \"aprox.\").",
  "temporada": "Clausura 2026",
  "actualizado": "2026-12-16",
  "academias": [
@@ -22,6 +22,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "academiaballers_bkb"
    ],
@@ -53,6 +54,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -84,6 +86,7 @@
    "lat": 13.7189,
    "lng": -89.7242,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [
     "aguilassonsonate2026"
    ],
@@ -118,6 +121,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "aml_bkb_club"
    ],
@@ -152,6 +156,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "apgbulldogs_sv"
    ],
@@ -184,6 +189,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "batanecas.bc"
    ],
@@ -216,6 +222,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -243,6 +250,7 @@
    "lat": 13.7447,
    "lng": -89.6731,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -272,6 +280,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "En U21 masculino juegan APG Bulldogs y Bulldogs como equipos distintos.",
@@ -307,6 +316,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "capitalinos503_bkb_club"
    ],
@@ -340,6 +350,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "club.jaguares.bkb.sv"
    ],
@@ -372,6 +383,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "club_fsb"
    ],
@@ -404,6 +416,7 @@
    "lat": 13.7167,
    "lng": -88.9333,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [
     "cojute_sub16"
    ],
@@ -439,6 +452,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "c.s.f.a._agape"
    ],
@@ -471,6 +485,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -503,6 +518,7 @@
    "lat": 13.7244,
    "lng": -89.1703,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -534,6 +550,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -566,6 +583,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "dragons.sub14fem",
     "sub18.dragons"
@@ -598,6 +616,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -627,6 +646,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "bkb.elcambio"
    ],
@@ -658,6 +678,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -693,6 +714,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "adfusalmo"
    ],
@@ -734,6 +756,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "goriladeportess"
    ],
@@ -764,6 +787,7 @@
    "lat": 13.8411,
    "lng": -89.7456,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -796,6 +820,7 @@
    "lat": 13.5,
    "lng": -88.8667,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [
     "lapazeste_u18"
    ],
@@ -828,6 +853,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -855,6 +881,7 @@
    "lat": 13.835,
    "lng": -89.2744,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -890,6 +917,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "Centro Escolar Católico Alberto Masferrer; en fesabal juegan como Masferrer y CECAM.",
@@ -919,6 +947,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -948,6 +977,7 @@
    "lat": 13.8167,
    "lng": -89.2333,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [
     "nejapabc_"
    ],
@@ -982,6 +1012,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "academia_onfire_"
    ],
@@ -1014,6 +1045,7 @@
    "lat": 13.7,
    "lng": -89.5667,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -1042,6 +1074,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "salvadorenas.bc",
     "capitalinasbc"
@@ -1075,6 +1108,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -1102,6 +1136,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -1137,6 +1172,7 @@
    "lat": 13.6929,
    "lng": -89.2182,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [
     "sansalvadorbc"
    ],
@@ -1171,6 +1207,7 @@
    "lat": 13.6589,
    "lng": -89.1825,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -1200,6 +1237,7 @@
    "lat": 13.9942,
    "lng": -89.5597,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [
     "santaanacitybasketballacademy"
    ],
@@ -1232,6 +1270,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "santaines.csi"
    ],
@@ -1264,6 +1303,7 @@
    "lat": 13.6769,
    "lng": -89.2797,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -1302,6 +1342,7 @@
    "lat": 13.6769,
    "lng": -89.2797,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [
     "santateclabkb"
    ],
@@ -1342,6 +1383,7 @@
    "lat": 13.9942,
    "lng": -89.5597,
    "aproximado": true,
+   "precision": "municipio",
    "instagram": [
     "santanecosbasketballclub"
    ],
@@ -1372,6 +1414,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [],
    "buscando_jugadores": null,
    "notas": "",
@@ -1408,6 +1451,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "se7enbkbclub"
    ],
@@ -1448,6 +1492,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "sivarsportsacademy"
    ],
@@ -1481,6 +1526,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "sprtns_basketball_sv"
    ],
@@ -1513,6 +1559,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "tigreselsalvador"
    ],
@@ -1543,6 +1590,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "academy_wolves_sv"
    ],
@@ -1575,6 +1623,7 @@
    "lat": null,
    "lng": null,
    "aproximado": false,
+   "precision": "municipio",
    "instagram": [
     "wonderbasketballacademy"
    ],
