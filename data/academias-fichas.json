@@ -1,0 +1,4869 @@
+{
+ "_nota": "Generado por scripts/academias_datos.py desde las estadísticas oficiales de fesabal; no editar a mano.",
+ "temporada": "Clausura 2026",
+ "actualizado": "2026-12-16",
+ "fichas": {
+  "ballers": {
+   "nombre": "Academia Ballers",
+   "historial": [
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14M"
+     ],
+     "playoffs": []
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14M",
+      "16F"
+     ],
+     "playoffs": [
+      {
+       "cat": "14M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14M",
+      "equipo": "ACADEMIA BALLERS 14M",
+      "pg": 9,
+      "pp": 0
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "14M",
+      "equipo": "ACADEMIA BALLERS 14M",
+      "rival": "Colegio San Francisco de Asís",
+      "pf": 44,
+      "pc": 35
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "14M",
+      "equipo": "ACADEMIA BALLERS 14M",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 38,
+      "pc": 30
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "14M",
+      "equipo": "ACADEMIA BALLERS 14M",
+      "rival": "Don Bosco",
+      "pf": 55,
+      "pc": 32
+     },
+     {
+      "fecha": "2026-11-21",
+      "cat": "14M",
+      "equipo": "ACADEMIA BALLERS 14M",
+      "rival": "La Paz Este",
+      "pf": 70,
+      "pc": 36
+     },
+     {
+      "fecha": "2026-11-15",
+      "cat": "14M",
+      "equipo": "ACADEMIA BALLERS 14M",
+      "rival": "Santanecos B.C.",
+      "pf": 41,
+      "pc": 38
+     },
+     {
+      "fecha": "2026-11-08",
+      "cat": "14M",
+      "equipo": "ACADEMIA BALLERS 14M",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 54,
+      "pc": 50
+     }
+    ]
+   }
+  },
+  "duke": {
+   "nombre": "Academia Duke",
+   "historial": [
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "21M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "ACADEMIA DUKE",
+      "pg": 0,
+      "pp": 6
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-11",
+      "cat": "21M",
+      "equipo": "ACADEMIA DUKE",
+      "rival": "El Origen B.C.",
+      "pf": 61,
+      "pc": 63
+     },
+     {
+      "fecha": "2026-12-03",
+      "cat": "21M",
+      "equipo": "ACADEMIA DUKE",
+      "rival": "Lobos de Quezalte",
+      "pf": 49,
+      "pc": 57
+     },
+     {
+      "fecha": "2026-11-27",
+      "cat": "21M",
+      "equipo": "ACADEMIA DUKE",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 25,
+      "pc": 118
+     },
+     {
+      "fecha": "2026-11-19",
+      "cat": "21M",
+      "equipo": "ACADEMIA DUKE",
+      "rival": "San Salvador B.C.",
+      "pf": 44,
+      "pc": 118
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "21M",
+      "equipo": "ACADEMIA DUKE",
+      "rival": "Leones N&A",
+      "pf": 45,
+      "pc": 57
+     },
+     {
+      "fecha": "2026-11-07",
+      "cat": "21M",
+      "equipo": "ACADEMIA DUKE",
+      "rival": "APG Bulldogs",
+      "pf": 38,
+      "pc": 97
+     }
+    ]
+   }
+  },
+  "aguilas-sonsonate": {
+   "nombre": "Águilas Sonsonate (Águilas B.C. / Águilas Academy)",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "ÁGUILAS ACADEMY 14F",
+      "pg": 0,
+      "pp": 9
+     },
+     {
+      "cat": "14F",
+      "equipo": "ÁGUILAS B.C. 14F",
+      "pg": 2,
+      "pp": 7
+     },
+     {
+      "cat": "14M",
+      "equipo": "ÁGUILAS B.C. 14M",
+      "pg": 2,
+      "pp": 7
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "ÁGUILAS ACADEMY 14F",
+      "rival": "San Salvador B.C.",
+      "pf": 4,
+      "pc": 52
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "ÁGUILAS B.C. 14F",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 21,
+      "pc": 33
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "ÁGUILAS B.C. 14M",
+      "rival": "San Salvador B.C.",
+      "pf": 39,
+      "pc": 41
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "14F",
+      "equipo": "ÁGUILAS ACADEMY 14F",
+      "rival": "Águilas Sonsonate (Águilas B.C. / Águilas Academy)",
+      "pf": 18,
+      "pc": 38
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "14F",
+      "equipo": "ÁGUILAS B.C. 14F",
+      "rival": "Águilas Sonsonate (Águilas B.C. / Águilas Academy)",
+      "pf": 38,
+      "pc": 18
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "14M",
+      "equipo": "ÁGUILAS B.C. 14M",
+      "rival": "Seven / Seven Academy",
+      "pf": 42,
+      "pc": 41
+     }
+    ]
+   }
+  },
+  "aml": {
+   "nombre": "AML",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14F",
+      "14M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "14M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14F",
+      "14M",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "14M",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "14M"
+     ],
+     "playoffs": []
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "AML 14F",
+      "pg": 4,
+      "pp": 4
+     },
+     {
+      "cat": "14M",
+      "equipo": "AML 14M",
+      "pg": 2,
+      "pp": 7
+     },
+     {
+      "cat": "16M",
+      "equipo": "AML 16M",
+      "pg": 5,
+      "pp": 4
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "AML 14F",
+      "rival": "Santa Inés",
+      "pf": 45,
+      "pc": 18
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "AML 14M",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 33,
+      "pc": 26
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "16M",
+      "equipo": "AML 16M",
+      "rival": "San Salvador B.C.",
+      "pf": 32,
+      "pc": 35
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14F",
+      "equipo": "AML 14F",
+      "rival": "Gorillaz",
+      "pf": 24,
+      "pc": 52
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14M",
+      "equipo": "AML 14M",
+      "rival": "Gorillaz",
+      "pf": 39,
+      "pc": 52
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "16M",
+      "equipo": "AML 16M",
+      "rival": "Colegio San Francisco de Asís",
+      "pf": 38,
+      "pc": 40
+     }
+    ]
+   }
+  },
+  "apg-bulldogs": {
+   "nombre": "APG Bulldogs",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "16M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "16M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "18M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "18M",
+       "resultado": "Subcampeón"
+      },
+      {
+       "cat": "21M",
+       "resultado": "Subcampeón"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "18M",
+      "equipo": "APG BULLDOGS 18M",
+      "pg": 5,
+      "pp": 4
+     },
+     {
+      "cat": "21M",
+      "equipo": "APG BULLDOGS",
+      "pg": 4,
+      "pp": 2
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "18M",
+      "equipo": "APG BULLDOGS 18M",
+      "rival": "La Paz Este",
+      "pf": 39,
+      "pc": 53
+     },
+     {
+      "fecha": "2026-12-11",
+      "cat": "21M",
+      "equipo": "APG BULLDOGS",
+      "rival": "Fusalmo",
+      "pf": 65,
+      "pc": 63
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "18M",
+      "equipo": "APG BULLDOGS 18M",
+      "rival": "San Marcos",
+      "pf": 38,
+      "pc": 15
+     },
+     {
+      "fecha": "2026-12-04",
+      "cat": "21M",
+      "equipo": "APG BULLDOGS",
+      "rival": "El Origen B.C.",
+      "pf": 64,
+      "pc": 60
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "18M",
+      "equipo": "APG BULLDOGS 18M",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 30,
+      "pc": 40
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "21M",
+      "equipo": "APG BULLDOGS",
+      "rival": "Lobos de Quezalte",
+      "pf": 68,
+      "pc": 61
+     }
+    ]
+   }
+  },
+  "batanecas": {
+   "nombre": "Batanecas",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "21F"
+     ],
+     "playoffs": [
+      {
+       "cat": "21F",
+       "resultado": "Subcampeón"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "21F"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "BATANECAS 14F",
+      "pg": 6,
+      "pp": 2
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "BATANECAS 14F",
+      "rival": "Delgadense School",
+      "pf": 48,
+      "pc": 24
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14F",
+      "equipo": "BATANECAS 14F",
+      "rival": "La Paz Este",
+      "pf": 71,
+      "pc": 3
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "14F",
+      "equipo": "BATANECAS 14F",
+      "rival": "Colegio San Francisco de Asís",
+      "pf": 55,
+      "pc": 32
+     },
+     {
+      "fecha": "2026-11-22",
+      "cat": "14F",
+      "equipo": "BATANECAS 14F",
+      "rival": "Santa Inés",
+      "pf": 33,
+      "pc": 27
+     },
+     {
+      "fecha": "2026-11-08",
+      "cat": "14F",
+      "equipo": "BATANECAS 14F",
+      "rival": "Masferrer / CECAM",
+      "pf": 22,
+      "pc": 41
+     },
+     {
+      "fecha": "2026-10-24",
+      "cat": "14F",
+      "equipo": "BATANECAS 14F",
+      "rival": "AML",
+      "pf": 23,
+      "pc": 19
+     }
+    ]
+   }
+  },
+  "biomedical": {
+   "nombre": "Biomedical BKB",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "BIOMEDICAL BKB",
+      "pg": 3,
+      "pp": 3
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-11",
+      "cat": "21M",
+      "equipo": "BIOMEDICAL BKB",
+      "rival": "Leones N&A",
+      "pf": 58,
+      "pc": 37
+     },
+     {
+      "fecha": "2026-12-03",
+      "cat": "21M",
+      "equipo": "BIOMEDICAL BKB",
+      "rival": "Bulldogs",
+      "pf": 49,
+      "pc": 59
+     },
+     {
+      "fecha": "2026-11-27",
+      "cat": "21M",
+      "equipo": "BIOMEDICAL BKB",
+      "rival": "Wolves Academy",
+      "pf": 49,
+      "pc": 47
+     },
+     {
+      "fecha": "2026-11-21",
+      "cat": "21M",
+      "equipo": "BIOMEDICAL BKB",
+      "rival": "Tigres",
+      "pf": 71,
+      "pc": 87
+     },
+     {
+      "fecha": "2026-11-15",
+      "cat": "21M",
+      "equipo": "BIOMEDICAL BKB",
+      "rival": "Fusalmo",
+      "pf": 49,
+      "pc": 33
+     },
+     {
+      "fecha": "2026-11-13",
+      "cat": "21M",
+      "equipo": "BIOMEDICAL BKB",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 30,
+      "pc": 83
+     }
+    ]
+   }
+  },
+  "brujos-de-izalco": {
+   "nombre": "Brujos de Izalco",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "21M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "21M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": []
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "BRUJOS DE IZALCO",
+      "pg": 5,
+      "pp": 1
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "21M",
+      "equipo": "BRUJOS DE IZALCO",
+      "rival": "Nejapa B.C.",
+      "pf": 62,
+      "pc": 56
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "21M",
+      "equipo": "BRUJOS DE IZALCO",
+      "rival": "Santiagueño B.C.",
+      "pf": 55,
+      "pc": 53
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "21M",
+      "equipo": "BRUJOS DE IZALCO",
+      "rival": "Santanecos B.C.",
+      "pf": 71,
+      "pc": 58
+     },
+     {
+      "fecha": "2026-11-20",
+      "cat": "21M",
+      "equipo": "BRUJOS DE IZALCO",
+      "rival": "Santa Tecla Elite",
+      "pf": 65,
+      "pc": 36
+     },
+     {
+      "fecha": "2026-11-15",
+      "cat": "21M",
+      "equipo": "BRUJOS DE IZALCO",
+      "rival": "SANTA TECLA JUNIORS",
+      "pf": 83,
+      "pc": 30
+     },
+     {
+      "fecha": "2026-11-08",
+      "cat": "21M",
+      "equipo": "BRUJOS DE IZALCO",
+      "rival": "Cougars",
+      "pf": 68,
+      "pc": 72
+     }
+    ]
+   }
+  },
+  "bulldogs": {
+   "nombre": "Bulldogs",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "BULLDOGS",
+      "pg": 6,
+      "pp": 0
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "21M",
+      "equipo": "BULLDOGS",
+      "rival": "Wolves Academy",
+      "pf": 56,
+      "pc": 47
+     },
+     {
+      "fecha": "2026-12-03",
+      "cat": "21M",
+      "equipo": "BULLDOGS",
+      "rival": "Biomedical BKB",
+      "pf": 59,
+      "pc": 49
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "21M",
+      "equipo": "BULLDOGS",
+      "rival": "Tigres",
+      "pf": 78,
+      "pc": 70
+     },
+     {
+      "fecha": "2026-11-19",
+      "cat": "21M",
+      "equipo": "BULLDOGS",
+      "rival": "El Origen B.C.",
+      "pf": 68,
+      "pc": 34
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "21M",
+      "equipo": "BULLDOGS",
+      "rival": "Lobos de Quezalte",
+      "pf": 81,
+      "pc": 28
+     },
+     {
+      "fecha": "2026-11-07",
+      "cat": "21M",
+      "equipo": "BULLDOGS",
+      "rival": "Fusalmo",
+      "pf": 70,
+      "pc": 59
+     }
+    ]
+   }
+  },
+  "capitalinos-503": {
+   "nombre": "Capitalinos 503 / CAPS",
+   "historial": [
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Semifinal"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "14M",
+      "16F",
+      "16M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "14M",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Campeón"
+      },
+      {
+       "cat": "21M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "CAPITALINOS 503 14F",
+      "pg": 8,
+      "pp": 1
+     },
+     {
+      "cat": "14F",
+      "equipo": "CAPS 14F",
+      "pg": 2,
+      "pp": 7
+     },
+     {
+      "cat": "14M",
+      "equipo": "CAPITALINOS 503 14M",
+      "pg": 8,
+      "pp": 1
+     },
+     {
+      "cat": "14M",
+      "equipo": "CAPS 14M",
+      "pg": 2,
+      "pp": 7
+     },
+     {
+      "cat": "16F",
+      "equipo": "CAPITALINOS 503 16F",
+      "pg": 5,
+      "pp": 4
+     },
+     {
+      "cat": "16F",
+      "equipo": "CAPS 16F",
+      "pg": 1,
+      "pp": 8
+     },
+     {
+      "cat": "16M",
+      "equipo": "CAPITALINOS 503 16M",
+      "pg": 9,
+      "pp": 0
+     },
+     {
+      "cat": "16M",
+      "equipo": "CAPS 16M",
+      "pg": 1,
+      "pp": 8
+     },
+     {
+      "cat": "21M",
+      "equipo": "CAPITALINOS 503",
+      "pg": 2,
+      "pp": 4
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "16F",
+      "equipo": "CAPITALINOS 503 16F",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 26,
+      "pc": 31
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16F",
+      "equipo": "CAPS 16F",
+      "rival": "Wonder BKB Academy",
+      "pf": 6,
+      "pc": 70
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "CAPS 14F",
+      "rival": "Club BKB Jaguares",
+      "pf": 19,
+      "pc": 22
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "CAPITALINOS 503 14F",
+      "rival": "Mystics Belén",
+      "pf": 52,
+      "pc": 18
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "CAPS 14M",
+      "rival": "Don Bosco",
+      "pf": 36,
+      "pc": 43
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "CAPITALINOS 503 14M",
+      "rival": "Masferrer / CECAM",
+      "pf": 39,
+      "pc": 76
+     }
+    ]
+   }
+  },
+  "jaguares": {
+   "nombre": "Club BKB Jaguares",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14F",
+      "14M"
+     ],
+     "playoffs": []
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "14M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "CLUB BKB JAGUARES 14F",
+      "pg": 7,
+      "pp": 2
+     },
+     {
+      "cat": "14M",
+      "equipo": "CLUB BKB JAGUARES 14M",
+      "pg": 7,
+      "pp": 2
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "CLUB BKB JAGUARES 14F",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 22,
+      "pc": 19
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "CLUB BKB JAGUARES 14M",
+      "rival": "Gorillaz",
+      "pf": 50,
+      "pc": 45
+     },
+     {
+      "fecha": "2026-12-08",
+      "cat": "14F",
+      "equipo": "CLUB BKB JAGUARES 14F",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 27,
+      "pc": 37
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14F",
+      "equipo": "CLUB BKB JAGUARES 14F",
+      "rival": "San Salvador B.C.",
+      "pf": 27,
+      "pc": 14
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14M",
+      "equipo": "CLUB BKB JAGUARES 14M",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 49,
+      "pc": 55
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "14M",
+      "equipo": "CLUB BKB JAGUARES 14M",
+      "rival": "Masferrer / CECAM",
+      "pf": 51,
+      "pc": 73
+     }
+    ]
+   }
+  },
+  "fsb": {
+   "nombre": "Club FSB",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "16F",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16F",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "16F"
+     ],
+     "playoffs": [
+      {
+       "cat": "16F",
+       "resultado": "Subcampeón"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "18F",
+      "18M"
+     ],
+     "playoffs": [
+      {
+       "cat": "18F",
+       "resultado": "Subcampeón"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "18F",
+      "equipo": "CLUB FSB 18F",
+      "pg": 4,
+      "pp": 4
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "18F",
+      "equipo": "CLUB FSB 18F",
+      "rival": "Santa Inés",
+      "pf": 31,
+      "pc": 34
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "18F",
+      "equipo": "CLUB FSB 18F",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 19,
+      "pc": 28
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "18F",
+      "equipo": "CLUB FSB 18F",
+      "rival": "La Paz Este",
+      "pf": 43,
+      "pc": 13
+     },
+     {
+      "fecha": "2026-11-22",
+      "cat": "18F",
+      "equipo": "CLUB FSB 18F",
+      "rival": "Seven / Seven Academy",
+      "pf": 32,
+      "pc": 15
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "18F",
+      "equipo": "CLUB FSB 18F",
+      "rival": "Gorillaz",
+      "pf": 22,
+      "pc": 32
+     },
+     {
+      "fecha": "2026-11-08",
+      "cat": "18F",
+      "equipo": "CLUB FSB 18F",
+      "rival": "Eagles Basketball",
+      "pf": 58,
+      "pc": 8
+     }
+    ]
+   }
+  },
+  "cojute": {
+   "nombre": "Cojute",
+   "historial": [
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "16M",
+      "equipo": "COJUTE 16M",
+      "pg": 6,
+      "pp": 3
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "16M",
+      "equipo": "COJUTE 16M",
+      "rival": "Gorillaz",
+      "pf": 49,
+      "pc": 63
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "16M",
+      "equipo": "COJUTE 16M",
+      "rival": "Masferrer / CECAM",
+      "pf": 27,
+      "pc": 28
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "16M",
+      "equipo": "COJUTE 16M",
+      "rival": "Don Bosco",
+      "pf": 45,
+      "pc": 24
+     },
+     {
+      "fecha": "2026-11-22",
+      "cat": "16M",
+      "equipo": "COJUTE 16M",
+      "rival": "Seven / Seven Academy",
+      "pf": 65,
+      "pc": 26
+     },
+     {
+      "fecha": "2026-11-15",
+      "cat": "16M",
+      "equipo": "COJUTE 16M",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 32,
+      "pc": 48
+     },
+     {
+      "fecha": "2026-11-08",
+      "cat": "16M",
+      "equipo": "COJUTE 16M",
+      "rival": "On Fire",
+      "pf": 58,
+      "pc": 41
+     }
+    ]
+   }
+  },
+  "colegio-san-francisco-de-asis": {
+   "nombre": "Colegio San Francisco de Asís",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14M",
+      "16F"
+     ],
+     "playoffs": [
+      {
+       "cat": "14M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16F",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14F",
+      "14M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Subcampeón"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "16F",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "COL. SAN FCO DE ASÍS 14F",
+      "pg": 2,
+      "pp": 6
+     },
+     {
+      "cat": "14M",
+      "equipo": "COL. SAN FCO DE ASÍS 14M",
+      "pg": 6,
+      "pp": 3
+     },
+     {
+      "cat": "16F",
+      "equipo": "COL. SAN FCO DE ASÍS 16F",
+      "pg": 4,
+      "pp": 5
+     },
+     {
+      "cat": "16M",
+      "equipo": "COL. SAN FCO DE ASÍS 16M",
+      "pg": 4,
+      "pp": 5
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "14F",
+      "equipo": "COL. SAN FCO DE ASÍS 14F",
+      "rival": "Santa Ana City",
+      "pf": 23,
+      "pc": 40
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "14M",
+      "equipo": "COL. SAN FCO DE ASÍS 14M",
+      "rival": "Academia Ballers",
+      "pf": 35,
+      "pc": 44
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16F",
+      "equipo": "COL. SAN FCO DE ASÍS 16F",
+      "rival": "Ravens San Julián",
+      "pf": 39,
+      "pc": 16
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16M",
+      "equipo": "COL. SAN FCO DE ASÍS 16M",
+      "rival": "Delgadense School",
+      "pf": 119,
+      "pc": 22
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14M",
+      "equipo": "COL. SAN FCO DE ASÍS 14M",
+      "rival": "Don Bosco",
+      "pf": 59,
+      "pc": 30
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "16F",
+      "equipo": "COL. SAN FCO DE ASÍS 16F",
+      "rival": "Wonder BKB Academy",
+      "pf": 29,
+      "pc": 48
+     }
+    ]
+   }
+  },
+  "cougars": {
+   "nombre": "Cougars",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "21M",
+       "resultado": "Semifinal"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "21M",
+       "resultado": "Semifinal"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": []
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "COUGARS",
+      "pg": 5,
+      "pp": 1
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-11",
+      "cat": "21M",
+      "equipo": "COUGARS",
+      "rival": "Seven / Seven Academy",
+      "pf": 87,
+      "pc": 58
+     },
+     {
+      "fecha": "2026-12-04",
+      "cat": "21M",
+      "equipo": "COUGARS",
+      "rival": "Seven / Seven Academy",
+      "pf": 90,
+      "pc": 56
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "21M",
+      "equipo": "COUGARS",
+      "rival": "Nejapa B.C.",
+      "pf": 53,
+      "pc": 60
+     },
+     {
+      "fecha": "2026-11-20",
+      "cat": "21M",
+      "equipo": "COUGARS",
+      "rival": "Santiagueño B.C.",
+      "pf": 73,
+      "pc": 54
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "21M",
+      "equipo": "COUGARS",
+      "rival": "Santanecos B.C.",
+      "pf": 60,
+      "pc": 49
+     },
+     {
+      "fecha": "2026-11-08",
+      "cat": "21M",
+      "equipo": "COUGARS",
+      "rival": "Brujos de Izalco",
+      "pf": 72,
+      "pc": 68
+     }
+    ]
+   }
+  },
+  "delgadense": {
+   "nombre": "Delgadense School",
+   "historial": [
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Play-in"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "DELGADENSE SCHOOL 14F",
+      "pg": 2,
+      "pp": 7
+     },
+     {
+      "cat": "16M",
+      "equipo": "DELGADENSE SCHOOL 16M",
+      "pg": 0,
+      "pp": 9
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "16M",
+      "equipo": "DELGADENSE SCHOOL 16M",
+      "rival": "Colegio San Francisco de Asís",
+      "pf": 22,
+      "pc": 119
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "DELGADENSE SCHOOL 14F",
+      "rival": "Batanecas",
+      "pf": 24,
+      "pc": 48
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "14F",
+      "equipo": "DELGADENSE SCHOOL 14F",
+      "rival": "Dragons",
+      "pf": 0,
+      "pc": 0
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "16M",
+      "equipo": "DELGADENSE SCHOOL 16M",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 19,
+      "pc": 95
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "16M",
+      "equipo": "DELGADENSE SCHOOL 16M",
+      "rival": "Santanecos B.C.",
+      "pf": 21,
+      "pc": 102
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "14F",
+      "equipo": "DELGADENSE SCHOOL 14F",
+      "rival": "Gorillaz",
+      "pf": 14,
+      "pc": 57
+     }
+    ]
+   }
+  },
+  "don-bosco": {
+   "nombre": "Don Bosco",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14M",
+      "16M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14M",
+       "resultado": "Octavos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14M",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Play-in"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14M",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14M",
+      "equipo": "DON BOSCO 14M",
+      "pg": 4,
+      "pp": 5
+     },
+     {
+      "cat": "16M",
+      "equipo": "DON BOSCO 16M",
+      "pg": 0,
+      "pp": 9
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "DON BOSCO 14M",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 43,
+      "pc": 36
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "16M",
+      "equipo": "DON BOSCO 16M",
+      "rival": "Sprtns",
+      "pf": 32,
+      "pc": 52
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14M",
+      "equipo": "DON BOSCO 14M",
+      "rival": "Colegio San Francisco de Asís",
+      "pf": 30,
+      "pc": 59
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "16M",
+      "equipo": "DON BOSCO 16M",
+      "rival": "El Cambio B.C.",
+      "pf": 42,
+      "pc": 56
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "14M",
+      "equipo": "DON BOSCO 14M",
+      "rival": "Academia Ballers",
+      "pf": 32,
+      "pc": 55
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "16M",
+      "equipo": "DON BOSCO 16M",
+      "rival": "Cojute",
+      "pf": 24,
+      "pc": 45
+     }
+    ]
+   }
+  },
+  "dragons": {
+   "nombre": "Dragons",
+   "historial": [
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "21M",
+       "resultado": "Semifinal"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "18M",
+      "21M"
+     ],
+     "playoffs": []
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "DRAGONS 14F",
+      "pg": 3,
+      "pp": 6
+     },
+     {
+      "cat": "18M",
+      "equipo": "DRAGONS 18M",
+      "pg": 3,
+      "pp": 6
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "DRAGONS 14F",
+      "rival": "Gorillaz",
+      "pf": 16,
+      "pc": 46
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18M",
+      "equipo": "DRAGONS 18M",
+      "rival": "San Salvador B.C.",
+      "pf": 40,
+      "pc": 55
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "14F",
+      "equipo": "DRAGONS 14F",
+      "rival": "Delgadense School",
+      "pf": 0,
+      "pc": 0
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "18M",
+      "equipo": "DRAGONS 18M",
+      "rival": "Gorillaz",
+      "pf": 37,
+      "pc": 73
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "14F",
+      "equipo": "DRAGONS 14F",
+      "rival": "La Paz Este",
+      "pf": 50,
+      "pc": 6
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "18M",
+      "equipo": "DRAGONS 18M",
+      "rival": "Nejapa B.C.",
+      "pf": 30,
+      "pc": 26
+     }
+    ]
+   }
+  },
+  "eagles-basketball": {
+   "nombre": "Eagles Basketball",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "18F",
+      "equipo": "EAGLES BASKETBALL 18F",
+      "pg": 0,
+      "pp": 7
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-06",
+      "cat": "18F",
+      "equipo": "EAGLES BASKETBALL 18F",
+      "rival": "La Paz Este",
+      "pf": 19,
+      "pc": 43
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "18F",
+      "equipo": "EAGLES BASKETBALL 18F",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 2,
+      "pc": 42
+     },
+     {
+      "fecha": "2026-11-21",
+      "cat": "18F",
+      "equipo": "EAGLES BASKETBALL 18F",
+      "rival": "La Paz Este",
+      "pf": 10,
+      "pc": 52
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "18F",
+      "equipo": "EAGLES BASKETBALL 18F",
+      "rival": "Santa Inés",
+      "pf": 17,
+      "pc": 46
+     },
+     {
+      "fecha": "2026-11-08",
+      "cat": "18F",
+      "equipo": "EAGLES BASKETBALL 18F",
+      "rival": "Club FSB",
+      "pf": 8,
+      "pc": 58
+     },
+     {
+      "fecha": "2026-10-25",
+      "cat": "18F",
+      "equipo": "EAGLES BASKETBALL 18F",
+      "rival": "Seven / Seven Academy",
+      "pf": 17,
+      "pc": 38
+     }
+    ]
+   }
+  },
+  "el-cambio": {
+   "nombre": "El Cambio B.C.",
+   "historial": [
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "18M"
+     ],
+     "playoffs": []
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "16M",
+      "equipo": "EL CAMBIO B.C. 16M",
+      "pg": 3,
+      "pp": 6
+     },
+     {
+      "cat": "18M",
+      "equipo": "EL CAMBIO B.C. 18M",
+      "pg": 7,
+      "pp": 2
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "16M",
+      "equipo": "EL CAMBIO B.C. 16M",
+      "rival": "Masferrer / CECAM",
+      "pf": 45,
+      "pc": 84
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "18M",
+      "equipo": "EL CAMBIO B.C. 18M",
+      "rival": "Santanecos B.C.",
+      "pf": 48,
+      "pc": 44
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "16M",
+      "equipo": "EL CAMBIO B.C. 16M",
+      "rival": "Don Bosco",
+      "pf": 56,
+      "pc": 42
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "18M",
+      "equipo": "EL CAMBIO B.C. 18M",
+      "rival": "Seven / Seven Academy",
+      "pf": 40,
+      "pc": 30
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "16M",
+      "equipo": "EL CAMBIO B.C. 16M",
+      "rival": "Seven / Seven Academy",
+      "pf": 49,
+      "pc": 42
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "18M",
+      "equipo": "EL CAMBIO B.C. 18M",
+      "rival": "San Marcos",
+      "pf": 49,
+      "pc": 31
+     }
+    ]
+   }
+  },
+  "el-origen": {
+   "nombre": "El Origen B.C.",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "EL ORIGEN B.C.",
+      "pg": 2,
+      "pp": 4
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-11",
+      "cat": "21M",
+      "equipo": "EL ORIGEN B.C.",
+      "rival": "Academia Duke",
+      "pf": 63,
+      "pc": 61
+     },
+     {
+      "fecha": "2026-12-04",
+      "cat": "21M",
+      "equipo": "EL ORIGEN B.C.",
+      "rival": "APG Bulldogs",
+      "pf": 60,
+      "pc": 64
+     },
+     {
+      "fecha": "2026-11-26",
+      "cat": "21M",
+      "equipo": "EL ORIGEN B.C.",
+      "rival": "San Salvador B.C.",
+      "pf": 27,
+      "pc": 108
+     },
+     {
+      "fecha": "2026-11-19",
+      "cat": "21M",
+      "equipo": "EL ORIGEN B.C.",
+      "rival": "Bulldogs",
+      "pf": 34,
+      "pc": 68
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "21M",
+      "equipo": "EL ORIGEN B.C.",
+      "rival": "Wolves Academy",
+      "pf": 42,
+      "pc": 76
+     },
+     {
+      "fecha": "2026-11-07",
+      "cat": "21M",
+      "equipo": "EL ORIGEN B.C.",
+      "rival": "Leones N&A",
+      "pf": 57,
+      "pc": 37
+     }
+    ]
+   }
+  },
+  "fusalmo": {
+   "nombre": "Fusalmo",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14F",
+      "16F",
+      "16M",
+      "21F"
+     ],
+     "playoffs": [
+      {
+       "cat": "16F",
+       "resultado": "Subcampeón"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Play-in"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14F",
+      "16F",
+      "16M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Play-in"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "14M",
+      "16F",
+      "18F",
+      "18M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "18F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "21M",
+       "resultado": "Semifinal"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "FUSALMO 14F",
+      "pg": 4,
+      "pp": 5
+     },
+     {
+      "cat": "14M",
+      "equipo": "FUSALMO 14M",
+      "pg": 0,
+      "pp": 9
+     },
+     {
+      "cat": "16F",
+      "equipo": "FUSALMO 16F",
+      "pg": 4,
+      "pp": 5
+     },
+     {
+      "cat": "18M",
+      "equipo": "FUSALMO 18M",
+      "pg": 3,
+      "pp": 6
+     },
+     {
+      "cat": "21M",
+      "equipo": "FUSALMO",
+      "pg": 2,
+      "pp": 4
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "14F",
+      "equipo": "FUSALMO 14F",
+      "rival": "Wonder BKB Academy",
+      "pf": 21,
+      "pc": 28
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16F",
+      "equipo": "FUSALMO 16F",
+      "rival": "Masferrer / CECAM",
+      "pf": 32,
+      "pc": 49
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "FUSALMO 14M",
+      "rival": "La Paz Este",
+      "pf": 26,
+      "pc": 36
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18M",
+      "equipo": "FUSALMO 18M",
+      "rival": "Gorillaz",
+      "pf": 44,
+      "pc": 74
+     },
+     {
+      "fecha": "2026-12-11",
+      "cat": "21M",
+      "equipo": "FUSALMO",
+      "rival": "APG Bulldogs",
+      "pf": 63,
+      "pc": 65
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14F",
+      "equipo": "FUSALMO 14F",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 16,
+      "pc": 25
+     }
+    ]
+   }
+  },
+  "gorillaz": {
+   "nombre": "Gorillaz",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "16M",
+      "21F"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      },
+      {
+       "cat": "21F",
+       "resultado": "Semifinal"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "16F",
+      "16M",
+      "18F",
+      "18M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Campeón"
+      },
+      {
+       "cat": "16F",
+       "resultado": "Campeón"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Subcampeón"
+      },
+      {
+       "cat": "18F",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "18M",
+       "resultado": "Campeón"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "GORILLAZ 14F",
+      "pg": 7,
+      "pp": 1
+     },
+     {
+      "cat": "14M",
+      "equipo": "GORILLAZ 14M",
+      "pg": 6,
+      "pp": 3
+     },
+     {
+      "cat": "16F",
+      "equipo": "GORILLAZ 16F",
+      "pg": 7,
+      "pp": 2
+     },
+     {
+      "cat": "16M",
+      "equipo": "GORILLAZ 16M",
+      "pg": 7,
+      "pp": 2
+     },
+     {
+      "cat": "18F",
+      "equipo": "GORILLAZ 18F",
+      "pg": 7,
+      "pp": 0
+     },
+     {
+      "cat": "18M",
+      "equipo": "GORILLAZ 18M",
+      "pg": 9,
+      "pp": 0
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "GORILLAZ 14F",
+      "rival": "Dragons",
+      "pf": 46,
+      "pc": 16
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "GORILLAZ 14M",
+      "rival": "Club BKB Jaguares",
+      "pf": 45,
+      "pc": 50
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "16F",
+      "equipo": "GORILLAZ 16F",
+      "rival": "Salvadoreñas B.C. / Capitalinas B.C.",
+      "pf": 49,
+      "pc": 41
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "16M",
+      "equipo": "GORILLAZ 16M",
+      "rival": "Cojute",
+      "pf": 63,
+      "pc": 49
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18F",
+      "equipo": "GORILLAZ 18F",
+      "rival": "Seven / Seven Academy",
+      "pf": 50,
+      "pc": 26
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18M",
+      "equipo": "GORILLAZ 18M",
+      "rival": "Fusalmo",
+      "pf": 74,
+      "pc": 44
+     }
+    ]
+   }
+  },
+  "juayua": {
+   "nombre": "Juayúa B.C.",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "JUAYÚA B.C.",
+      "pg": 0,
+      "pp": 6
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-11",
+      "cat": "21M",
+      "equipo": "JUAYÚA B.C.",
+      "rival": "Santa Tecla Elite",
+      "pf": 42,
+      "pc": 65
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "21M",
+      "equipo": "JUAYÚA B.C.",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 38,
+      "pc": 61
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "21M",
+      "equipo": "JUAYÚA B.C.",
+      "rival": "Seven / Seven Academy",
+      "pf": 62,
+      "pc": 82
+     },
+     {
+      "fecha": "2026-11-22",
+      "cat": "21M",
+      "equipo": "JUAYÚA B.C.",
+      "rival": "Seven / Seven Academy",
+      "pf": 45,
+      "pc": 60
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "21M",
+      "equipo": "JUAYÚA B.C.",
+      "rival": "Nejapa B.C.",
+      "pf": 30,
+      "pc": 106
+     },
+     {
+      "fecha": "2026-11-08",
+      "cat": "21M",
+      "equipo": "JUAYÚA B.C.",
+      "rival": "Santiagueño B.C.",
+      "pf": 47,
+      "pc": 119
+     }
+    ]
+   }
+  },
+  "la-paz-este": {
+   "nombre": "La Paz Este",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "16F",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "16F",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16F",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Semifinal"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "18F",
+      "18M"
+     ],
+     "playoffs": [
+      {
+       "cat": "18F",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "18M",
+       "resultado": "Semifinal"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "LA PAZ ESTE 14F",
+      "pg": 0,
+      "pp": 8
+     },
+     {
+      "cat": "14M",
+      "equipo": "LA PAZ ESTE 14M",
+      "pg": 3,
+      "pp": 6
+     },
+     {
+      "cat": "18F",
+      "equipo": "LA PAZ ESTE 18F",
+      "pg": 4,
+      "pp": 5
+     },
+     {
+      "cat": "18M",
+      "equipo": "LA PAZ ESTE 18M",
+      "pg": 5,
+      "pp": 4
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "LA PAZ ESTE 14M",
+      "rival": "Fusalmo",
+      "pf": 36,
+      "pc": 26
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18F",
+      "equipo": "LA PAZ ESTE 18F",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 19,
+      "pc": 32
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18M",
+      "equipo": "LA PAZ ESTE 18M",
+      "rival": "APG Bulldogs",
+      "pf": 53,
+      "pc": 39
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14F",
+      "equipo": "LA PAZ ESTE 14F",
+      "rival": "Batanecas",
+      "pf": 3,
+      "pc": 71
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14M",
+      "equipo": "LA PAZ ESTE 14M",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 36,
+      "pc": 30
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "18F",
+      "equipo": "LA PAZ ESTE 18F",
+      "rival": "Eagles Basketball",
+      "pf": 43,
+      "pc": 19
+     }
+    ]
+   }
+  },
+  "leones-n-a": {
+   "nombre": "Leones N&A",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "LEONES N&A",
+      "pg": 2,
+      "pp": 4
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-11",
+      "cat": "21M",
+      "equipo": "LEONES N&A",
+      "rival": "Biomedical BKB",
+      "pf": 37,
+      "pc": 58
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "21M",
+      "equipo": "LEONES N&A",
+      "rival": "Tigres",
+      "pf": 27,
+      "pc": 60
+     },
+     {
+      "fecha": "2026-11-26",
+      "cat": "21M",
+      "equipo": "LEONES N&A",
+      "rival": "Fusalmo",
+      "pf": 33,
+      "pc": 74
+     },
+     {
+      "fecha": "2026-11-21",
+      "cat": "21M",
+      "equipo": "LEONES N&A",
+      "rival": "Lobos de Quezalte",
+      "pf": 59,
+      "pc": 58
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "21M",
+      "equipo": "LEONES N&A",
+      "rival": "Academia Duke",
+      "pf": 57,
+      "pc": 45
+     },
+     {
+      "fecha": "2026-11-07",
+      "cat": "21M",
+      "equipo": "LEONES N&A",
+      "rival": "El Origen B.C.",
+      "pf": 37,
+      "pc": 57
+     }
+    ]
+   }
+  },
+  "lobos-de-quezalte": {
+   "nombre": "Lobos de Quezalte",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "LOBOS DE QUEZALTE",
+      "pg": 1,
+      "pp": 5
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-11",
+      "cat": "21M",
+      "equipo": "LOBOS DE QUEZALTE",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 39,
+      "pc": 133
+     },
+     {
+      "fecha": "2026-12-03",
+      "cat": "21M",
+      "equipo": "LOBOS DE QUEZALTE",
+      "rival": "Academia Duke",
+      "pf": 57,
+      "pc": 49
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "21M",
+      "equipo": "LOBOS DE QUEZALTE",
+      "rival": "APG Bulldogs",
+      "pf": 61,
+      "pc": 68
+     },
+     {
+      "fecha": "2026-11-21",
+      "cat": "21M",
+      "equipo": "LOBOS DE QUEZALTE",
+      "rival": "Leones N&A",
+      "pf": 58,
+      "pc": 59
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "21M",
+      "equipo": "LOBOS DE QUEZALTE",
+      "rival": "Bulldogs",
+      "pf": 28,
+      "pc": 81
+     },
+     {
+      "fecha": "2026-11-07",
+      "cat": "21M",
+      "equipo": "LOBOS DE QUEZALTE",
+      "rival": "San Salvador B.C.",
+      "pf": 30,
+      "pc": 92
+     }
+    ]
+   }
+  },
+  "masferrer": {
+   "nombre": "Masferrer / CECAM",
+   "historial": [
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14F",
+      "14M",
+      "16F",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "14M",
+       "resultado": "Subcampeón"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "14M",
+      "16F",
+      "16M",
+      "18M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "14M",
+       "resultado": "Campeón"
+      },
+      {
+       "cat": "16F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      },
+      {
+       "cat": "18M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "MASFERRER 14F",
+      "pg": 8,
+      "pp": 0
+     },
+     {
+      "cat": "14M",
+      "equipo": "MASFERRER 14M",
+      "pg": 9,
+      "pp": 0
+     },
+     {
+      "cat": "16F",
+      "equipo": "MASFERRER 16F",
+      "pg": 6,
+      "pp": 3
+     },
+     {
+      "cat": "16M",
+      "equipo": "CECAM 16M",
+      "pg": 2,
+      "pp": 6
+     },
+     {
+      "cat": "16M",
+      "equipo": "MASFERRER 16M",
+      "pg": 7,
+      "pp": 2
+     },
+     {
+      "cat": "18M",
+      "equipo": "MASFERRER 18M",
+      "pg": 5,
+      "pp": 4
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "14F",
+      "equipo": "MASFERRER 14F",
+      "rival": "Santanecos B.C.",
+      "pf": 43,
+      "pc": 24
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16F",
+      "equipo": "MASFERRER 16F",
+      "rival": "Fusalmo",
+      "pf": 49,
+      "pc": 32
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16M",
+      "equipo": "CECAM 16M",
+      "rival": "Seven / Seven Academy",
+      "pf": 35,
+      "pc": 41
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16M",
+      "equipo": "MASFERRER 16M",
+      "rival": "El Cambio B.C.",
+      "pf": 84,
+      "pc": 45
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "18M",
+      "equipo": "MASFERRER 18M",
+      "rival": "Nejapa B.C.",
+      "pf": 29,
+      "pc": 38
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "MASFERRER 14M",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 76,
+      "pc": 39
+     }
+    ]
+   }
+  },
+  "mystics-belen": {
+   "nombre": "Mystics Belén",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "MYSTICS BELÉN 14F",
+      "pg": 1,
+      "pp": 8
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "MYSTICS BELÉN 14F",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 18,
+      "pc": 52
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14F",
+      "equipo": "MYSTICS BELÉN 14F",
+      "rival": "Wonder BKB Academy",
+      "pf": 18,
+      "pc": 45
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "14F",
+      "equipo": "MYSTICS BELÉN 14F",
+      "rival": "Fusalmo",
+      "pf": 18,
+      "pc": 36
+     },
+     {
+      "fecha": "2026-11-21",
+      "cat": "14F",
+      "equipo": "MYSTICS BELÉN 14F",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 31,
+      "pc": 67
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "14F",
+      "equipo": "MYSTICS BELÉN 14F",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 20,
+      "pc": 36
+     },
+     {
+      "fecha": "2026-11-07",
+      "cat": "14F",
+      "equipo": "MYSTICS BELÉN 14F",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 6,
+      "pc": 51
+     }
+    ]
+   }
+  },
+  "nejapa": {
+   "nombre": "Nejapa B.C.",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "18M",
+      "equipo": "NEJAPA B.C. 18M",
+      "pg": 1,
+      "pp": 8
+     },
+     {
+      "cat": "21M",
+      "equipo": "NEJAPA B.C.",
+      "pg": 5,
+      "pp": 1
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "18M",
+      "equipo": "NEJAPA B.C. 18M",
+      "rival": "Masferrer / CECAM",
+      "pf": 38,
+      "pc": 29
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "21M",
+      "equipo": "NEJAPA B.C.",
+      "rival": "Brujos de Izalco",
+      "pf": 56,
+      "pc": 62
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "18M",
+      "equipo": "NEJAPA B.C. 18M",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 42,
+      "pc": 45
+     },
+     {
+      "fecha": "2026-12-04",
+      "cat": "21M",
+      "equipo": "NEJAPA B.C.",
+      "rival": "SANTA TECLA JUNIORS",
+      "pf": 129,
+      "pc": 39
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "18M",
+      "equipo": "NEJAPA B.C. 18M",
+      "rival": "Dragons",
+      "pf": 26,
+      "pc": 30
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "21M",
+      "equipo": "NEJAPA B.C.",
+      "rival": "Cougars",
+      "pf": 60,
+      "pc": 53
+     }
+    ]
+   }
+  },
+  "on-fire": {
+   "nombre": "On Fire",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14M",
+      "16F",
+      "16M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "21M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14M",
+      "16F",
+      "16M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14M",
+      "16F",
+      "16M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "21M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14M",
+      "equipo": "ON FIRE 14M",
+      "pg": 2,
+      "pp": 7
+     },
+     {
+      "cat": "16F",
+      "equipo": "ON FIRE 16F",
+      "pg": 2,
+      "pp": 7
+     },
+     {
+      "cat": "16M",
+      "equipo": "ON FIRE 16M",
+      "pg": 6,
+      "pp": 3
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "14M",
+      "equipo": "ON FIRE 14M",
+      "rival": "Santanecos B.C.",
+      "pf": 30,
+      "pc": 32
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16F",
+      "equipo": "ON FIRE 16F",
+      "rival": "Santanecos B.C.",
+      "pf": 25,
+      "pc": 23
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16M",
+      "equipo": "ON FIRE 16M",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 18,
+      "pc": 37
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "14M",
+      "equipo": "ON FIRE 14M",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 40,
+      "pc": 80
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "16F",
+      "equipo": "ON FIRE 16F",
+      "rival": "Gorillaz",
+      "pf": 22,
+      "pc": 56
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "16M",
+      "equipo": "ON FIRE 16M",
+      "rival": "Gorillaz",
+      "pf": 14,
+      "pc": 68
+     }
+    ]
+   }
+  },
+  "ravens-san-julian": {
+   "nombre": "Ravens San Julián",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "16F",
+      "equipo": "RAVENS SAN JULIÁN 16F",
+      "pg": 0,
+      "pp": 9
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "16F",
+      "equipo": "RAVENS SAN JULIÁN 16F",
+      "rival": "Colegio San Francisco de Asís",
+      "pf": 16,
+      "pc": 39
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "16F",
+      "equipo": "RAVENS SAN JULIÁN 16F",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 11,
+      "pc": 55
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "16F",
+      "equipo": "RAVENS SAN JULIÁN 16F",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 37,
+      "pc": 60
+     },
+     {
+      "fecha": "2026-11-22",
+      "cat": "16F",
+      "equipo": "RAVENS SAN JULIÁN 16F",
+      "rival": "Salvadoreñas B.C. / Capitalinas B.C.",
+      "pf": 21,
+      "pc": 72
+     },
+     {
+      "fecha": "2026-11-15",
+      "cat": "16F",
+      "equipo": "RAVENS SAN JULIÁN 16F",
+      "rival": "Wonder BKB Academy",
+      "pf": 8,
+      "pc": 70
+     },
+     {
+      "fecha": "2026-11-08",
+      "cat": "16F",
+      "equipo": "RAVENS SAN JULIÁN 16F",
+      "rival": "Masferrer / CECAM",
+      "pf": 25,
+      "pc": 77
+     }
+    ]
+   }
+  },
+  "salvadorenas": {
+   "nombre": "Salvadoreñas B.C. / Capitalinas B.C.",
+   "historial": [
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "16F"
+     ],
+     "playoffs": [
+      {
+       "cat": "16F",
+       "resultado": "Semifinal"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "16F",
+      "equipo": "CAPITALINAS B.C. 16F",
+      "pg": 6,
+      "pp": 3
+     },
+     {
+      "cat": "16F",
+      "equipo": "SALVADOREÑAS B.C. 16F",
+      "pg": 6,
+      "pp": 3
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "16F",
+      "equipo": "CAPITALINAS B.C. 16F",
+      "rival": "Gorillaz",
+      "pf": 41,
+      "pc": 49
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "16F",
+      "equipo": "SALVADOREÑAS B.C. 16F",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 46,
+      "pc": 23
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "16F",
+      "equipo": "CAPITALINAS B.C. 16F",
+      "rival": "Masferrer / CECAM",
+      "pf": 48,
+      "pc": 57
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "16F",
+      "equipo": "SALVADOREÑAS B.C. 16F",
+      "rival": "Santanecos B.C.",
+      "pf": 53,
+      "pc": 11
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "16F",
+      "equipo": "CAPITALINAS B.C. 16F",
+      "rival": "On Fire",
+      "pf": 62,
+      "pc": 9
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "16F",
+      "equipo": "SALVADOREÑAS B.C. 16F",
+      "rival": "Fusalmo",
+      "pf": 41,
+      "pc": 10
+     }
+    ]
+   }
+  },
+  "salvadorenos": {
+   "nombre": "Salvadoreños B.C.",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "SALVADOREÑOS B.C.",
+      "pg": 4,
+      "pp": 2
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "21M",
+      "equipo": "SALVADOREÑOS B.C.",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 50,
+      "pc": 46
+     },
+     {
+      "fecha": "2026-12-04",
+      "cat": "21M",
+      "equipo": "SALVADOREÑOS B.C.",
+      "rival": "Seven / Seven Academy",
+      "pf": 65,
+      "pc": 57
+     },
+     {
+      "fecha": "2026-11-27",
+      "cat": "21M",
+      "equipo": "SALVADOREÑOS B.C.",
+      "rival": "Seven / Seven Academy",
+      "pf": 82,
+      "pc": 46
+     },
+     {
+      "fecha": "2026-11-21",
+      "cat": "21M",
+      "equipo": "SALVADOREÑOS B.C.",
+      "rival": "Nejapa B.C.",
+      "pf": 45,
+      "pc": 61
+     },
+     {
+      "fecha": "2026-11-15",
+      "cat": "21M",
+      "equipo": "SALVADOREÑOS B.C.",
+      "rival": "Santiagueño B.C.",
+      "pf": 65,
+      "pc": 62
+     },
+     {
+      "fecha": "2026-11-08",
+      "cat": "21M",
+      "equipo": "SALVADOREÑOS B.C.",
+      "rival": "Santanecos B.C.",
+      "pf": 60,
+      "pc": 63
+     }
+    ]
+   }
+  },
+  "san-marcos": {
+   "nombre": "San Marcos",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "18M",
+      "equipo": "SAN MARCOS 18M",
+      "pg": 1,
+      "pp": 8
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "18M",
+      "equipo": "SAN MARCOS 18M",
+      "rival": "Seven / Seven Academy",
+      "pf": 39,
+      "pc": 31
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "18M",
+      "equipo": "SAN MARCOS 18M",
+      "rival": "APG Bulldogs",
+      "pf": 15,
+      "pc": 38
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "18M",
+      "equipo": "SAN MARCOS 18M",
+      "rival": "El Cambio B.C.",
+      "pf": 31,
+      "pc": 49
+     },
+     {
+      "fecha": "2026-11-21",
+      "cat": "18M",
+      "equipo": "SAN MARCOS 18M",
+      "rival": "Masferrer / CECAM",
+      "pf": 24,
+      "pc": 48
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "18M",
+      "equipo": "SAN MARCOS 18M",
+      "rival": "Fusalmo",
+      "pf": 30,
+      "pc": 31
+     },
+     {
+      "fecha": "2026-11-07",
+      "cat": "18M",
+      "equipo": "SAN MARCOS 18M",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 10,
+      "pc": 39
+     }
+    ]
+   }
+  },
+  "san-salvador": {
+   "nombre": "San Salvador B.C.",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14F",
+      "14M",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "14M",
+       "resultado": "Octavos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14F",
+      "14M",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14M",
+      "16F",
+      "16M",
+      "18M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "SAN SALVADOR B.C. 14F",
+      "pg": 4,
+      "pp": 5
+     },
+     {
+      "cat": "14M",
+      "equipo": "SAN SALVADOR B.C. 14M",
+      "pg": 5,
+      "pp": 4
+     },
+     {
+      "cat": "16M",
+      "equipo": "SAN SALVADOR B.C. 16M",
+      "pg": 5,
+      "pp": 4
+     },
+     {
+      "cat": "18M",
+      "equipo": "SAN SALVADOR B.C. 18M",
+      "pg": 5,
+      "pp": 4
+     },
+     {
+      "cat": "21M",
+      "equipo": "SAN SALVADOR B.C.",
+      "pg": 5,
+      "pp": 1
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "21M",
+      "equipo": "SAN SALVADOR B.C.",
+      "rival": "Tigres",
+      "pf": 55,
+      "pc": 68
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "SAN SALVADOR B.C. 14F",
+      "rival": "Águilas Sonsonate (Águilas B.C. / Águilas Academy)",
+      "pf": 52,
+      "pc": 4
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "SAN SALVADOR B.C. 14M",
+      "rival": "Águilas Sonsonate (Águilas B.C. / Águilas Academy)",
+      "pf": 41,
+      "pc": 39
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "16M",
+      "equipo": "SAN SALVADOR B.C. 16M",
+      "rival": "AML",
+      "pf": 35,
+      "pc": 32
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18M",
+      "equipo": "SAN SALVADOR B.C. 18M",
+      "rival": "Dragons",
+      "pf": 55,
+      "pc": 40
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14F",
+      "equipo": "SAN SALVADOR B.C. 14F",
+      "rival": "Club BKB Jaguares",
+      "pf": 14,
+      "pc": 27
+     }
+    ]
+   }
+  },
+  "san-salvador-sur": {
+   "nombre": "San Salvador Sur",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14M",
+      "16M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "21M",
+       "resultado": "Subcampeón"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14M",
+      "16M",
+      "18M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "16M",
+      "equipo": "SAN SALVADOR SUR 16M",
+      "pg": 5,
+      "pp": 3
+     },
+     {
+      "cat": "18M",
+      "equipo": "SAN SALVADOR SUR 18 M",
+      "pg": 6,
+      "pp": 3
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "16M",
+      "equipo": "SAN SALVADOR SUR 16M",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 46,
+      "pc": 77
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18M",
+      "equipo": "SAN SALVADOR SUR 18 M",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 48,
+      "pc": 66
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "18M",
+      "equipo": "SAN SALVADOR SUR 18 M",
+      "rival": "Sprtns",
+      "pf": 46,
+      "pc": 45
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "16M",
+      "equipo": "SAN SALVADOR SUR 16M",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 55,
+      "pc": 46
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "18M",
+      "equipo": "SAN SALVADOR SUR 18 M",
+      "rival": "Gorillaz",
+      "pf": 29,
+      "pc": 60
+     },
+     {
+      "fecha": "2026-11-22",
+      "cat": "16M",
+      "equipo": "SAN SALVADOR SUR 16M",
+      "rival": "Delgadense School",
+      "pf": 123,
+      "pc": 24
+     }
+    ]
+   }
+  },
+  "santa-ana-city": {
+   "nombre": "Santa Ana City",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "SANTA ANA CITY 14F",
+      "pg": 2,
+      "pp": 6
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "14F",
+      "equipo": "SANTA ANA CITY 14F",
+      "rival": "Colegio San Francisco de Asís",
+      "pf": 40,
+      "pc": 23
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "14F",
+      "equipo": "SANTA ANA CITY 14F",
+      "rival": "Masferrer / CECAM",
+      "pf": 14,
+      "pc": 49
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "14F",
+      "equipo": "SANTA ANA CITY 14F",
+      "rival": "Santa Inés",
+      "pf": 26,
+      "pc": 39
+     },
+     {
+      "fecha": "2026-11-21",
+      "cat": "14F",
+      "equipo": "SANTA ANA CITY 14F",
+      "rival": "Santanecos B.C.",
+      "pf": 13,
+      "pc": 31
+     },
+     {
+      "fecha": "2026-11-15",
+      "cat": "14F",
+      "equipo": "SANTA ANA CITY 14F",
+      "rival": "Dragons",
+      "pf": 19,
+      "pc": 28
+     },
+     {
+      "fecha": "2026-11-07",
+      "cat": "14F",
+      "equipo": "SANTA ANA CITY 14F",
+      "rival": "AML",
+      "pf": 28,
+      "pc": 26
+     }
+    ]
+   }
+  },
+  "santa-ines": {
+   "nombre": "Santa Inés",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14F",
+      "16F"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Semifinal"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14F",
+      "16F"
+     ],
+     "playoffs": [
+      {
+       "cat": "16F",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "18F"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "18F",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "SANTA INÉS 14F",
+      "pg": 5,
+      "pp": 3
+     },
+     {
+      "cat": "18F",
+      "equipo": "SANTA INÉS 18F",
+      "pg": 4,
+      "pp": 4
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "18F",
+      "equipo": "SANTA INÉS 18F",
+      "rival": "Club FSB",
+      "pf": 34,
+      "pc": 31
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "SANTA INÉS 14F",
+      "rival": "AML",
+      "pf": 18,
+      "pc": 45
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14F",
+      "equipo": "SANTA INÉS 14F",
+      "rival": "Santanecos B.C.",
+      "pf": 24,
+      "pc": 43
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "18F",
+      "equipo": "SANTA INÉS 18F",
+      "rival": "Gorillaz",
+      "pf": 28,
+      "pc": 58
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "14F",
+      "equipo": "SANTA INÉS 14F",
+      "rival": "Santa Ana City",
+      "pf": 39,
+      "pc": 26
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "18F",
+      "equipo": "SANTA INÉS 18F",
+      "rival": "Seven / Seven Academy",
+      "pf": 39,
+      "pc": 30
+     }
+    ]
+   }
+  },
+  "santa-tecla-elite": {
+   "nombre": "Santa Tecla Elite",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "21M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": []
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": []
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "SANTA TECLA ELITE",
+      "pg": 3,
+      "pp": 2
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-11",
+      "cat": "21M",
+      "equipo": "SANTA TECLA ELITE",
+      "rival": "Juayúa B.C.",
+      "pf": 65,
+      "pc": 42
+     },
+     {
+      "fecha": "2026-11-27",
+      "cat": "21M",
+      "equipo": "SANTA TECLA ELITE",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 60,
+      "pc": 59
+     },
+     {
+      "fecha": "2026-11-20",
+      "cat": "21M",
+      "equipo": "SANTA TECLA ELITE",
+      "rival": "Brujos de Izalco",
+      "pf": 36,
+      "pc": 65
+     },
+     {
+      "fecha": "2026-11-15",
+      "cat": "21M",
+      "equipo": "SANTA TECLA ELITE",
+      "rival": "Seven / Seven Academy",
+      "pf": 37,
+      "pc": 53
+     },
+     {
+      "fecha": "2026-11-13",
+      "cat": "21M",
+      "equipo": "SANTA TECLA ELITE",
+      "rival": "SANTA TECLA JUNIORS",
+      "pf": 42,
+      "pc": 31
+     }
+    ]
+   }
+  },
+  "santa-tecla-imdels": {
+   "nombre": "Santa Tecla IMDELS",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14F",
+      "14M",
+      "16F",
+      "16M",
+      "21F",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "14M",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "21F",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "21M",
+       "resultado": "Campeón"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14F",
+      "14M",
+      "16F",
+      "16M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "14M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      },
+      {
+       "cat": "21M",
+       "resultado": "Campeón"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14M",
+      "16F",
+      "16M",
+      "21F",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14M",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "16F",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "21F",
+       "resultado": "Semifinal"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "SANTA TECLA IMDELS 14F",
+      "pg": 6,
+      "pp": 3
+     },
+     {
+      "cat": "14M",
+      "equipo": "SANTA TECLA IMDELS 14M",
+      "pg": 6,
+      "pp": 3
+     },
+     {
+      "cat": "16F",
+      "equipo": "SANTA TECLA IMDELS 16F",
+      "pg": 5,
+      "pp": 4
+     },
+     {
+      "cat": "16M",
+      "equipo": "SANTA TECLA IMDELS 16M",
+      "pg": 7,
+      "pp": 1
+     },
+     {
+      "cat": "18M",
+      "equipo": "SANTA TECLA IMDELS 18M",
+      "pg": 7,
+      "pp": 2
+     },
+     {
+      "cat": "21M",
+      "equipo": "SANTA TECLA IMDELS",
+      "pg": 6,
+      "pp": 0
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "14M",
+      "equipo": "SANTA TECLA IMDELS 14M",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 33,
+      "pc": 49
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16M",
+      "equipo": "SANTA TECLA IMDELS 16M",
+      "rival": "Santanecos B.C.",
+      "pf": 53,
+      "pc": 38
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14F",
+      "equipo": "SANTA TECLA IMDELS 14F",
+      "rival": "Águilas Sonsonate (Águilas B.C. / Águilas Academy)",
+      "pf": 33,
+      "pc": 21
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "16F",
+      "equipo": "SANTA TECLA IMDELS 16F",
+      "rival": "Salvadoreñas B.C. / Capitalinas B.C.",
+      "pf": 23,
+      "pc": 46
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18M",
+      "equipo": "SANTA TECLA IMDELS 18M",
+      "rival": "San Salvador Sur",
+      "pf": 66,
+      "pc": 48
+     },
+     {
+      "fecha": "2026-12-11",
+      "cat": "21M",
+      "equipo": "SANTA TECLA IMDELS",
+      "rival": "Lobos de Quezalte",
+      "pf": 133,
+      "pc": 39
+     }
+    ]
+   }
+  },
+  "santanecos": {
+   "nombre": "Santanecos B.C.",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "SANTANECOS B.C. 14F",
+      "pg": 6,
+      "pp": 2
+     },
+     {
+      "cat": "14M",
+      "equipo": "SANTANECOS B.C. 14M",
+      "pg": 5,
+      "pp": 4
+     },
+     {
+      "cat": "16F",
+      "equipo": "SANTANECOS B.C. 16F",
+      "pg": 1,
+      "pp": 8
+     },
+     {
+      "cat": "16M",
+      "equipo": "SANTANECOS B.C. 16M",
+      "pg": 3,
+      "pp": 6
+     },
+     {
+      "cat": "18M",
+      "equipo": "SANTANECOS B.C. 18M",
+      "pg": 3,
+      "pp": 6
+     },
+     {
+      "cat": "21M",
+      "equipo": "SANTANECOS B.C.",
+      "pg": 2,
+      "pp": 3
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "14F",
+      "equipo": "SANTANECOS B.C. 14F",
+      "rival": "Masferrer / CECAM",
+      "pf": 24,
+      "pc": 43
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "14M",
+      "equipo": "SANTANECOS B.C. 14M",
+      "rival": "On Fire",
+      "pf": 32,
+      "pc": 30
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16F",
+      "equipo": "SANTANECOS B.C. 16F",
+      "rival": "On Fire",
+      "pf": 23,
+      "pc": 25
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16M",
+      "equipo": "SANTANECOS B.C. 16M",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 38,
+      "pc": 53
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "18M",
+      "equipo": "SANTANECOS B.C. 18M",
+      "rival": "El Cambio B.C.",
+      "pf": 44,
+      "pc": 48
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "21M",
+      "equipo": "SANTANECOS B.C.",
+      "rival": "Santiagueño B.C.",
+      "pf": 50,
+      "pc": 58
+     }
+    ]
+   }
+  },
+  "santiagueno": {
+   "nombre": "Santiagueño B.C.",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "SANTIAGUEÑO B.C.",
+      "pg": 3,
+      "pp": 3
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "21M",
+      "equipo": "SANTIAGUEÑO B.C.",
+      "rival": "Santanecos B.C.",
+      "pf": 58,
+      "pc": 50
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "21M",
+      "equipo": "SANTIAGUEÑO B.C.",
+      "rival": "Brujos de Izalco",
+      "pf": 53,
+      "pc": 55
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "21M",
+      "equipo": "SANTIAGUEÑO B.C.",
+      "rival": "SANTA TECLA JUNIORS",
+      "pf": 95,
+      "pc": 60
+     },
+     {
+      "fecha": "2026-11-20",
+      "cat": "21M",
+      "equipo": "SANTIAGUEÑO B.C.",
+      "rival": "Cougars",
+      "pf": 54,
+      "pc": 73
+     },
+     {
+      "fecha": "2026-11-15",
+      "cat": "21M",
+      "equipo": "SANTIAGUEÑO B.C.",
+      "rival": "Salvadoreños B.C.",
+      "pf": 62,
+      "pc": 65
+     },
+     {
+      "fecha": "2026-11-08",
+      "cat": "21M",
+      "equipo": "SANTIAGUEÑO B.C.",
+      "rival": "Juayúa B.C.",
+      "pf": 119,
+      "pc": 47
+     }
+    ]
+   }
+  },
+  "seven": {
+   "nombre": "Seven / Seven Academy",
+   "historial": [
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "16M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14M",
+      "16M",
+      "18M",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Play-in"
+      },
+      {
+       "cat": "18M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "21M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "21M",
+       "resultado": "Semifinal"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14M",
+      "equipo": "SEVEN 14M",
+      "pg": 1,
+      "pp": 8
+     },
+     {
+      "cat": "14M",
+      "equipo": "SEVEN ACADEMY 14M",
+      "pg": 4,
+      "pp": 5
+     },
+     {
+      "cat": "16M",
+      "equipo": "SEVEN 16M",
+      "pg": 2,
+      "pp": 7
+     },
+     {
+      "cat": "18F",
+      "equipo": "SEVEN 18F",
+      "pg": 1,
+      "pp": 6
+     },
+     {
+      "cat": "18M",
+      "equipo": "SEVEN 18M",
+      "pg": 0,
+      "pp": 9
+     },
+     {
+      "cat": "21M",
+      "equipo": "SEVEN",
+      "pg": 4,
+      "pp": 2
+     },
+     {
+      "cat": "21M",
+      "equipo": "SEVEN ACADEMY",
+      "pg": 1,
+      "pp": 5
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "14M",
+      "equipo": "SEVEN 14M",
+      "rival": "Seven / Seven Academy",
+      "pf": 21,
+      "pc": 41
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "14M",
+      "equipo": "SEVEN ACADEMY 14M",
+      "rival": "Seven / Seven Academy",
+      "pf": 41,
+      "pc": 21
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16M",
+      "equipo": "SEVEN 16M",
+      "rival": "Masferrer / CECAM",
+      "pf": 41,
+      "pc": 35
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "21M",
+      "equipo": "SEVEN ACADEMY",
+      "rival": "SANTA TECLA JUNIORS",
+      "pf": 42,
+      "pc": 55
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18F",
+      "equipo": "SEVEN 18F",
+      "rival": "Gorillaz",
+      "pf": 26,
+      "pc": 50
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18M",
+      "equipo": "SEVEN 18M",
+      "rival": "San Marcos",
+      "pf": 31,
+      "pc": 39
+     }
+    ]
+   }
+  },
+  "sivar-sports": {
+   "nombre": "Sivar Sports Academy / CTC BKB Club",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14F",
+      "14M",
+      "16F",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "14M",
+       "resultado": "Campeón"
+      },
+      {
+       "cat": "16F",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Subcampeón"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14F",
+      "14M",
+      "16F",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "14M",
+       "resultado": "Campeón"
+      },
+      {
+       "cat": "16F",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Subcampeón"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "14M",
+      "16F",
+      "16M",
+      "18F",
+      "18M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Subcampeón"
+      },
+      {
+       "cat": "14M",
+       "resultado": "Subcampeón"
+      },
+      {
+       "cat": "16F",
+       "resultado": "Subcampeón"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      },
+      {
+       "cat": "18F",
+       "resultado": "Campeón"
+      },
+      {
+       "cat": "18M",
+       "resultado": "Semifinal"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "CTC BKB CLUB 14F",
+      "pg": 4,
+      "pp": 5
+     },
+     {
+      "cat": "14F",
+      "equipo": "SIVAR SPORTS ACADEMY 14F",
+      "pg": 9,
+      "pp": 0
+     },
+     {
+      "cat": "14M",
+      "equipo": "CTC BKB CLUB 14M",
+      "pg": 1,
+      "pp": 8
+     },
+     {
+      "cat": "14M",
+      "equipo": "SIVAR SPORTS ACADEMY 14M",
+      "pg": 8,
+      "pp": 1
+     },
+     {
+      "cat": "16F",
+      "equipo": "SIVAR SPORTS ACADEMY 16F",
+      "pg": 9,
+      "pp": 0
+     },
+     {
+      "cat": "16M",
+      "equipo": "CTC BKB CLUB 16M",
+      "pg": 5,
+      "pp": 4
+     },
+     {
+      "cat": "16M",
+      "equipo": "SIVAR SPORTS ACADEMY 16M",
+      "pg": 8,
+      "pp": 0
+     },
+     {
+      "cat": "18F",
+      "equipo": "SIVAR SPORTS ACADEMY 18F",
+      "pg": 7,
+      "pp": 1
+     },
+     {
+      "cat": "18M",
+      "equipo": "SIVAR SPORTS ACADEMY 18M",
+      "pg": 8,
+      "pp": 1
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "14F",
+      "equipo": "SIVAR SPORTS ACADEMY 14F",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 24,
+      "pc": 12
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "14F",
+      "equipo": "CTC BKB CLUB 14F",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 12,
+      "pc": 24
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "14M",
+      "equipo": "SIVAR SPORTS ACADEMY 14M",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 49,
+      "pc": 33
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16F",
+      "equipo": "SIVAR SPORTS ACADEMY 16F",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 31,
+      "pc": 26
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16M",
+      "equipo": "SIVAR SPORTS ACADEMY 16M",
+      "rival": "On Fire",
+      "pf": 37,
+      "pc": 18
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "14M",
+      "equipo": "CTC BKB CLUB 14M",
+      "rival": "AML",
+      "pf": 26,
+      "pc": 33
+     }
+    ]
+   }
+  },
+  "sprtns": {
+   "nombre": "Sprtns",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14M",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14M",
+       "resultado": "Semifinal"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14M",
+      "16M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14M",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "16M",
+      "18M"
+     ],
+     "playoffs": [
+      {
+       "cat": "16M",
+       "resultado": "Octavos de final"
+      },
+      {
+       "cat": "18M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "16M",
+      "equipo": "SPRTNS 16M",
+      "pg": 3,
+      "pp": 6
+     },
+     {
+      "cat": "18M",
+      "equipo": "SPRTNS 18M",
+      "pg": 4,
+      "pp": 5
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "16M",
+      "equipo": "SPRTNS 16M",
+      "rival": "Don Bosco",
+      "pf": 52,
+      "pc": 32
+     },
+     {
+      "fecha": "2026-12-12",
+      "cat": "18M",
+      "equipo": "SPRTNS 18M",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 44,
+      "pc": 66
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "18M",
+      "equipo": "SPRTNS 18M",
+      "rival": "San Salvador Sur",
+      "pf": 45,
+      "pc": 46
+     },
+     {
+      "fecha": "2026-12-05",
+      "cat": "16M",
+      "equipo": "SPRTNS 16M",
+      "rival": "Seven / Seven Academy",
+      "pf": 47,
+      "pc": 41
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "16M",
+      "equipo": "SPRTNS 16M",
+      "rival": "Sivar Sports Academy / CTC BKB Club",
+      "pf": 32,
+      "pc": 82
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "18M",
+      "equipo": "SPRTNS 18M",
+      "rival": "San Salvador B.C.",
+      "pf": 39,
+      "pc": 33
+     }
+    ]
+   }
+  },
+  "tigres": {
+   "nombre": "Tigres",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "TIGRES",
+      "pg": 4,
+      "pp": 2
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "21M",
+      "equipo": "TIGRES",
+      "rival": "San Salvador B.C.",
+      "pf": 68,
+      "pc": 55
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "21M",
+      "equipo": "TIGRES",
+      "rival": "Leones N&A",
+      "pf": 60,
+      "pc": 27
+     },
+     {
+      "fecha": "2026-11-29",
+      "cat": "21M",
+      "equipo": "TIGRES",
+      "rival": "Bulldogs",
+      "pf": 70,
+      "pc": 78
+     },
+     {
+      "fecha": "2026-11-21",
+      "cat": "21M",
+      "equipo": "TIGRES",
+      "rival": "Biomedical BKB",
+      "pf": 87,
+      "pc": 71
+     },
+     {
+      "fecha": "2026-11-15",
+      "cat": "21M",
+      "equipo": "TIGRES",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 77,
+      "pc": 84
+     },
+     {
+      "fecha": "2026-11-07",
+      "cat": "21M",
+      "equipo": "TIGRES",
+      "rival": "Wolves Academy",
+      "pf": 78,
+      "pc": 47
+     }
+    ]
+   }
+  },
+  "wolves": {
+   "nombre": "Wolves Academy",
+   "historial": [],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "21M",
+      "equipo": "WOLVES ACADEMY",
+      "pg": 1,
+      "pp": 5
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-12",
+      "cat": "21M",
+      "equipo": "WOLVES ACADEMY",
+      "rival": "Bulldogs",
+      "pf": 47,
+      "pc": 56
+     },
+     {
+      "fecha": "2026-12-04",
+      "cat": "21M",
+      "equipo": "WOLVES ACADEMY",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 49,
+      "pc": 106
+     },
+     {
+      "fecha": "2026-11-27",
+      "cat": "21M",
+      "equipo": "WOLVES ACADEMY",
+      "rival": "Biomedical BKB",
+      "pf": 47,
+      "pc": 49
+     },
+     {
+      "fecha": "2026-11-20",
+      "cat": "21M",
+      "equipo": "WOLVES ACADEMY",
+      "rival": "Fusalmo",
+      "pf": 45,
+      "pc": 55
+     },
+     {
+      "fecha": "2026-11-14",
+      "cat": "21M",
+      "equipo": "WOLVES ACADEMY",
+      "rival": "El Origen B.C.",
+      "pf": 76,
+      "pc": 42
+     },
+     {
+      "fecha": "2026-11-07",
+      "cat": "21M",
+      "equipo": "WOLVES ACADEMY",
+      "rival": "Tigres",
+      "pf": 47,
+      "pc": 78
+     }
+    ]
+   }
+  },
+  "wonder": {
+   "nombre": "Wonder BKB Academy",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "14F",
+      "16F"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Subcampeón"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "14F",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Campeón"
+      }
+     ]
+    },
+    {
+     "temporada": "Apertura 2026",
+     "equipos": [
+      "14F",
+      "16F",
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "14F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "16F",
+       "resultado": "Cuartos de final"
+      },
+      {
+       "cat": "21M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [
+     {
+      "cat": "14F",
+      "equipo": "WONDER BKB ACADEMY 14F",
+      "pg": 7,
+      "pp": 2
+     },
+     {
+      "cat": "16F",
+      "equipo": "WONDER BKB ACADEMY 16F",
+      "pg": 7,
+      "pp": 2
+     }
+    ],
+    "resultados": [
+     {
+      "fecha": "2026-12-13",
+      "cat": "14F",
+      "equipo": "WONDER BKB ACADEMY 14F",
+      "rival": "Fusalmo",
+      "pf": 28,
+      "pc": 21
+     },
+     {
+      "fecha": "2026-12-13",
+      "cat": "16F",
+      "equipo": "WONDER BKB ACADEMY 16F",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 70,
+      "pc": 6
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "14F",
+      "equipo": "WONDER BKB ACADEMY 14F",
+      "rival": "Mystics Belén",
+      "pf": 45,
+      "pc": 18
+     },
+     {
+      "fecha": "2026-12-06",
+      "cat": "16F",
+      "equipo": "WONDER BKB ACADEMY 16F",
+      "rival": "Colegio San Francisco de Asís",
+      "pf": 48,
+      "pc": 29
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "14F",
+      "equipo": "WONDER BKB ACADEMY 14F",
+      "rival": "Santa Tecla IMDELS",
+      "pf": 31,
+      "pc": 44
+     },
+     {
+      "fecha": "2026-11-28",
+      "cat": "16F",
+      "equipo": "WONDER BKB ACADEMY 16F",
+      "rival": "Capitalinos 503 / CAPS",
+      "pf": 33,
+      "pc": 29
+     }
+    ]
+   }
+  }
+ }
+}

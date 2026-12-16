@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>San Salvador B.C. · Academia de baloncesto en San Salvador | bkbfanssv</title>
+  <meta name="description" content="Club masculino y femenino que, según su Instagram, también juega en la Liga Mayor. En el Clausura 2026 tiene el camino completo de U14 a U21 masculino, más U14 femenino, y ha jugado los playoffs en cada uno de los tres torneos anteriores. Un club para crecer en las dos ramas." />
+  <meta name="theme-color" content="#0b1020" />
+  <link rel="canonical" href="https://bkbfanssv.info/academias/san-salvador/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bkbfanssv.info/academias/san-salvador/" />
+  <meta property="og:title" content="San Salvador B.C. · Academia de baloncesto en San Salvador | bkbfanssv" />
+  <meta property="og:description" content="Club masculino y femenino que, según su Instagram, también juega en la Liga Mayor. En el Clausura 2026 tiene el camino completo de U14 a U21 masculino, más U14 femenino, y ha jugado los playoffs en cada uno de los tres torneos anteriores. Un club para crecer en las dos ramas." />
+  <meta property="og:image" content="https://bkbfanssv.info/assets/img/og.png" />
+  <meta property="og:locale" content="es_SV" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%2335d0ff' stroke-width='5'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="19bfafce-2279-466e-95ea-44ace9c3e5b8" data-domains="bkbfanssv.info"></script>
+  <script defer src="/assets/js/medicion.js"></script>
+  <style>
+    .volver { display: inline-block; color: var(--muted); font-size: .9rem; font-weight: 700; text-decoration: none; margin-bottom: 1rem; }
+    .volver:hover { color: var(--ink); }
+    h1 { overflow-wrap: anywhere; }
+    .chips { display: flex; flex-wrap: wrap; gap: .35rem; margin: .6rem 0 .9rem; }
+    .chip { font-size: .78rem; font-weight: 700; padding: .2rem .55rem; border-radius: 999px; background: var(--panel2); color: var(--ink); border: 1px solid var(--line); }
+    .resena { font-size: 1.05rem; line-height: 1.55; }
+    .box { background: var(--panel); border: 1px solid var(--line); border-radius: 1rem; padding: 1rem 1.1rem; margin-top: 1rem; }
+    .box h2 { font-size: 1.35rem; margin-bottom: .5rem; }
+    .box h3 { font-size: 1.05rem; margin: 1rem 0 .4rem; }
+    .box dl { display: grid; grid-template-columns: auto 1fr; gap: .25rem .7rem; font-size: .95rem; }
+    .box dt { color: var(--muted); }
+    .box dd a { word-break: break-all; }
+    .pend { color: var(--muted); font-style: italic; }
+    .sub, .map-note, .nota { color: var(--muted); font-size: .85rem; }
+    .sub { margin-bottom: .6rem; }
+    #mapa { width: 100%; aspect-ratio: 4 / 3; background: var(--bg); border-radius: .8rem; border: 1px solid var(--line); margin-top: .8rem; z-index: 0; }
+    .map-note { margin-top: .4rem; }
+    .pin-sede { background: none; border: 0; }
+    .t { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    .t th { text-align: left; color: var(--muted); font-weight: 700; font-size: .8rem; padding: .35rem .3rem; border-bottom: 1px solid var(--line); }
+    .t td { padding: .45rem .3rem; border-bottom: 1px solid var(--line); }
+    .t th:not(:first-child), .t td:not(:first-child) { text-align: center; width: 5.5rem; }
+    .t small { color: var(--muted); }
+    .res { list-style: none; display: grid; gap: .45rem; }
+    .res li { display: flex; gap: .6rem; align-items: flex-start; font-size: .95rem; }
+    .res .r { flex: none; width: 1.6rem; height: 1.6rem; border-radius: .4rem; display: grid; place-items: center; font-weight: 800; font-size: .8rem; }
+    .res .r.g { background: rgba(53,208,255,.18); color: var(--cyan); }
+    .res .r.p { background: var(--panel2); color: var(--muted); }
+    .res small { display: block; color: var(--muted); font-size: .8rem; }
+    .rt { min-width: 0; overflow-wrap: anywhere; }
+    .h { padding: .6rem 0; border-top: 1px solid var(--line); }
+    .ht { font-weight: 800; }
+    .hc { color: var(--muted); font-size: .9rem; }
+    .hp { list-style: none; display: flex; flex-wrap: wrap; gap: .2rem .9rem; margin-top: .25rem; font-size: .9rem; }
+    .hp .lbl { color: var(--muted); }
+    .oro { color: var(--gold); }
+    .call { margin-top: 1rem; padding: .9rem 1.1rem; border: 1px solid var(--line); border-radius: .9rem; background: rgba(53,208,255,.06); font-size: .95rem; }
+    @media (min-width: 900px) { .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; } .cols .box { margin-top: 1rem; } }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><b>bkb</b>fanssv</a>
+    <div class="nav-links">
+      <a class="nl" href="/academias.html">Academias</a>
+      <a class="btn btn-ghost btn-sm" href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
+    <a class="volver" href="/academias.html">← Todas las academias</a>
+    <div class="kicker">Academia · Ligas de Desarrollo fesabal</div>
+    <h1>San Salvador B.C.</h1>
+    <div class="chips"><span class="chip">U14 femenino</span><span class="chip">U14 masculino</span><span class="chip">U16 masculino</span><span class="chip">U18 masculino</span><span class="chip">U21 masculino</span></div>
+    <p class="resena">Club masculino y femenino que, según su Instagram, también juega en la Liga Mayor. En el Clausura 2026 tiene el camino completo de U14 a U21 masculino, más U14 femenino, y ha jugado los playoffs en cada uno de los tres torneos anteriores. Un club para crecer en las dos ramas.</p>
+
+    <div class="cols">
+      <section class="box">
+        <h2>Dónde está</h2>
+        <dl><dt>Ubicación</dt><dd>San Salvador, San Salvador <span class="pend">(aprox.)</span></dd><dt>Instagram</dt><dd><a href="https://instagram.com/sansalvadorbc" target="_blank" rel="noopener">@sansalvadorbc</a></dd></dl>
+        <div id="mapa" aria-label="Mapa: ubicación aproximada de la academia"></div><p class="map-note">El punto marca el centro del municipio, no la sede ni la cancha.</p>
+        
+      </section>
+      <section class="box">
+        <h2>Clausura 2026</h2>
+        <p class="sub">Partidos ganados y perdidos de cada equipo en el torneo.</p>
+        <table class="t"><thead><tr><th>Equipo</th><th>Ganados</th><th>Perdidos</th></tr></thead><tbody><tr><td>U14 femenino</td><td>4</td><td>5</td></tr><tr><td>U14 masculino</td><td>5</td><td>4</td></tr><tr><td>U16 masculino</td><td>5</td><td>4</td></tr><tr><td>U18 masculino</td><td>5</td><td>4</td></tr><tr><td>U21 masculino</td><td>5</td><td>1</td></tr></tbody></table>
+        <h3>Últimos resultados</h3><ul class="res"><li><span class="r p">P</span><span class="rt"><b>55-68</b> vs Tigres<small>U21 masculino · 13 dic</small></span></li><li><span class="r g">G</span><span class="rt"><b>52-4</b> vs Águilas Sonsonate (Águilas B.C. / Águilas Academy)<small>U14 femenino · 12 dic</small></span></li><li><span class="r g">G</span><span class="rt"><b>41-39</b> vs Águilas Sonsonate (Águilas B.C. / Águilas Academy)<small>U14 masculino · 12 dic</small></span></li><li><span class="r g">G</span><span class="rt"><b>35-32</b> vs AML<small>U16 masculino · 12 dic</small></span></li><li><span class="r g">G</span><span class="rt"><b>55-40</b> vs Dragons<small>U18 masculino · 12 dic</small></span></li><li><span class="r p">P</span><span class="rt"><b>14-27</b> vs Club BKB Jaguares<small>U14 femenino · 6 dic</small></span></li></ul>
+      </section>
+    </div>
+    <section class="box"><h2>Temporadas anteriores</h2><p class="sub">Desde el Apertura 2025: categorías en las que compitió y hasta dónde llegó en los playoffs.</p><div class="h"><div class="ht">Apertura 2026</div><div class="hc">U14 masculino, U16 femenino, U16 masculino, U18 masculino</div><ul class="hp"><li class="lbl">Playoffs</li><li>U14 masculino: <b class="">Cuartos de final</b></li><li>U16 masculino: <b class="">Cuartos de final</b></li></ul></div><div class="h"><div class="ht">Clausura 2025</div><div class="hc">U14 femenino, U14 masculino, U16 masculino</div><ul class="hp"><li class="lbl">Playoffs</li><li>U14 masculino: <b class="">Cuartos de final</b></li><li>U16 masculino: <b class="">Cuartos de final</b></li></ul></div><div class="h"><div class="ht">Apertura 2025</div><div class="hc">U14 femenino, U14 masculino, U16 masculino</div><ul class="hp"><li class="lbl">Playoffs</li><li>U14 femenino: <b class="">Cuartos de final</b></li><li>U14 masculino: <b class="">Octavos de final</b></li><li>U16 masculino: <b class="">Octavos de final</b></li></ul></div></section>
+
+    <div class="call">¿Quieres cambiar la reseña de tu academia o falta un dato? Escríbenos por DM a <a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a>.</div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; 2026 bkbfanssv · San Salvador, El Salvador · Datos según las estadísticas oficiales de fesabal (actualizado el 16 dic 2026)</div>
+    <div class="links"><a href="/terminos.html">Términos</a><a href="/privacidad.html">Privacidad</a><a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a></div>
+  </div>
+</footer>
+<script>
+// Mapa solo de El Salvador (máscara invertida), centrado en el punto de la academia; zoom hasta la calle.
+window.addEventListener('DOMContentLoaded', function () {
+  if (!window.L) return;
+  var p = [13.6929, -89.2182], sede = false;
+  var mapa = L.map('mapa', { scrollWheelZoom: false, zoomSnap: 0.25, maxZoom: 18, maxBoundsViscosity: 1 });
+  mapa.createPane('mascara').style.zIndex = 350;
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · Contorno: <a href="https://www.geoboundaries.org" target="_blank" rel="noopener">geoBoundaries</a> (CC BY 4.0)' }).addTo(mapa);
+  var pin = sede
+    ? L.marker(p, { icon: L.divIcon({ className: 'pin-sede', iconSize: [22, 30], iconAnchor: [11, 29],
+        html: '<svg viewBox="0 0 22 30" width="22" height="30" aria-hidden="true"><path d="M11 1C5.5 1 1 5.4 1 10.8 1 18 11 29 11 29s10-11 10-18.2C21 5.4 16.5 1 11 1z" fill="#ffc83d" stroke="#0b1020" stroke-width="2"/><circle cx="11" cy="11" r="3.6" fill="#0b1020"/></svg>' }) })
+    : L.circleMarker(p, { radius: 10, color: '#0b1020', weight: 2, fillColor: '#35d0ff', fillOpacity: .9 });
+  pin.addTo(mapa);
+  mapa.setView(p, sede ? 15 : 11);
+  fetch('/data/sv.geojson').then(function (r) { return r.json(); }).then(function (geo) {
+    var fondo = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#0b1020', huecos = [];
+    geo.features.forEach(function (f) {
+      (f.geometry.type === 'MultiPolygon' ? f.geometry.coordinates : [f.geometry.coordinates]).forEach(function (q) {
+        huecos.push(q[0].map(function (c) { return [c[1], c[0]]; }));
+      });
+    });
+    L.polygon([[[-89.9, -360], [89.9, -360], [89.9, 360], [-89.9, 360]]].concat(huecos), { pane: 'mascara', smoothFactor: 0.5, stroke: false, fillColor: fondo, fillOpacity: 1, interactive: false }).addTo(mapa);
+    var borde = L.geoJSON(geo, { pane: 'mascara', interactive: false, smoothFactor: 0.5, style: { color: '#35d0ff', weight: 1.2, opacity: 0.5, fill: false } }).addTo(mapa);
+    var b = borde.getBounds();
+    mapa.setMinZoom(mapa.getBoundsZoom(b, false, L.point(8, 8)));
+    mapa.setMaxBounds(b.pad(0.08));
+    pin.bringToFront && pin.bringToFront();
+  }).catch(function () {});
+});
+</script>
+</body>
+</html>
