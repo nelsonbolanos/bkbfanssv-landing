@@ -17,11 +17,11 @@
    "nombres_fesabal": [
     "ACADEMIA BALLERS"
    ],
-   "municipio": null,
-   "departamento": null,
-   "lat": null,
-   "lng": null,
-   "aproximado": false,
+   "municipio": "Santa Ana",
+   "departamento": "Santa Ana",
+   "lat": 13.9942,
+   "lng": -89.5597,
+   "aproximado": true,
    "precision": "municipio",
    "instagram": [
     "academiaballers_bkb"
@@ -641,17 +641,17 @@
    "nombres_fesabal": [
     "EL CAMBIO B.C."
    ],
-   "municipio": null,
-   "departamento": null,
-   "lat": null,
-   "lng": null,
-   "aproximado": false,
+   "municipio": "Nejapa / Quezaltepeque",
+   "departamento": "San Salvador / La Libertad",
+   "lat": 13.8167,
+   "lng": -89.2333,
+   "aproximado": true,
    "precision": "municipio",
    "instagram": [
     "bkb.elcambio"
    ],
    "buscando_jugadores": null,
-   "notas": "",
+   "notas": "Según su Instagram está en Nejapa y Quezaltepeque; el punto del mapa marca Nejapa.",
    "resena": "Academia de baloncesto que, según su Instagram, está en Nejapa y Quezaltepeque. En el Clausura 2026 compite en U16 y U18 masculino, y ya tuvo equipo U18 en el Apertura 2026. Una opción para que los jóvenes de la zona sigan creciendo y compitiendo en liga.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",

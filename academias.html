@@ -112,12 +112,14 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function eqLabel(e) { return e.slice(0, 3) + ' ' + (e[3] === 'M' ? 'masc' : 'fem'); }
   function lugar(a) { return a.municipio ? a.municipio + ', ' + a.departamento : null; }
+  // una academia en dos municipios lleva «A / B» en municipio y departamento
+  function deptos(a) { return a.departamento ? a.departamento.split(' / ') : []; }
   function exacta(a) { return a.precision === 'sede'; }
 
   function pasa(a) {
     var c = fCat.value, r = fRama.value, d = fDep.value;
     var eqOk = a.equipos.some(function (e) { return (!c || e.slice(0, 3) === c) && (!r || e[3] === r); });
-    var depOk = !d || (d === '_' ? !a.departamento : a.departamento === d);
+    var depOk = !d || (d === '_' ? !a.departamento : deptos(a).indexOf(d) >= 0);
     return eqOk && depOk;
   }
 
@@ -244,7 +246,7 @@
       datos = j.academias.slice().sort(function (a, b) { return a.nombre.localeCompare(b.nombre, 'es', { sensitivity: 'base' }); });
       if (j.temporada) document.getElementById('temporada').textContent = j.temporada;
       var deps = {}; var pend = false;
-      datos.forEach(function (a) { if (a.departamento) deps[a.departamento] = 1; else pend = true; });
+      datos.forEach(function (a) { if (a.departamento) deptos(a).forEach(function (x) { deps[x] = 1; }); else pend = true; });
       Object.keys(deps).sort(function (a, b) { return a.localeCompare(b, 'es'); }).forEach(function (d) {
         var o = document.createElement('option'); o.value = o.textContent = d; fDep.appendChild(o);
       });
