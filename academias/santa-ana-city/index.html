@@ -83,8 +83,8 @@
     <div class="cols">
       <section class="box">
         <h2>Dónde está</h2>
-        <dl><dt>Ubicación</dt><dd>Santa Ana, Santa Ana <span class="pend">(aprox.)</span></dd><dt>Instagram</dt><dd><a href="https://instagram.com/santaanacitybasketballacademy" target="_blank" rel="noopener">@santaanacitybasketballacademy</a></dd></dl>
-        <div id="mapa" aria-label="Mapa: ubicación aproximada de la academia"></div><p class="map-note">El punto marca el centro del municipio, no la sede ni la cancha.</p>
+        <dl><dt>Ubicación</dt><dd>Santa Ana, Santa Ana</dd><dt>Instagram</dt><dd><a href="https://instagram.com/santaanacitybasketballacademy" target="_blank" rel="noopener">@santaanacitybasketballacademy</a></dd></dl>
+        <div id="mapa" aria-label="Mapa de la academia"></div>
         
       </section>
       <section class="box">
@@ -114,7 +114,8 @@ window.addEventListener('DOMContentLoaded', function () {
   var mapa = L.map('mapa', { scrollWheelZoom: false, zoomSnap: 0.25, maxZoom: 18, maxBoundsViscosity: 1 });
   mapa.createPane('mascara').style.zIndex = 350;
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · Contorno: <a href="https://www.geoboundaries.org" target="_blank" rel="noopener">geoBoundaries</a> (CC BY 4.0)' }).addTo(mapa);
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>' }).addTo(mapa);
+  mapa.attributionControl.setPrefix(false);
   var pin = sede
     ? L.marker(p, { icon: L.divIcon({ className: 'pin-sede', iconSize: [22, 30], iconAnchor: [11, 29],
         html: '<svg viewBox="0 0 22 30" width="22" height="30" aria-hidden="true"><path d="M11 1C5.5 1 1 5.4 1 10.8 1 18 11 29 11 29s10-11 10-18.2C21 5.4 16.5 1 11 1z" fill="#ffc83d" stroke="#0b1020" stroke-width="2"/><circle cx="11" cy="11" r="3.6" fill="#0b1020"/></svg>' }) })
