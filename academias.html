@@ -68,7 +68,7 @@
       <div class="kicker">Ligas de Desarrollo fesabal</div>
       <h1>Academias</h1>
       <p class="lead">Todas las academias y clubes que juegan las Ligas de Desarrollo de fesabal, en todas las categorías (U14, U16, U18 y U21, masculino y femenino), con dónde están y su Instagram.</p>
-      <p class="lead">Es un catálogo abierto y neutral: van en orden alfabético, todas con la misma ficha y sin destacados. Sirve a las academias que buscan jugadores y a los jugadores que buscan dónde entrenar.</p>
+      <p class="lead">Es un catálogo abierto y neutral: van en orden aleatorio (cambia cada vez que abres la página), todas con la misma ficha y sin destacados. Sirve a las academias que buscan jugadores y a los jugadores que buscan dónde entrenar.</p>
       <p class="lead">Cada ficha trae una reseña corta hecha con las estadísticas oficiales de fesabal y la bio de Instagram de la academia.</p>
       <div class="call">¿Falta tu academia o hay un dato mal? Escríbenos por DM a <a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a>.<br>¿Quieres cambiar la reseña de tu academia? Escríbenos por DM a <a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a>.</div>
     </section>
@@ -114,6 +114,13 @@
   function lugar(a) { return a.municipio ? a.municipio + ', ' + a.departamento : null; }
   // una academia en dos municipios lleva «A / B» en municipio y departamento
   function deptos(a) { return a.departamento ? a.departamento.split(' / ') : []; }
+  // Fisher-Yates: orden aleatorio en cada carga, para que ninguna academia quede siempre primera
+  function barajar(arr) {
+    for (var k = arr.length - 1; k > 0; k--) {
+      var r = Math.floor(Math.random() * (k + 1)), t = arr[k]; arr[k] = arr[r]; arr[r] = t;
+    }
+    return arr;
+  }
   function exacta(a) { return a.precision === 'sede'; }
 
   function pasa(a) {
@@ -243,7 +250,7 @@
   window.addEventListener('DOMContentLoaded', function () {
     iniciarMapa();
     fetch('data/academias.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) {
-      datos = j.academias.slice().sort(function (a, b) { return a.nombre.localeCompare(b.nombre, 'es', { sensitivity: 'base' }); });
+      datos = barajar(j.academias.slice());
       if (j.temporada) document.getElementById('temporada').textContent = j.temporada;
       var deps = {}; var pend = false;
       datos.forEach(function (a) { if (a.departamento) deptos(a).forEach(function (x) { deps[x] = 1; }); else pend = true; });
