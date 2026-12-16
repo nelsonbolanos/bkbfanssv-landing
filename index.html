@@ -61,6 +61,9 @@
     .nav ul { display: none; list-style: none; gap: 1.5rem; }
     .nav ul a { color: var(--muted); text-decoration: none; font-size: .9rem; font-weight: 700; }
     .nav ul a:hover { color: var(--ink); }
+    .nav-links { display: flex; align-items: center; gap: 1.1rem; }
+    .nav-links .nl { color: var(--muted); text-decoration: none; font-size: .9rem; font-weight: 700; }
+    .nav-links .nl:hover { color: var(--ink); }
 
     /* buttons */
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .95rem 1.4rem; border-radius: .8rem; font-weight: 700; font-size: 1rem; text-decoration: none; border: 0; cursor: pointer; transition: transform .1s, filter .15s; font-family: var(--body); }
@@ -193,6 +196,7 @@
 
     @media (min-width: 720px) {
       .nav ul { display: flex; }
+      .nav .nav-movil { display: none; }
       .hero .wrap { grid-template-columns: 1.15fr .85fr; }
       .grid.c3 { grid-template-columns: repeat(3, 1fr); }
       .two { grid-template-columns: 1fr 1fr; }
@@ -217,8 +221,12 @@
       <li><a href="#como">Cómo funciona</a></li>
       <li><a href="#precio">Precio</a></li>
       <li><a href="#faq">Preguntas</a></li>
+      <li><a href="academias.html">Academias</a></li>
     </ul>
-    <a class="btn btn-primary btn-sm" href="#precio">$20/mes</a>
+    <div class="nav-links">
+      <a class="nl nav-movil" href="academias.html">Academias</a>
+      <a class="btn btn-primary btn-sm" href="#precio">$20/mes</a>
+    </div>
   </div>
 </nav>
 
