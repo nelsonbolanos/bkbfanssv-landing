@@ -578,11 +578,11 @@
    "nombres_fesabal": [
     "DRAGONS"
    ],
-   "municipio": null,
-   "departamento": null,
-   "lat": null,
-   "lng": null,
-   "aproximado": false,
+   "municipio": "San Miguel",
+   "departamento": "San Miguel",
+   "lat": 13.4797,
+   "lng": -88.1781,
+   "aproximado": true,
    "precision": "municipio",
    "instagram": [
     "dragons.sub14fem",
