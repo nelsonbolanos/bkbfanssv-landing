@@ -215,14 +215,19 @@
    "instagram": [
     "apgbulldogs_sv"
    ],
-   "buscando_jugadores": null,
-   "notas": "",
-   "resena": "Academia especializada en basketball que, según su Instagram, recibe a niños y jóvenes de 5 a 19 años. Compite en U18 y U21 masculino, ha estado en cada torneo desde el Apertura 2025 y en el Apertura 2026 llegó a la final en sus dos categorías. Un club para seguir creciendo.",
+   "buscando_jugadores": [
+    "U18M",
+    "U21M",
+    "U16M"
+   ],
+   "notas": "Entrena de lunes a jueves: de 4:30 a 5:30 p. m. niños y niñas de 4 a 12 años (mixto) y de 5:30 a 7:30 p. m. jóvenes de 13 a 21 años. Reclutamiento 2027: busca jugadores para U18 y U21, con posibilidad de jugar también en U16. Según la academia.",
+   "resena": "Academia fundada el 6 de junio de 1997, que empezó en la escuelita de baloncesto de la Federación, en las duelas 2 y 3, y en 2019 se trasladó a su sede actual. Forma jugadores desde los 4 años hasta los 21. En 2026 fue campeón de la Capital Basketera Sub-19, subcampeón de la Copa Sub-21 y subcampeón U18 de la Liga de Desarrollo en el Apertura, según la academia. Casi 30 años haciendo baloncesto.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
     "fesabal: aparece en Apertura 2025, Clausura 2025, Apertura 2026 y Clausura 2026",
     "fesabal: subcampeón U18M y U21M Apertura 2026",
-    "Instagram @apgbulldogs_sv (bio, 2026-12-16): «Academia especializada en basketball. Apartir de 5 - 19 años»"
+    "Instagram @apgbulldogs_sv (bio, 2026-12-16): «Academia especializada en basketball. Apartir de 5 - 19 años»",
+    "Mensaje de la academia a @bkbfanssv (2026-12-17): fundación 6-jun-1997, sede desde 2019; Campeón Capital Basketera Sub-19 2026, Subcampeón Liga de Desarrollo Sub-16 2024, Subcampeón Copa 2026 Sub-21, Subcampeón Liga de Desarrollo Sub-18 Apertura 2026"
    ],
    "slug": "apg-bulldogs",
    "logo": "assets/academias/logos/apg-bulldogs.webp",
@@ -390,13 +395,20 @@
    "instagram": [
     "capitalinos503_bkb_club"
    ],
-   "buscando_jugadores": null,
-   "notas": "CAPS es el segundo equipo de Capitalinos 503. Entrena en el Centro FESA de Santa Tecla (dato de Nelson).",
+   "buscando_jugadores": [
+    "U14F",
+    "U14M",
+    "U16F",
+    "U16M",
+    "U21M"
+   ],
+   "notas": "CAPS es el segundo equipo de Capitalinos 503. Femenino U14 y U16: Centro FESA de Santa Tecla, lunes, miércoles y jueves de 5:00 a 7:00 p. m. Masculino U14: jueves y viernes de 6:30 a 8:30 p. m.; U16 y U21: martes y jueves; los masculinos en el Colegio La Floresta, la UCA o FESA. Entrenos adicionales los viernes en cancha neutral. Busca jugadores en todas las categorías. Contacto: WhatsApp 6083-8440 o sus redes sociales. Según la academia.",
    "resena": "Club con equipos masculinos y femeninos: en el Clausura 2026 compite en U14 y U16 de ambas ramas y en U21 masculino, con CAPS como segundo equipo. Fue campeón de U16 masculino en el Apertura 2026, según las estadísticas oficiales de fesabal y su propio Instagram.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
     "fesabal: campeón U16M Apertura 2026",
-    "Instagram @capitalinos503_bkb_club (bio, 2026-12-16): «Equipos MASC y FEM de BKB Ligas FESABAL U-14 y U-16. MASC U-21. CAMPEONES U-16 MASCULINO APERTURA 2026»"
+    "Instagram @capitalinos503_bkb_club (bio, 2026-12-16): «Equipos MASC y FEM de BKB Ligas FESABAL U-14 y U-16. MASC U-21. CAMPEONES U-16 MASCULINO APERTURA 2026»",
+    "Mensaje de la academia a @bkbfanssv (2026-12-17)"
    ],
    "slug": "capitalinos-503",
    "logo": "assets/academias/logos/capitalinos-503.webp",
