@@ -43,6 +43,16 @@
     .ficha dd a { word-break: break-all; }
     .ficha .pend { color: var(--muted); font-style: italic; }
     .ficha .nota { margin-top: .5rem; color: var(--muted); font-size: .85rem; }
+    .fcab { display: flex; gap: .65rem; align-items: center; margin-bottom: .5rem; }
+    .fcab h3 { margin: 0; }
+    .flogo, .plogo { flex: none; border-radius: 50%; object-fit: cover; background: #fff; }
+    .flogo { width: 48px; height: 48px; border: 1px solid var(--line); }
+    .flogo.ini, .plogo.ini { display: inline-grid; place-items: center; background: var(--panel2); border: 1px solid var(--cyan); color: var(--cyan); font-family: var(--head); font-weight: 900; }
+    .flogo.ini { font-size: 1.15rem; }
+    .plogo { width: 22px; height: 22px; vertical-align: middle; margin-right: .35rem; }
+    .plogo.ini { font-size: .62rem; }
+    .leaflet-popup-content ul { list-style: none; margin-left: 0; }
+    .leaflet-popup-content li { margin: .2rem 0; }
     .ficha .busca { margin-top: .5rem; font-weight: 600; font-size: .9rem; }
     .ficha button.ver { margin-top: .6rem; background: none; border: 0; color: var(--cyan); font: inherit; font-size: .88rem; cursor: pointer; padding: 0; text-decoration: underline; }
     @media (max-width: 600px) { #mapa { aspect-ratio: 1.55 / 1; } }
@@ -115,6 +125,18 @@
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function eqLabel(e) { return e.slice(0, 3) + ' ' + (e[3] === 'M' ? 'masc' : 'fem'); }
+  var STOP = ['A','ACADEMIA','ACADEMY','CLUB','BKB','B','C','BC','DE','LA','EL','LOS','LAS','DEL','Y','SCHOOL','BASKETBALL'];
+  function iniciales(n) {
+    var b = n.split(/ \(| \/ /)[0].normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
+    var ws = b.split(/[^A-Z0-9]+/).filter(Boolean), k = ws.filter(function (w) { return STOP.indexOf(w) < 0; });
+    if (!k.length) k = ws;
+    if (k.length === 1) return k[0].length <= 3 ? k[0] : k[0].slice(0, 2);
+    return k[0][0] + k[1][0];
+  }
+  function logo(a, cls) {
+    return a.logo ? '<img class="' + cls + '" src="' + esc(a.logo) + '" alt="" width="48" height="48" loading="lazy">'
+      : '<span class="' + cls + ' ini" aria-hidden="true">' + esc(iniciales(a.nombre)) + '</span>';
+  }
   function lugar(a) { return a.municipio ? a.municipio + ', ' + a.departamento : null; }
   // una academia en dos municipios lleva «A / B» en municipio y departamento
   function deptos(a) { return a.departamento ? a.departamento.split(' / ') : []; }
@@ -140,7 +162,7 @@
       : '<span class="pend">por confirmar</span>';
     var ub = lugar(a) ? esc(lugar(a)) + (exacta(a) ? '' : ' <span class="pend">(aprox.)</span>') : '<span class="pend">por confirmar</span>';
     return '<article class="ficha" id="a-' + i + '">' +
-      '<h3><a href="academias/' + encodeURIComponent(a.slug) + '/">' + esc(a.nombre) + '</a></h3>' +
+      '<div class="fcab">' + logo(a, 'flogo') + '<h3><a href="academias/' + encodeURIComponent(a.slug) + '/">' + esc(a.nombre) + '</a></h3></div>' +
       '<div class="chips">' + a.equipos.map(function (e) { return '<span class="chip">' + esc(eqLabel(e)) + '</span>'; }).join('') + '</div>' +
       (a.resena ? '<p class="resena">' + esc(a.resena) + '</p>' : '') +
       '<dl><dt>Instagram</dt><dd>' + ig + '</dd><dt>Ubicación</dt><dd>' + ub + '</dd></dl>' +
@@ -167,7 +189,7 @@
     Object.keys(grupos).forEach(function (k) {
       var ids = grupos[k], a0 = datos[ids[0]];
       var html = '<b>' + esc(lugar(a0)) + (exacta(a0) ? '' : ' (aprox.)') + '</b><ul>' + ids.map(function (i) {
-        return '<li><a href="#a-' + i + '">' + esc(datos[i].nombre) + '</a></li>';
+        return '<li><a href="#a-' + i + '">' + logo(datos[i], 'plogo') + esc(datos[i].nombre) + '</a></li>';
       }).join('') + '</ul>';
       // municipio: punto celeste en el centro del municipio; sede: pin amarillo en la cancha exacta
       var m = exacta(a0)

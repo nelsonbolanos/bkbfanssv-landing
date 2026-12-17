@@ -1,5 +1,5 @@
 {
- "_nota": "Catálogo neutral de academias de las Ligas de Desarrollo fesabal (Clausura 2026). Orden alfabético. instagram: solo handles confirmados (lista vacía = por confirmar). lat/lng: centro aproximado del municipio, solo cuando el nombre del club deja clara la ubicación (null = por confirmar). equipos: categoría + rama (M/F). precision: \"municipio\" = el punto es el centro del municipio (aprox.); \"sede\" = coordenadas exactas de la cancha o sede (pin propio, sin \"aprox.\").",
+ "_nota": "Catálogo neutral de academias de las Ligas de Desarrollo fesabal (Clausura 2026). Orden alfabético. instagram: solo handles confirmados (lista vacía = por confirmar). lat/lng: centro aproximado del municipio, solo cuando el nombre del club deja clara la ubicación (null = por confirmar). equipos: categoría + rama (M/F). precision: \"municipio\" = el punto es el centro del municipio (aprox.); \"sede\" = coordenadas exactas de la cancha o sede (pin propio, sin \"aprox.\"). logo: foto de perfil de Instagram de la academia (256 px webp), solo si es su logo o escudo; null = círculo con iniciales. logo_fuente: de dónde salió.",
  "temporada": "Clausura 2026",
  "actualizado": "2026-12-16",
  "academias": [
@@ -35,7 +35,9 @@
     "DM de la academia (Alejandro) a @bkbfanssv (2026-12-16)",
     "fesabal: U21M en Apertura 2025 y Clausura 2025; Liga Mayor Clausura 2026"
    ],
-   "slug": "lobos-bkb"
+   "slug": "lobos-bkb",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Academia Ballers",
@@ -68,7 +70,9 @@
     "fesabal: U14M Apertura 2026, playoffs (cuartos de final)",
     "Instagram @academiaballers_bkb (bio, 2026-12-16): «Fundada el 12 de noviembre de 2017, en Santa Ana»"
    ],
-   "slug": "ballers"
+   "slug": "ballers",
+   "logo": "assets/academias/logos/ballers.webp",
+   "logo_fuente": "Instagram @academiaballers_bkb"
   },
   {
    "nombre": "Academia Duke",
@@ -98,7 +102,9 @@
     "fesabal Clausura 2026: categorías inscritas",
     "fesabal: U21M Apertura 2026, playoffs (octavos de final)"
    ],
-   "slug": "duke"
+   "slug": "duke",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Águilas Sonsonate (Águilas B.C. / Águilas Academy)",
@@ -133,7 +139,9 @@
     "fesabal Clausura 2026: categorías inscritas",
     "Instagram @aguilassonsonate2026 (bio, 2026-12-16): «escuela de baloncesto de edades de 7 a 18 años»"
    ],
-   "slug": "aguilas-sonsonate"
+   "slug": "aguilas-sonsonate",
+   "logo": "assets/academias/logos/aguilas-sonsonate.webp",
+   "logo_fuente": "Instagram @aguilassonsonate2026"
   },
   {
    "nombre": "AML",
@@ -175,7 +183,9 @@
     "Instagram @aml_bkb_club (bio, 2026-12-16): «Academia de baloncesto Martín Luna, santa Ana»",
     "DM de la academia a @bkbfanssv (2026-12-16)"
    ],
-   "slug": "aml"
+   "slug": "aml",
+   "logo": "assets/academias/logos/aml.webp",
+   "logo_fuente": "Instagram @aml_bkb_club"
   },
   {
    "nombre": "APG Bulldogs",
@@ -211,7 +221,9 @@
     "fesabal: subcampeón U18M y U21M Apertura 2026",
     "Instagram @apgbulldogs_sv (bio, 2026-12-16): «Academia especializada en basketball. Apartir de 5 - 19 años»"
    ],
-   "slug": "apg-bulldogs"
+   "slug": "apg-bulldogs",
+   "logo": "assets/academias/logos/apg-bulldogs.webp",
+   "logo_fuente": "Instagram @apgbulldogs_sv"
   },
   {
    "nombre": "Batanecas",
@@ -245,7 +257,9 @@
     "fesabal: U14F Apertura 2026, playoffs (cuartos de final)",
     "Instagram @batanecas.bc (bio, 2026-12-16): «Liga Desarrollo U14 y U21 de Baloncesto»"
    ],
-   "slug": "batanecas"
+   "slug": "batanecas",
+   "logo": "assets/academias/logos/batanecas.webp",
+   "logo_fuente": "Instagram @batanecas.bc"
   },
   {
    "nombre": "Biomedical BKB",
@@ -274,7 +288,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "biomedical"
+   "slug": "biomedical",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Brujos de Izalco",
@@ -305,7 +321,9 @@
     "fesabal: aparece en Apertura 2025, Clausura 2025, Apertura 2026 y Clausura 2026",
     "fesabal: U21M Apertura 2025 y Clausura 2025, playoffs (cuartos de final)"
    ],
-   "slug": "brujos-de-izalco"
+   "slug": "brujos-de-izalco",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Bulldogs",
@@ -334,7 +352,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "bulldogs"
+   "slug": "bulldogs",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Capitalinos 503 / CAPS",
@@ -375,7 +395,9 @@
     "fesabal: campeón U16M Apertura 2026",
     "Instagram @capitalinos503_bkb_club (bio, 2026-12-16): «Equipos MASC y FEM de BKB Ligas FESABAL U-14 y U-16. MASC U-21. CAMPEONES U-16 MASCULINO APERTURA 2026»"
    ],
-   "slug": "capitalinos-503"
+   "slug": "capitalinos-503",
+   "logo": "assets/academias/logos/capitalinos-503.webp",
+   "logo_fuente": "Instagram @capitalinos503_bkb_club"
   },
   {
    "nombre": "Club BKB Jaguares",
@@ -411,7 +433,9 @@
     "fesabal: U14F Apertura 2026, playoffs (cuartos de final)",
     "Instagram @club.jaguares.bkb.sv (bio, 2026-12-16): «Club formativo de baloncesto. “Antes de la competición está la formación”»"
    ],
-   "slug": "jaguares"
+   "slug": "jaguares",
+   "logo": "assets/academias/logos/jaguares.webp",
+   "logo_fuente": "Instagram @club.jaguares.bkb.sv"
   },
   {
    "nombre": "Club FSB",
@@ -445,7 +469,9 @@
     "fesabal: subcampeón U16F Clausura 2025 y U18F Apertura 2026",
     "Instagram @club_fsb (bio, 2026-12-16): «Aqui formamos jugadores, construimos personas y crecemos como familia. Club de iniciación. Liga de desarrollo U-18 F»"
    ],
-   "slug": "fsb"
+   "slug": "fsb",
+   "logo": "assets/academias/logos/fsb.webp",
+   "logo_fuente": "Instagram @club_fsb"
   },
   {
    "nombre": "Cojute",
@@ -477,7 +503,9 @@
     "fesabal Clausura 2026: categorías inscritas",
     "fesabal: U16M Apertura 2026, playoffs (cuartos de final)"
    ],
-   "slug": "cojute"
+   "slug": "cojute",
+   "logo": "assets/academias/logos/cojute.webp",
+   "logo_fuente": "Instagram @cojute_sub16"
   },
   {
    "nombre": "Colegio San Francisco de Asís",
@@ -516,7 +544,9 @@
     "fesabal: subcampeón U14F Clausura 2025",
     "fesabal: playoffs U14M y U16F Apertura 2025, U16F y U16M Apertura 2026"
    ],
-   "slug": "colegio-san-francisco-de-asis"
+   "slug": "colegio-san-francisco-de-asis",
+   "logo": "assets/academias/logos/colegio-san-francisco-de-asis.webp",
+   "logo_fuente": "Instagram @c.s.f.a._agape"
   },
   {
    "nombre": "Cougars",
@@ -547,7 +577,9 @@
     "fesabal: aparece en Apertura 2025, Clausura 2025, Apertura 2026 y Clausura 2026",
     "fesabal: U21M Apertura 2025 y Clausura 2025, semifinal"
    ],
-   "slug": "cougars"
+   "slug": "cougars",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Delgadense School",
@@ -581,7 +613,9 @@
     "fesabal: aparece en Apertura 2026 y Clausura 2026",
     "fesabal: U16M Apertura 2026, playoffs (play-in)"
    ],
-   "slug": "delgadense"
+   "slug": "delgadense",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Don Bosco",
@@ -614,7 +648,9 @@
     "fesabal: aparece en Apertura 2025, Clausura 2025, Apertura 2026 y Clausura 2026",
     "fesabal: U16M playoffs en Apertura 2025, Clausura 2025 y Apertura 2026"
    ],
-   "slug": "don-bosco"
+   "slug": "don-bosco",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Dragons",
@@ -651,7 +687,9 @@
     "fesabal: U21M Clausura 2025, semifinal",
     "Instagram @dragons.sub14fem (bio, 2026-12-16): «Un equipo, una familia»"
    ],
-   "slug": "dragons"
+   "slug": "dragons",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Eagles Basketball",
@@ -680,7 +718,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "eagles-basketball"
+   "slug": "eagles-basketball",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "El Cambio B.C.",
@@ -715,7 +755,9 @@
     "fesabal: U18M Apertura 2026",
     "Instagram @bkb.elcambio (bio, 2026-12-16): «El Cambio. nejapa, Quezaltepeque. -Academia. -U- 16/17/18»"
    ],
-   "slug": "el-cambio"
+   "slug": "el-cambio",
+   "logo": "assets/academias/logos/el-cambio.webp",
+   "logo_fuente": "Instagram @bkb.elcambio"
   },
   {
    "nombre": "El Origen B.C.",
@@ -744,7 +786,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "el-origen"
+   "slug": "el-origen",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Fusalmo",
@@ -787,7 +831,9 @@
     "fesabal: U21M Apertura 2026, semifinal",
     "Instagram @adfusalmo (bio, 2026-12-16): «Forma parte de nuestras Academias Deportivas.»"
    ],
-   "slug": "fusalmo"
+   "slug": "fusalmo",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Gorillaz",
@@ -827,7 +873,9 @@
     "fesabal Clausura 2026: categorías inscritas",
     "fesabal: campeón U14F, U16F y U18M Apertura 2026"
    ],
-   "slug": "gorillaz"
+   "slug": "gorillaz",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Juayúa B.C.",
@@ -856,7 +904,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "juayua"
+   "slug": "juayua",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "La Paz Este",
@@ -895,7 +945,9 @@
     "fesabal: semifinal U16F y U16M Clausura 2025, U18F y U18M Apertura 2026",
     "Instagram @lapazeste_u18 (bio, 2026-12-16): «Participamos en la Liga de Desarrollo U-18. Equipo Femenino y Masculino»"
    ],
-   "slug": "la-paz-este"
+   "slug": "la-paz-este",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Leones N&A",
@@ -924,7 +976,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "leones-n-a"
+   "slug": "leones-n-a",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Lobos de Quezalte",
@@ -953,7 +1007,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "lobos-de-quezalte"
+   "slug": "lobos-de-quezalte",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Masferrer / CECAM",
@@ -992,7 +1048,9 @@
     "fesabal: campeón U14M Apertura 2026",
     "fesabal: subcampeón U14M Clausura 2025"
    ],
-   "slug": "masferrer"
+   "slug": "masferrer",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Mystics Belén",
@@ -1021,7 +1079,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "mystics-belen"
+   "slug": "mystics-belen",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Nejapa B.C.",
@@ -1055,7 +1115,9 @@
     "fesabal Clausura 2026: categorías inscritas",
     "Instagram @nejapabc_ (bio, 2026-12-16): «nejapa BC representando en sub 21 y también nuestra academia en inferiores»"
    ],
-   "slug": "nejapa"
+   "slug": "nejapa",
+   "logo": "assets/academias/logos/nejapa.webp",
+   "logo_fuente": "Instagram @nejapabc_"
   },
   {
    "nombre": "On Fire",
@@ -1093,7 +1155,9 @@
     "fesabal: playoffs en Apertura 2025 (U14M, U16M, U21M), Clausura 2025 (U16M) y Apertura 2026 (U16M, U21M)",
     "Instagram @academia_onfire_ (bio, 2026-12-16): «Cuenta oficial de La Academia de Basketball ON FIRE!!»"
    ],
-   "slug": "on-fire"
+   "slug": "on-fire",
+   "logo": "assets/academias/logos/on-fire.webp",
+   "logo_fuente": "Instagram @academia_onfire_"
   },
   {
    "nombre": "Ravens San Julián",
@@ -1122,7 +1186,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "ravens-san-julian"
+   "slug": "ravens-san-julian",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Salvadoreñas B.C. / Capitalinas B.C.",
@@ -1158,7 +1224,9 @@
     "Instagram @salvadorenas.bc (bio, 2026-12-16): «Salvadoreñas B.C. es un equipo de Liga Mayor de Baloncesto Femenino de El Salvador.»",
     "Instagram @capitalinasbc (bio, 2026-12-16): «Baloncesto femenino • El Salvador»"
    ],
-   "slug": "salvadorenas"
+   "slug": "salvadorenas",
+   "logo": "assets/academias/logos/salvadorenas.webp",
+   "logo_fuente": "Instagram @salvadorenas.bc"
   },
   {
    "nombre": "Salvadoreños B.C.",
@@ -1187,7 +1255,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "salvadorenos"
+   "slug": "salvadorenos",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "San Marcos",
@@ -1216,7 +1286,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "san-marcos"
+   "slug": "san-marcos",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "San Salvador B.C.",
@@ -1258,7 +1330,9 @@
     "fesabal: playoffs en Apertura 2025, Clausura 2025 y Apertura 2026",
     "Instagram @sansalvadorbc (bio, 2026-12-16): «Cuenta oficial del San Salvador B. C. Masculino y Femenino. Participantes de la Liga Mayor de Baloncesto de El Salvador.»"
    ],
-   "slug": "san-salvador"
+   "slug": "san-salvador",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "San Salvador Sur",
@@ -1291,7 +1365,9 @@
     "fesabal: U14M y U21M en Apertura 2025, U14M en Apertura 2026",
     "fesabal: subcampeón U21M Apertura 2025"
    ],
-   "slug": "san-salvador-sur"
+   "slug": "san-salvador-sur",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Santa Ana City",
@@ -1323,7 +1399,9 @@
     "fesabal Clausura 2026: categorías inscritas",
     "municipio: Santa Ana (data/academias.json, por el nombre del club)"
    ],
-   "slug": "santa-ana-city"
+   "slug": "santa-ana-city",
+   "logo": "assets/academias/logos/santa-ana-city.webp",
+   "logo_fuente": "Instagram @santaanacitybasketballacademy"
   },
   {
    "nombre": "Santa Inés",
@@ -1359,7 +1437,9 @@
     "fesabal: playoffs en Apertura 2025 (U14F, semifinal), Clausura 2025 (U16F) y Apertura 2026 (U14F, U18F)",
     "Instagram @santaines.csi (bio, 2026-12-16): «Educación de calidad con Valores Salesianos»"
    ],
-   "slug": "santa-ines"
+   "slug": "santa-ines",
+   "logo": "assets/academias/logos/santa-ines.webp",
+   "logo_fuente": "Instagram @santaines.csi"
   },
   {
    "nombre": "Santa Tecla Elite",
@@ -1390,7 +1470,9 @@
     "fesabal: aparece en Apertura 2025, Clausura 2025, Apertura 2026 y Clausura 2026",
     "fesabal: U21M Apertura 2025, playoffs (cuartos de final)"
    ],
-   "slug": "santa-tecla-elite"
+   "slug": "santa-tecla-elite",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Santa Tecla IMDELS",
@@ -1432,7 +1514,9 @@
     "fesabal: aparece en Apertura 2025, Clausura 2025, Apertura 2026 y Clausura 2026",
     "fesabal: campeón U21M Apertura 2025 y Clausura 2025"
    ],
-   "slug": "santa-tecla-imdels"
+   "slug": "santa-tecla-imdels",
+   "logo": "assets/academias/logos/santa-tecla-imdels.webp",
+   "logo_fuente": "Instagram @santateclabkb"
   },
   {
    "nombre": "Santanecos B.C.",
@@ -1473,7 +1557,9 @@
     "fesabal Clausura 2026: categorías inscritas",
     "Instagram @santanecosbasketballclub (bio, 2026-12-16): «Más que un club, somos una familia. Santa Ana, El Salvador.»"
    ],
-   "slug": "santanecos"
+   "slug": "santanecos",
+   "logo": "assets/academias/logos/santanecos.webp",
+   "logo_fuente": "Instagram @santanecosbasketballclub"
   },
   {
    "nombre": "Santiagueño B.C.",
@@ -1502,7 +1588,9 @@
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas"
    ],
-   "slug": "santiagueno"
+   "slug": "santiagueno",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Seven / Seven Academy",
@@ -1544,7 +1632,9 @@
     "fesabal: U21M Apertura 2026, semifinal",
     "Instagram @se7enbkbclub (bio, 2026-12-16): «SE7EN BASKETBALL CLUB está comprometido con el desarrollo deportivo. Formación Competencia Disciplina»"
    ],
-   "slug": "seven"
+   "slug": "seven",
+   "logo": "assets/academias/logos/seven.webp",
+   "logo_fuente": "Instagram @se7enbkbclub"
   },
   {
    "nombre": "Sivar Sports Academy / CTC BKB Club",
@@ -1586,7 +1676,9 @@
     "fesabal: campeón U14M Apertura 2025 y Clausura 2025, campeón U18F Apertura 2026",
     "Instagram @sivarsportsacademy (bio, 2026-12-16): «Nuestra comunidad está comprometida con el desarrollo de jóvenes atletas en el deporte»"
    ],
-   "slug": "sivar-sports"
+   "slug": "sivar-sports",
+   "logo": "assets/academias/logos/sivar-sports.webp",
+   "logo_fuente": "Instagram @sivarsportsacademy"
   },
   {
    "nombre": "Sprtns",
@@ -1622,7 +1714,9 @@
     "fesabal: playoffs en Apertura 2025, Clausura 2025 y Apertura 2026",
     "Instagram @sprtns_basketball_sv (bio, 2026-12-16): «SPRTNS Basketball Academy, Academia formativa y competitiva, niños y niñas de 6 a 18 años»"
    ],
-   "slug": "sprtns"
+   "slug": "sprtns",
+   "logo": null,
+   "logo_fuente": null
   },
   {
    "nombre": "Tigres",
@@ -1654,7 +1748,9 @@
     "fesabal Clausura 2026: categorías inscritas",
     "Instagram @tigreselsalvador (bio, 2026-12-16): «Somos un club de baloncesto para niños, adolescentes y jóvenes.»"
    ],
-   "slug": "tigres"
+   "slug": "tigres",
+   "logo": "assets/academias/logos/tigres.webp",
+   "logo_fuente": "Instagram @tigreselsalvador"
   },
   {
    "nombre": "Wolves Academy",
@@ -1686,7 +1782,9 @@
     "fesabal Clausura 2026: categorías inscritas",
     "Instagram @academy_wolves_sv (bio, 2026-12-16): «Sub 21 Masculino. Sub 21 Femenino»"
    ],
-   "slug": "wolves"
+   "slug": "wolves",
+   "logo": "assets/academias/logos/wolves.webp",
+   "logo_fuente": "Instagram @academy_wolves_sv"
   },
   {
    "nombre": "Wonder BKB Academy",
@@ -1723,7 +1821,9 @@
     "Instagram @wonderbasketballacademy (bio, 2026-12-16): «No buscamos talentos... Los formamos! Campeón U14F Clausura 2025 LD. Categorías desde U8 a U21»",
     "DM de la academia a @bkbfanssv (2026-12-16)"
    ],
-   "slug": "wonder"
+   "slug": "wonder",
+   "logo": "assets/academias/logos/wonder.webp",
+   "logo_fuente": "Instagram @wonderbasketballacademy"
   }
  ]
 }
