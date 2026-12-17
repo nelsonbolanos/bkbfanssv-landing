@@ -85,7 +85,7 @@
         <h2>Dónde está</h2>
         <dl><dt>Ubicación</dt><dd>Santa Tecla, La Libertad</dd><dt>Instagram</dt><dd><span class="pend">por confirmar</span></dd></dl>
         <div id="mapa" aria-label="Mapa de la academia"></div>
-        
+        <p class="nota">Entrena en el Gimnasio Municipal Adolfo Pineda de Santa Tecla (dato de Nelson).</p>
       </section>
       <section class="box">
         <h2>Clausura 2026</h2>
@@ -110,7 +110,7 @@
 // Mapa solo de El Salvador (máscara invertida), centrado en el punto de la academia; zoom hasta la calle.
 window.addEventListener('DOMContentLoaded', function () {
   if (!window.L) return;
-  var p = [13.6769, -89.2797], sede = false;
+  var p = [13.6735, -89.2912], sede = false;
   var mapa = L.map('mapa', { scrollWheelZoom: false, zoomSnap: 0.25, maxZoom: 18, maxBoundsViscosity: 1 });
   mapa.createPane('mascara').style.zIndex = 350;
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18,
