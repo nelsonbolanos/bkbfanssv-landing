@@ -320,17 +320,17 @@
     "CAPITALINOS 503",
     "CAPS"
    ],
-   "municipio": null,
-   "departamento": null,
-   "lat": null,
-   "lng": null,
+   "municipio": "Santa Tecla",
+   "departamento": "La Libertad",
+   "lat": 13.6817,
+   "lng": -89.287,
    "aproximado": false,
    "precision": "municipio",
    "instagram": [
     "capitalinos503_bkb_club"
    ],
    "buscando_jugadores": null,
-   "notas": "CAPS es el segundo equipo de Capitalinos 503.",
+   "notas": "CAPS es el segundo equipo de Capitalinos 503. Entrena en el Centro FESA de Santa Tecla (dato de Nelson).",
    "resena": "Club con equipos masculinos y femeninos: en el Clausura 2026 compite en U14 y U16 de ambas ramas y en U21 masculino, con CAPS como segundo equipo. Fue campeón de U16 masculino en el Apertura 2026, según las estadísticas oficiales de fesabal y su propio Instagram.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
