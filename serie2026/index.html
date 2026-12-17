@@ -95,6 +95,7 @@
     .oficial { margin: .4rem 0; font-size: .85rem; font-weight: 700; color: var(--cyan); }
     h4 { font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 1.1rem 0 .4rem; }
     .nav-links .nl { white-space: nowrap; }
+    @media (max-width: 480px) { .nav-links .nl[aria-current="page"] { display: none; } }   /* room for Highlights + Academias */
     @media (max-width: 480px) { .nav-ig { display: none; } .nav-links { gap: .9rem; } }
     @media (min-width: 720px) {
       .ctl { grid-template-columns: 260px 320px; }
