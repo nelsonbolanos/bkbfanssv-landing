@@ -62,13 +62,16 @@
    "instagram": [
     "academiaballers_bkb"
    ],
-   "buscando_jugadores": null,
-   "notas": "",
+   "buscando_jugadores": [
+    "U16M"
+   ],
+   "notas": "Entrena en Santa Ana, final 20 Calle Poniente, Colonia IVU. Busca 5 jugadores para U16 masculino. Contacto: WhatsApp 7616-8463, o en Facebook, Instagram y TikTok. Según la academia.",
    "resena": "Academia de baloncesto fundada en 2017 en Santa Ana, según su Instagram. En el Clausura 2026 compite en U14 masculino y, en el Apertura 2026, su equipo U14 llegó a los playoffs. Una buena opción para que los más pequeños den sus primeros pasos en liga.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
     "fesabal: U14M Apertura 2026, playoffs (cuartos de final)",
-    "Instagram @academiaballers_bkb (bio, 2026-12-16): «Fundada el 12 de noviembre de 2017, en Santa Ana»"
+    "Instagram @academiaballers_bkb (bio, 2026-12-16): «Fundada el 12 de noviembre de 2017, en Santa Ana»",
+    "Mensaje de la academia a @bkbfanssv (2026-12-16)"
    ],
    "slug": "ballers",
    "logo": "assets/academias/logos/ballers.webp",
