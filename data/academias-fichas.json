@@ -26,7 +26,7 @@
      "playoffs": []
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [],
     "resultados": []
    }
@@ -55,7 +55,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14M",
@@ -133,7 +133,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -197,7 +197,7 @@
   "aguilas-sonsonate": {
    "nombre": "Águilas Sonsonate (Águilas B.C. / Águilas Academy)",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -321,7 +321,7 @@
      "playoffs": []
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -441,7 +441,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "18M",
@@ -537,7 +537,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -601,7 +601,7 @@
   "biomedical": {
    "nombre": "Biomedical BKB",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -697,7 +697,7 @@
      "playoffs": []
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -761,7 +761,7 @@
   "bulldogs": {
    "nombre": "Bulldogs",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -870,7 +870,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -1016,7 +1016,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -1125,7 +1125,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "18F",
@@ -1202,7 +1202,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "16M",
@@ -1314,7 +1314,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -1428,7 +1428,7 @@
      "playoffs": []
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -1506,7 +1506,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -1621,7 +1621,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14M",
@@ -1713,7 +1713,7 @@
      "playoffs": []
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -1783,7 +1783,7 @@
   "eagles-basketball": {
    "nombre": "Eagles Basketball",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "18F",
@@ -1855,7 +1855,7 @@
      "playoffs": []
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "16M",
@@ -1925,7 +1925,7 @@
   "el-origen": {
    "nombre": "El Origen B.C.",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -2053,7 +2053,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -2203,7 +2203,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -2297,7 +2297,7 @@
   "juayua": {
    "nombre": "Juayúa B.C.",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -2409,7 +2409,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -2491,7 +2491,7 @@
   "leones-n-a": {
    "nombre": "Leones N&A",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -2555,7 +2555,7 @@
   "lobos-de-quezalte": {
    "nombre": "Lobos de Quezalte",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -2683,7 +2683,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -2777,7 +2777,7 @@
   "mystics-belen": {
    "nombre": "Mystics Belén",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -2841,7 +2841,7 @@
   "nejapa": {
    "nombre": "Nejapa B.C.",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "18M",
@@ -2969,7 +2969,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14M",
@@ -3045,7 +3045,7 @@
   "ravens-san-julian": {
    "nombre": "Ravens San Julián",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "16F",
@@ -3122,7 +3122,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "16F",
@@ -3192,7 +3192,7 @@
   "salvadorenos": {
    "nombre": "Salvadoreños B.C.",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -3256,7 +3256,7 @@
   "san-marcos": {
    "nombre": "San Marcos",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "18M",
@@ -3380,7 +3380,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -3509,7 +3509,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "16M",
@@ -3579,7 +3579,7 @@
   "santa-ana-city": {
    "nombre": "Santa Ana City",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -3687,7 +3687,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -3784,7 +3784,7 @@
      "playoffs": []
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -3926,7 +3926,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -4020,7 +4020,7 @@
   "santanecos": {
    "nombre": "Santanecos B.C.",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -4114,7 +4114,7 @@
   "santiagueno": {
    "nombre": "Santiagueño B.C.",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -4219,7 +4219,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14M",
@@ -4415,7 +4415,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
@@ -4579,7 +4579,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "16M",
@@ -4649,7 +4649,7 @@
   "tigres": {
    "nombre": "Tigres",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -4713,7 +4713,7 @@
   "wolves": {
    "nombre": "Wolves Academy",
    "historial": [],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "21M",
@@ -4826,7 +4826,7 @@
      ]
     }
    ],
-   "clausura_2026": {
+   "actual": {
     "equipos": [
      {
       "cat": "14F",
