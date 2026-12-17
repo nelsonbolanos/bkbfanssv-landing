@@ -153,23 +153,27 @@
    "nombres_fesabal": [
     "AML"
    ],
-   "municipio": null,
-   "departamento": null,
-   "lat": null,
-   "lng": null,
-   "aproximado": false,
+   "municipio": "Santa Ana",
+   "departamento": "Santa Ana",
+   "lat": 13.9942,
+   "lng": -89.5597,
+   "aproximado": true,
    "precision": "municipio",
    "instagram": [
     "aml_bkb_club"
    ],
-   "buscando_jugadores": null,
-   "notas": "",
+   "buscando_jugadores": [
+    "U14M",
+    "U16F"
+   ],
+   "notas": "Entrena en Fusalmo, Santa Ana, martes y jueves de 6:00 a 8:00. Contacto por Instagram (@aml_bkb_club). Según la academia.",
    "resena": "La Academia de baloncesto Martín Luna, de Santa Ana, compite en U14 femenino y masculino y en U16 masculino. Ha estado en cada torneo de Liga de Desarrollo desde el Apertura 2025 y su U14 masculino llegó a semifinales en el Clausura 2025. Un club para crecer jugando en liga.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
     "fesabal: aparece en Apertura 2025, Clausura 2025, Apertura 2026 y Clausura 2026",
     "fesabal: U14M Clausura 2025, semifinal",
-    "Instagram @aml_bkb_club (bio, 2026-12-16): «Academia de baloncesto Martín Luna, santa Ana»"
+    "Instagram @aml_bkb_club (bio, 2026-12-16): «Academia de baloncesto Martín Luna, santa Ana»",
+    "DM de la academia a @bkbfanssv (2026-12-16)"
    ],
    "slug": "aml"
   },
