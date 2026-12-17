@@ -1700,23 +1700,24 @@
    "nombres_fesabal": [
     "WONDER BKB ACADEMY"
    ],
-   "municipio": null,
-   "departamento": null,
-   "lat": null,
-   "lng": null,
-   "aproximado": false,
+   "municipio": "Antiguo Cuscatlán",
+   "departamento": "La Libertad",
+   "lat": 13.6756,
+   "lng": -89.2331,
+   "aproximado": true,
    "precision": "municipio",
    "instagram": [
     "wonderbasketballacademy"
    ],
    "buscando_jugadores": null,
-   "notas": "",
-   "resena": "«No buscamos talentos… ¡los formamos!», dice su Instagram, con categorías desde U8 a U21. Compite en U14 y U16 femenino, ha estado en cada torneo desde el Apertura 2025 y fue campeona de U14 femenino en el Clausura 2025 y finalista en el Apertura 2025.",
+   "notas": "Entrena en el Complejo La Sultana, Antiguo Cuscatlán (La Libertad este), según la academia.",
+   "resena": "«No buscamos talentos… ¡los formamos!», dice su Instagram, con categorías desde U8 a U21. Compite en U14 y U16 femenino, ha estado en cada torneo desde el Apertura 2025 y fue campeona de U14 femenino en el Clausura 2025 y finalista en el Apertura 2025. Según la academia, un alto porcentaje de sus atletas tiene beca o media beca; hacen estudios socioeconómicos y educativos de sus atletas, cuentan con preparador físico, gimnasio, nutricionista y seguimiento psicológico, y buscan dar a todos las mejores herramientas y oportunidades.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
     "fesabal: aparece en Apertura 2025, Clausura 2025, Apertura 2026 y Clausura 2026",
     "fesabal: campeón U14F Clausura 2025, subcampeón U14F Apertura 2025",
-    "Instagram @wonderbasketballacademy (bio, 2026-12-16): «No buscamos talentos... Los formamos! Campeón U14F Clausura 2025 LD. Categorías desde U8 a U21»"
+    "Instagram @wonderbasketballacademy (bio, 2026-12-16): «No buscamos talentos... Los formamos! Campeón U14F Clausura 2025 LD. Categorías desde U8 a U21»",
+    "DM de la academia a @bkbfanssv (2026-12-16)"
    ],
    "slug": "wonder"
   }
