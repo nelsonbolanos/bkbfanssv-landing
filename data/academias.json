@@ -1804,15 +1804,15 @@
    ],
    "municipio": "Antiguo Cuscatlán",
    "departamento": "La Libertad",
-   "lat": 13.6756,
-   "lng": -89.2331,
-   "aproximado": true,
-   "precision": "municipio",
+   "lat": 13.6751,
+   "lng": -89.2404,
+   "aproximado": false,
+   "precision": "sede",
    "instagram": [
     "wonderbasketballacademy"
    ],
    "buscando_jugadores": null,
-   "notas": "Entrena en el Complejo La Sultana, Antiguo Cuscatlán (La Libertad este), según la academia.",
+   "notas": "Entrena en el Complejo Deportivo La Sultana, Antiguo Cuscatlán (La Libertad este), según la academia y Nelson; coordenadas de Google Maps.",
    "resena": "«No buscamos talentos… ¡los formamos!», dice su Instagram, con categorías desde U8 a U21. Compite en U14 y U16 femenino, ha estado en cada torneo desde el Apertura 2025 y fue campeona de U14 femenino en el Clausura 2025 y finalista en el Apertura 2025. Según la academia, un alto porcentaje de sus atletas tiene beca o media beca; hacen estudios socioeconómicos y educativos de sus atletas, cuentan con preparador físico, gimnasio, nutricionista y seguimiento psicológico, y buscan dar a todos las mejores herramientas y oportunidades.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
