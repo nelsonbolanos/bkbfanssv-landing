@@ -55,10 +55,10 @@
    ],
    "municipio": "Santa Ana",
    "departamento": "Santa Ana",
-   "lat": 13.9942,
-   "lng": -89.5597,
+   "lat": 14.0036,
+   "lng": -89.5565,
    "aproximado": true,
-   "precision": "municipio",
+   "precision": "colonia",
    "instagram": [
     "academiaballers_bkb"
    ],
