@@ -22,10 +22,18 @@
     .hero h1 { font-size: clamp(1.9rem, 7.5vw, 3.2rem); margin-bottom: .35rem; }
     .hero .lead { font-size: .95rem; }
     .upd { color: var(--muted); font-size: .8rem; margin: -.25rem 0 1rem; }
-    .homenaje { display: block; margin: 0 0 1rem; padding: .8rem 1rem; border: 1px solid var(--gold); border-left-width: 4px; border-radius: .8rem; background: rgba(255, 196, 0, .07); color: inherit; text-decoration: none; }
-    .homenaje .hk { display: block; color: var(--gold); font-weight: 700; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; }
-    .homenaje b { display: block; font-size: 1.1rem; margin: .15rem 0; }
-    .homenaje .hs { color: var(--muted); font-size: .85rem; }
+    .homenaje { margin: 0 0 1rem; padding: .9rem 1rem; border: 1px solid var(--gold); border-left-width: 4px; border-radius: .8rem; background: rgba(255, 196, 0, .07); }
+    .homenaje .hk { color: var(--gold); font-weight: 700; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; margin: 0; }
+    .homenaje h2 { font-size: 1.2rem; margin: .2rem 0; }
+    .homenaje .hs { color: var(--muted); font-size: .88rem; margin: 0; }
+    .homenaje summary { cursor: pointer; color: var(--gold); font-weight: 700; font-size: .88rem; margin-top: .5rem; }
+    .homenaje .hg { display: grid; gap: .5rem 1.5rem; margin-top: .5rem; }
+    @media (min-width: 700px) { .homenaje .hg { grid-template-columns: 1fr 1fr; } }
+    .homenaje h3 { font-size: .9rem; margin: .4rem 0 .2rem; }
+    .homenaje ul { margin: 0; padding-left: 1.1rem; font-size: .86rem; }
+    .homenaje li { margin: .15rem 0; }
+    .homenaje .src { color: var(--muted); font-size: .75rem; margin: .5rem 0 0; }
+    .homenaje .src a { color: inherit; }
     .upd b { color: var(--ink); font-weight: 700; }
     .bar { position: sticky; top: 58px; z-index: 5; background: rgba(11,16,32,.94); backdrop-filter: blur(10px); margin: 0 calc(-1 * var(--pad)); padding: .6rem var(--pad) .55rem; border-bottom: 1px solid var(--line); }
     .row { display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; }
@@ -135,12 +143,31 @@
         <p class="lead">Horarios por cancha, resultados, tablas y líderes. Equipos de El Salvador, Guatemala, Honduras y Panamá: ¡a disfrutar del baloncesto formativo!</p>
       </div>
     </section>
-    <a class="homenaje" id="homenaje" href="https://www.instagram.com/p/DhDnfGjiXO3/" target="_blank" rel="noopener">
-      <span class="hk">🏀 Homenaje · Vie 18 · 6:00 p.m. · Cancha 3</span>
-      <b>José Roberto Carrillo Schlenker</b>
-      <span class="hs">50 años de experiencia en el baloncesto nacional. Gimnasio Nacional José Adolfo Pineda: están invitados familiares, exjugadores, colegas y aficionados. Ver la invitación del organizador →</span>
-    </a>
-    <script>if (Date.now() > Date.parse("2026-12-18T19:30:00-06:00")) document.getElementById("homenaje").remove();</script>
+    <section class="homenaje" id="homenaje" aria-label="Ficha homenaje a José Roberto Carrillo Schlenker">
+      <p class="hk" id="homenaje-evento">🏀 Homenaje · Vie 18 dic · 6:00 p.m. · Cancha 3, Gimnasio Nacional José Adolfo Pineda</p>
+      <p class="hk" id="homenaje-dedic" hidden>🏀 La Serie lleva su nombre</p>
+      <h2>José Roberto Carrillo Schlenker</h2>
+      <p class="hs">Entrenador certificado, con 50 años de experiencia en el baloncesto nacional. Nació el 3 de agosto de 1948.</p>
+      <details>
+        <summary>Ver ficha</summary>
+        <div class="hg">
+          <div><h3>Como jugador</h3><ul>
+            <li>Colegial, 1964 a 1967: 2 campeonatos y 2 subcampeonatos.</li>
+            <li>Nacional, 1968 a 1979: 11 campeonatos y 2 subcampeonatos.</li>
+            <li>Integró la preselección de El Salvador.</li>
+          </ul></div>
+          <div><h3>Como entrenador</h3><ul>
+            <li>Colegiales, 1968 a 2025: más de 20 campeonatos y 15 subcampeonatos, de mini baloncesto a primera categoría.</li>
+            <li>Liga bancaria, 1973 a 1999: 12 campeonatos y 5 subcampeonatos.</li>
+            <li>Categorías nacionales, 1972 a 2023: 20 campeonatos y 5 subcampeonatos en categorías mayores.</li>
+            <li>Selección nacional, 1980 a 2015: 2 campeonatos y 3 subcampeonatos.</li>
+            <li>Torneos internacionales con selecciones y equipos de ligas inferiores; de pre-mini a maxi baloncesto.</li>
+          </ul></div>
+        </div>
+        <p class="src">Datos del organizador de la Serie (<a href="https://www.instagram.com/p/DhDnfGjiXO3/" target="_blank" rel="noopener">@robertomorales306</a>).</p>
+      </details>
+    </section>
+    <script>if (Date.now() > Date.parse("2026-12-18T19:30:00-06:00")) { document.getElementById("homenaje-evento").hidden = true; document.getElementById("homenaje-dedic").hidden = false; }</script>
     <p class="upd" id="upd">Cargando…</p>
 
     <div class="bar">
