@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serie Internacional Roberto Carrillo 2026 · Juegos, resultados y tablas · bkbfanssv</title>
+  <meta name="description" content="Todos los juegos de la Serie Internacional Roberto Carrillo 2026 (17-20 dic): horarios por cancha, resultados, tablas y líderes de las 11 categorías, con las estadísticas oficiales de fesabal." />
+  <meta name="theme-color" content="#0b1020" />
+  <link rel="canonical" href="https://bkbfanssv.info/serie.html" />
+  <meta property="og:title" content="Serie Internacional Roberto Carrillo 2026 · bkbfanssv" />
+  <meta property="og:description" content="Horarios, resultados, tablas y líderes de las 11 categorías, del 17 al 20 de diciembre." />
+  <meta property="og:image" content="https://bkbfanssv.info/assets/img/og.png" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%2335d0ff' stroke-width='5'/%3E%3Cpath d='M14 32h36M32 14v36' stroke='%2335d0ff' stroke-width='4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="19bfafce-2279-466e-95ea-44ace9c3e5b8" data-domains="bkbfanssv.info"></script>
+  <script defer src="assets/js/medicion.js"></script>
+  <style>
+    main { padding-top: 1.25rem; }
+    .tri { height: 5px; background: linear-gradient(90deg, var(--pink) 0 34%, var(--gold) 34% 67%, var(--cyan) 67%); }
+    .hero { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+    .hero img { width: 84px; height: 84px; border-radius: 1rem; flex: none; }
+    .hero h1 { font-size: clamp(1.9rem, 7.5vw, 3.2rem); margin-bottom: .35rem; }
+    .hero .lead { font-size: .95rem; }
+    .upd { color: var(--muted); font-size: .8rem; margin: -.25rem 0 1rem; }
+    .upd b { color: var(--ink); font-weight: 700; }
+    .bar { position: sticky; top: 58px; z-index: 5; background: rgba(11,16,32,.94); backdrop-filter: blur(10px); margin: 0 calc(-1 * var(--pad)); padding: .6rem var(--pad) .55rem; border-bottom: 1px solid var(--line); }
+    .row { display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; }
+    .row::-webkit-scrollbar { display: none; }
+    .row + .row { margin-top: .5rem; }
+    .pill { flex: none; padding: .45rem .8rem; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: 700 .85rem var(--body); cursor: pointer; white-space: nowrap; }
+    .pill small { color: var(--muted); font-weight: 400; margin-left: .25rem; }
+    .pill[aria-pressed="true"] { background: var(--cyan); border-color: var(--cyan); color: var(--bg); }
+    .pill[aria-pressed="true"] small { color: var(--bg); }
+    .pill.live[aria-pressed="true"] { background: #ff3b3b; border-color: #ff3b3b; color: #fff; }
+    .ctl { display: grid; grid-template-columns: 9.5rem 1fr; gap: .4rem; }
+    .ctl select, .ctl input { width: 100%; padding: .55rem .6rem; border-radius: .6rem; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: inherit; font-size: 16px; }
+    .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .25rem; margin: 1rem 0 .75rem; background: var(--panel); border: 1px solid var(--line); border-radius: .8rem; padding: .25rem; }
+    .tabs button { padding: .55rem; border: 0; border-radius: .6rem; background: none; color: var(--muted); font: 700 .9rem var(--body); cursor: pointer; }
+    .tabs button[aria-selected="true"] { background: var(--panel2); color: var(--ink); }
+    .count { color: var(--muted); font-size: .85rem; margin-bottom: .5rem; }
+    .slot { font-family: var(--head); font-size: 1.35rem; color: var(--gold); margin: 1.1rem 0 .45rem; display: flex; align-items: baseline; gap: .5rem; }
+    .slot small { font-family: var(--body); font-size: .75rem; color: var(--muted); letter-spacing: .05em; text-transform: uppercase; }
+    .day { font-family: var(--head); font-size: 1.7rem; margin: 1.5rem 0 .2rem; }
+    .games { display: grid; gap: .55rem; }
+    .g { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--cyan); border-radius: .9rem; padding: .7rem .85rem; }
+    .g.F { border-left-color: var(--pink); }
+    .g.en_curso { box-shadow: 0 0 0 1px rgba(255,59,59,.5); }
+    .meta { display: flex; align-items: center; gap: .5rem; font-size: .75rem; color: var(--muted); }
+    .ven { font-size: .75rem; color: var(--muted); margin: .1rem 0 .4rem; }
+    .cat { font-weight: 700; color: var(--cyan); text-transform: uppercase; letter-spacing: .05em; }
+    .g.F .cat { color: var(--pink); }
+    .st { margin-left: auto; white-space: nowrap; flex: none; font-weight: 700; font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; padding: .15rem .45rem; border-radius: .35rem; background: var(--panel2); color: var(--ink); }
+    .st.final { background: rgba(255,201,74,.15); color: var(--gold); }
+    .st.en_curso { background: #ff3b3b; color: #fff; }
+    .tm { display: grid; grid-template-columns: 1fr auto; gap: .5rem; align-items: center; padding: .12rem 0; font-size: 1rem; }
+    .tm .n { font-weight: 700; overflow-wrap: anywhere; }
+    .tm .s { font-family: var(--head); font-size: 1.6rem; min-width: 2.2ch; text-align: right; }
+    .tm.lose .n, .tm.lose .s { color: var(--muted); font-weight: 400; }
+    .tbd .n { color: var(--muted); font-weight: 400; font-style: italic; }
+    .fl { display: inline-block; font-size: .62rem; font-weight: 700; padding: .05rem .3rem; border-radius: .25rem; background: var(--panel2); color: var(--muted); margin-left: .35rem; vertical-align: .15em; }
+    .ld { margin-top: .45rem; padding-top: .4rem; border-top: 1px dashed var(--line); font-size: .78rem; color: var(--muted); display: grid; gap: .15rem; }
+    .ld b { color: var(--ink); font-weight: 700; }
+    .empty { padding: 2rem 1rem; text-align: center; color: var(--muted); background: var(--panel); border-radius: 1rem; border: 1px solid var(--line); }
+    .catblock { margin-bottom: 1.4rem; }
+    .catblock h2 { font-size: 1.6rem; margin-bottom: .35rem; }
+    .catblock.F h2 { color: var(--pink); } .catblock.M h2 { color: var(--cyan); }
+    .note { color: var(--muted); font-size: .75rem; margin-top: .25rem; }
+    table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: .8rem; overflow: hidden; font-size: .88rem; margin-top: .45rem; }
+    caption { text-align: left; font-weight: 700; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); padding: .2rem 0 .3rem; }
+    th, td { padding: .45rem .4rem; text-align: right; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-size: .7rem; font-weight: 700; }
+    td:nth-child(2), th:nth-child(2) { text-align: left; }
+    td:first-child, th:first-child { width: 1.8rem; text-align: center; color: var(--muted); }
+    tr:last-child td { border-bottom: 0; }
+    td.b { font-weight: 700; }
+    .lgrid { display: grid; gap: .6rem; grid-template-columns: 1fr; }
+    .lcard { background: var(--panel); border: 1px solid var(--line); border-radius: .8rem; padding: .7rem .85rem; }
+    .lcard h3 { font-size: 1.1rem; color: var(--gold); margin-bottom: .35rem; }
+    .lcard ol { list-style: none; display: grid; gap: .25rem; }
+    .lcard li { display: grid; grid-template-columns: 1.2rem 1fr auto; gap: .4rem; font-size: .88rem; align-items: baseline; }
+    .lcard li span:first-child { color: var(--muted); }
+    .lcard li small { display: block; color: var(--muted); font-size: .72rem; }
+    .lcard li .v { font-family: var(--head); font-size: 1.25rem; }
+    .hide-m { display: none; }
+    .nav-links .nl { white-space: nowrap; }
+    @media (max-width: 480px) { .nav-ig { display: none; } .nav-links { gap: .9rem; } }
+    @media (min-width: 720px) {
+      .ctl { grid-template-columns: 220px 1fr; }
+      .games { grid-template-columns: repeat(2, 1fr); }
+      .lgrid { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+      .hide-m { display: table-cell; }
+      .hero img { width: 110px; height: 110px; }
+    }
+    @media (min-width: 1000px) { .games { grid-template-columns: repeat(3, 1fr); } }
+  </style>
+</head>
+<body>
+<div class="tri"></div>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><b>bkb</b>fanssv</a>
+    <div class="nav-links">
+      <a class="nl" href="serie.html" aria-current="page">Serie 2026</a>
+      <a class="nl" href="academias.html">Academias</a>
+      <a class="btn btn-ghost btn-sm nav-ig" href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <img src="assets/serie/logo-serie-2026.jpg" alt="Logo de la Serie Internacional 2026" width="110" height="110" />
+      <div>
+        <div class="kicker">17 al 20 de diciembre · 11 categorías</div>
+        <h1>Serie Internacional Roberto Carrillo 2026</h1>
+        <p class="lead">Horarios por cancha, resultados, tablas y líderes. Equipos de El Salvador, Guatemala, Honduras y Panamá: ¡a disfrutar del baloncesto formativo!</p>
+      </div>
+    </section>
+    <p class="upd" id="upd">Cargando…</p>
+
+    <div class="bar">
+      <div class="row" id="days"></div>
+      <div class="row" style="margin-top:.5rem"><div class="ctl" style="flex:1">
+        <select id="f-cat" aria-label="Categoría"><option value="">Todas las categorías</option></select>
+        <input id="f-q" type="search" placeholder="Buscar equipo" aria-label="Buscar equipo" autocomplete="off" />
+      </div></div>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="juegos" aria-selected="true">Juegos</button>
+      <button role="tab" data-tab="tablas" aria-selected="false">Tablas</button>
+      <button role="tab" data-tab="lideres" aria-selected="false">Líderes</button>
+    </div>
+
+    <section id="p-juegos">
+      <div class="row" id="states"></div>
+      <p class="count" id="count" style="margin-top:.6rem"></p>
+      <div id="list"></div>
+    </section>
+    <section id="p-tablas" hidden></section>
+    <section id="p-lideres" hidden></section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Datos según las estadísticas oficiales de fesabal; horarios según la programación oficial del torneo. Los marcadores en juego se actualizan cada pocos minutos. Logo de la Serie: <a href="https://instagram.com/robertomorales306" target="_blank" rel="noopener">@robertomorales306</a>.</div>
+    <div>&copy; 2026 bkbfanssv · San Salvador, El Salvador</div>
+    <div class="links"><a href="terminos.html">Términos</a> · <a href="privacidad.html">Privacidad</a> · <a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var D = null, st = { day: '', cat: '', q: '', s: '', tab: 'juegos' };
+  var $ = function (id) { return document.getElementById(id); };
+  var DOW = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
+  var DOWL = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
+  var ST = { final: 'Final', en_curso: 'En juego', programado: '' };
+  var COUNTRY = { GT: 'GUA', HN: 'HON', PA: 'PAN' };
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function norm(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  function dObj(d) { var p = d.split('-'); return new Date(+p[0], p[1] - 1, +p[2]); }
+  function h12(t) { var p = t.split(':'), h = +p[0]; return (h % 12 || 12) + ':' + p[1] + (h < 12 ? ' a. m.' : ' p. m.'); }
+  function svToday() { return new Date(Date.now() - 6 * 3600e3).toISOString().slice(0, 10); }
+  function catOf(k) { for (var i = 0; i < D.cats.length; i++) if (D.cats[i].k === k) return D.cats[i]; return { lab: k, r: 'M' }; }
+
+  function readUrl() {
+    var u = new URLSearchParams(location.search);
+    st.cat = u.get('cat') || ''; st.day = u.get('dia') || ''; st.q = u.get('q') || ''; st.tab = u.get('ver') || 'juegos';
+  }
+  function writeUrl() {
+    var u = new URLSearchParams();
+    if (st.cat) u.set('cat', st.cat); if (st.day) u.set('dia', st.day); if (st.q) u.set('q', st.q); if (st.tab !== 'juegos') u.set('ver', st.tab);
+    history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : ''));
+  }
+
+  function setup() {
+    var t = svToday();
+    if (!st.day || D.days.indexOf(st.day) < 0) st.day = D.days.indexOf(t) >= 0 ? t : (t > D.days[D.days.length - 1] ? D.days[D.days.length - 1] : D.days[0]);
+    $('days').innerHTML = D.days.map(function (d) {
+      var o = dObj(d); return '<button class="pill" data-day="' + d + '">' + DOW[o.getDay()] + ' ' + o.getDate() + (d === t ? '<small>hoy</small>' : '') + '</button>';
+    }).join('');
+    var sel = $('f-cat');
+    sel.innerHTML = '<option value="">Todas</option>' + D.cats.map(function (c) { return '<option value="' + c.k + '">' + esc(c.lab) + '</option>'; }).join('');
+    sel.value = st.cat; $('f-q').value = st.q;
+    $('states').innerHTML = [['', 'Todos'], ['en_curso', 'En juego'], ['programado', 'Próximos'], ['final', 'Finales']].map(function (x) {
+      return '<button class="pill' + (x[0] === 'en_curso' ? ' live' : '') + '" data-s="' + x[0] + '">' + x[1] + '</button>';
+    }).join('');
+  }
+
+  function upd() {
+    var w = D.data_at ? new Date(D.data_at) : new Date(D.generated);
+    var o = new Date(w.getTime() - 6 * 3600e3), hh = o.getUTCHours(), mm = ('0' + o.getUTCMinutes()).slice(-2);
+    var live = D.games.filter(function (g) { return g.st === 'en_curso'; }).length;
+    $('upd').innerHTML = 'Actualizado <b>' + DOW[o.getUTCDay()] + ' ' + o.getUTCDate() + ' · ' + h12(hh + ':' + mm) + '</b>' + (live ? ' · ' + live + ' en juego' : '') + ' · estadísticas oficiales de fesabal';
+  }
+
+  function match(g) {
+    if (st.cat && g.cat !== st.cat) return false;
+    if (st.q) { var q = norm(st.q); if (norm(g.t[0].n).indexOf(q) < 0 && norm(g.t[1].n).indexOf(q) < 0) return false; }
+    return true;
+  }
+
+  function team(t, other, g) {
+    var lose = g.st === 'final' && t.s != null && other.s != null && t.s < other.s;
+    return '<div class="tm' + (lose ? ' lose' : '') + '"><span class="n">' + esc(t.n) + (t.c ? '<span class="fl">' + (COUNTRY[t.c] || t.c) + '</span>' : '') + '</span><span class="s">' + (t.s == null ? '' : t.s) + '</span></div>';
+  }
+  function card(g) {
+    var c = catOf(g.cat), lead = '';
+    if (g.st !== 'programado') {
+      var ls = g.t.map(function (t) {
+        if (!t.l || !t.l.length) return '';
+        var by = [], idx = {};
+        t.l.forEach(function (x) { if (!(x.n in idx)) { idx[x.n] = by.length; by.push({ n: x.n, v: [] }); } by[idx[x.n]].v.push(x.v + ' ' + x.s); });
+        return '<div><b>' + esc(t.n) + ':</b> ' + by.map(function (p) { return esc(p.n) + ' ' + p.v.join(', '); }).join(' · ') + '</div>';
+      }).join('');
+      if (ls) lead = '<div class="ld">' + ls + '</div>';
+    }
+    var stl = g.st === 'programado' ? h12(g.time) : ST[g.st];
+    return '<article class="g ' + c.r + ' ' + g.st + (g.tbd ? ' tbd' : '') + '"><div class="meta"><span class="cat">' + esc(c.lab) + '</span><span>' + esc(g.phase) + '</span><span class="st ' + g.st + '">' + stl + '</span></div><div class="ven">' + esc(g.venue) + '</div>' +
+      team(g.t[0], g.t[1], g) + team(g.t[1], g.t[0], g) + lead + '</article>';
+  }
+
+  function renderGames() {
+    var all = D.games.filter(match), byDay = !st.q;
+    var rows = all.filter(function (g) { return (!byDay || g.date === st.day) && (!st.s || g.st === st.s); });
+    $('count').textContent = rows.length ? rows.length + (rows.length === 1 ? ' juego' : ' juegos') + (st.q ? ' de «' + st.q + '» en todo el torneo' : '') : '';
+    if (!rows.length) { $('list').innerHTML = '<div class="empty">No hay juegos con estos filtros.</div>'; return; }
+    var html = '', lastD = '', lastT = '';
+    rows.forEach(function (g, i) {
+      if (!byDay && g.date !== lastD) { if (i) html += '</div>'; var o = dObj(g.date); html += '<div class="day">' + DOWL[o.getDay()] + ' ' + o.getDate() + ' dic</div>'; lastD = g.date; lastT = ''; html += '<div>'; }
+      if (g.time !== lastT) { if (lastT) html += '</div>'; html += '<div class="slot">' + h12(g.time) + '</div><div class="games">'; lastT = g.time; }
+      html += card(g);
+    });
+    html += '</div>' + (!byDay ? '</div>' : '');
+    $('list').innerHTML = html;
+  }
+
+  function cats() { return D.cats.filter(function (c) { return !st.cat || c.k === st.cat; }); }
+  function hit(name) { return st.q && norm(name).indexOf(norm(st.q)) >= 0; }
+
+  function renderTables() {
+    $('p-tablas').innerHTML = cats().map(function (c) {
+      var T = D.tables[c.k]; if (!T || !T.groups.length) return '';
+      return '<div class="catblock ' + c.r + '"><h2>' + esc(c.lab) + '</h2>' + T.groups.map(function (gr) {
+        return '<table><caption>' + esc(gr.g) + '</caption><thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>G</th><th>P</th><th class="hide-m">PF</th><th class="hide-m">PC</th><th>Dif</th><th>Pts</th></tr></thead><tbody>' +
+          gr.rows.map(function (r, i) {
+            return '<tr' + (hit(r.n) ? ' style="background:rgba(53,208,255,.12)"' : '') + '><td>' + (i + 1) + '</td><td class="b">' + esc(r.n) + '</td><td>' + r.pj + '</td><td>' + r.w + '</td><td>' + r.l + '</td><td class="hide-m">' + r.pf + '</td><td class="hide-m">' + r.pa + '</td><td>' + (r.dif > 0 ? '+' : '') + r.dif + '</td><td class="b">' + r.pts + '</td></tr>';
+          }).join('') + '</tbody></table>';
+      }).join('') + '<p class="note">' + (T.src === 'fesabal' ? 'Tabla oficial de fesabal.' : 'Tabla calculada con los resultados finales (2 pts por victoria, 1 por derrota); la oficial de fesabal manda.') + '</p></div>';
+    }).join('') || '<div class="empty">Todavía no hay tablas.</div>';
+  }
+
+  function renderLeaders() {
+    $('p-lideres').innerHTML = cats().map(function (c) {
+      var L = D.leaders[c.k] || [];
+      return '<div class="catblock ' + c.r + '"><h2>' + esc(c.lab) + '</h2>' + (L.length ? '<div class="lgrid">' + L.map(function (b) {
+        return '<div class="lcard"><h3>' + esc(b.lab) + '</h3><ol>' + b.rows.map(function (r, i) {
+          return '<li' + (hit(r.t) ? ' style="color:var(--cyan)"' : '') + '><span>' + (i + 1) + '</span><span>' + esc(r.n) + '<small>' + esc(r.t) + '</small></span><span class="v">' + r.v + '</span></li>';
+        }).join('') + '</ol></div>';
+      }).join('') + '</div>' : '<p class="note">Sin líderes todavía: aparecen con los primeros juegos.</p>') + '</div>';
+    }).join('') + '<p class="note">Líderes del torneo según las estadísticas oficiales de fesabal.</p>';
+  }
+
+  function render() {
+    [].forEach.call(document.querySelectorAll('#days .pill'), function (b) { b.setAttribute('aria-pressed', b.dataset.day === st.day && !st.q); });
+    [].forEach.call(document.querySelectorAll('#states .pill'), function (b) { b.setAttribute('aria-pressed', b.dataset.s === st.s); });
+    [].forEach.call(document.querySelectorAll('.tabs button'), function (b) { b.setAttribute('aria-selected', b.dataset.tab === st.tab); });
+    ['juegos', 'tablas', 'lideres'].forEach(function (t) { $('p-' + t).hidden = t !== st.tab; });
+    $('days').style.opacity = st.tab === 'juegos' ? '' : '.4';
+    if (st.tab === 'juegos') renderGames(); else if (st.tab === 'tablas') renderTables(); else renderLeaders();
+    writeUrl();
+  }
+
+  function load(first) {
+    return fetch('data/serie-2026.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+      D = j; if (first) setup(); upd(); render();
+    }).catch(function () { if (first) $('upd').textContent = 'No se pudieron cargar los datos. Intenta de nuevo en un momento.'; });
+  }
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.day) { st.day = b.dataset.day; st.q = ''; $('f-q').value = ''; st.tab = 'juegos'; }
+    else if (b.dataset.s != null && b.closest('#states')) st.s = b.dataset.s;
+    else if (b.dataset.tab) st.tab = b.dataset.tab;
+    else return;
+    render();
+  });
+  $('f-cat').addEventListener('change', function () { st.cat = this.value; render(); if (window.umami) umami.track('serie_categoria', { cat: st.cat || 'todas' }); });
+  var tq; $('f-q').addEventListener('input', function () { var v = this.value; clearTimeout(tq); tq = setTimeout(function () { st.q = v.trim(); render(); }, 200); });
+
+  readUrl(); load(true);
+  setInterval(function () { if (!document.hidden) load(false); }, 120000);
+})();
+</script>
+</body>
+</html>
