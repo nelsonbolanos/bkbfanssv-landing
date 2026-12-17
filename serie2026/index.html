@@ -6,14 +6,14 @@
   <title>Serie Internacional Roberto Carrillo 2026 · Juegos, resultados y tablas · bkbfanssv</title>
   <meta name="description" content="Todos los juegos de la Serie Internacional Roberto Carrillo 2026 (17-20 dic): horarios por cancha, resultados, tablas y líderes de las 11 categorías, con las estadísticas oficiales de fesabal." />
   <meta name="theme-color" content="#0b1020" />
-  <link rel="canonical" href="https://bkbfanssv.info/serie.html" />
+  <link rel="canonical" href="https://bkbfanssv.info/serie2026/" />
   <meta property="og:title" content="Serie Internacional Roberto Carrillo 2026 · bkbfanssv" />
   <meta property="og:description" content="Horarios, resultados, tablas y líderes de las 11 categorías, del 17 al 20 de diciembre." />
   <meta property="og:image" content="https://bkbfanssv.info/assets/img/og.png" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%2335d0ff' stroke-width='5'/%3E%3Cpath d='M14 32h36M32 14v36' stroke='%2335d0ff' stroke-width='4'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="assets/css/site.css" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
   <script defer src="https://cloud.umami.is/script.js" data-website-id="19bfafce-2279-466e-95ea-44ace9c3e5b8" data-domains="bkbfanssv.info"></script>
-  <script defer src="assets/js/medicion.js"></script>
+  <script defer src="/assets/js/medicion.js"></script>
   <style>
     main { padding-top: 1.25rem; }
     .tri { height: 5px; background: linear-gradient(90deg, var(--pink) 0 34%, var(--gold) 34% 67%, var(--cyan) 67%); }
@@ -98,10 +98,10 @@
 <div class="tri"></div>
 <nav class="nav">
   <div class="wrap">
-    <a class="brand" href="index.html"><b>bkb</b>fanssv</a>
+    <a class="brand" href="/"><b>bkb</b>fanssv</a>
     <div class="nav-links">
-      <a class="nl" href="serie.html" aria-current="page">Serie 2026</a>
-      <a class="nl" href="academias.html">Academias</a>
+      <a class="nl" href="/serie2026/" aria-current="page">Serie 2026</a>
+      <a class="nl" href="/academias.html">Academias</a>
       <a class="btn btn-ghost btn-sm nav-ig" href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a>
     </div>
   </div>
@@ -110,7 +110,7 @@
 <main>
   <div class="wrap">
     <section class="hero">
-      <img src="assets/serie/logo-serie-2026.jpg" alt="Logo de la Serie Internacional 2026" width="110" height="110" />
+      <img src="/assets/serie/logo-serie-2026.jpg" alt="Logo de la Serie Internacional 2026" width="110" height="110" />
       <div>
         <div class="kicker">17 al 20 de diciembre · 11 categorías</div>
         <h1>Serie Internacional Roberto Carrillo 2026</h1>
@@ -147,7 +147,7 @@
   <div class="wrap">
     <div>Datos según las estadísticas oficiales de fesabal; horarios según la programación oficial del torneo. Los marcadores en juego se actualizan cada pocos minutos. Logo de la Serie: <a href="https://instagram.com/robertomorales306" target="_blank" rel="noopener">@robertomorales306</a>.</div>
     <div>&copy; 2026 bkbfanssv · San Salvador, El Salvador</div>
-    <div class="links"><a href="terminos.html">Términos</a> · <a href="privacidad.html">Privacidad</a> · <a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a></div>
+    <div class="links"><a href="/terminos.html">Términos</a> · <a href="/privacidad.html">Privacidad</a> · <a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a></div>
   </div>
 </footer>
 
@@ -276,7 +276,7 @@
   }
 
   function load(first) {
-    return fetch('data/serie-2026.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+    return fetch('/data/serie-2026.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
       D = j; if (first) setup(); upd(); render();
     }).catch(function () { if (first) $('upd').textContent = 'No se pudieron cargar los datos. Intenta de nuevo en un momento.'; });
   }
