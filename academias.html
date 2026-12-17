@@ -43,6 +43,7 @@
     .ficha dd a { word-break: break-all; }
     .ficha .pend { color: var(--muted); font-style: italic; }
     .ficha .nota { margin-top: .5rem; color: var(--muted); font-size: .85rem; }
+    .ficha .busca { margin-top: .5rem; font-weight: 600; font-size: .9rem; }
     .ficha button.ver { margin-top: .6rem; background: none; border: 0; color: var(--cyan); font: inherit; font-size: .88rem; cursor: pointer; padding: 0; text-decoration: underline; }
     @media (max-width: 600px) { #mapa { aspect-ratio: 1.55 / 1; } }
     .pin-sede { background: none; border: 0; }
@@ -143,6 +144,7 @@
       '<div class="chips">' + a.equipos.map(function (e) { return '<span class="chip">' + esc(eqLabel(e)) + '</span>'; }).join('') + '</div>' +
       (a.resena ? '<p class="resena">' + esc(a.resena) + '</p>' : '') +
       '<dl><dt>Instagram</dt><dd>' + ig + '</dd><dt>Ubicación</dt><dd>' + ub + '</dd></dl>' +
+      (a.buscando_jugadores && a.buscando_jugadores.length ? '<p class="busca">Busca jugadores: ' + esc(a.buscando_jugadores.map(eqLabel).join(', ')) + '</p>' : '') +
       (a.notas ? '<p class="nota">' + esc(a.notas) + '</p>' : '') +
       '<a class="mas" href="academias/' + encodeURIComponent(a.slug) + '/">Ver ficha completa</a>' +
       (a.lat != null ? '<button class="ver" type="button" data-i="' + i + '">Ver en el mapa</button>' : '') +

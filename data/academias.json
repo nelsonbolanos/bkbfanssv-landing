@@ -4,6 +4,40 @@
  "actualizado": "2026-12-16",
  "academias": [
   {
+   "nombre": "A. Lobos BKB",
+   "categorias": [
+    "U14"
+   ],
+   "ramas": [
+    "Masculino"
+   ],
+   "equipos": [
+    "U14M"
+   ],
+   "nombres_fesabal": [
+    "A LOBOS BKB"
+   ],
+   "municipio": "Chalchuapa",
+   "departamento": "Santa Ana",
+   "lat": 13.9867,
+   "lng": -89.6811,
+   "aproximado": true,
+   "precision": "municipio",
+   "instagram": [],
+   "buscando_jugadores": [
+    "U14M",
+    "U16M",
+    "U18M"
+   ],
+   "notas": "Entrena en la 20-30, Chalchuapa (Santa Ana oeste), según la academia.",
+   "resena": "Academia de Chalchuapa que, según nos escribió, sacará un equipo U14 masculino en la Liga de Desarrollo y busca jugadores de U14, U16 y U18 masculino. En las estadísticas oficiales de fesabal compitió en U21 masculino en el Apertura y el Clausura 2025, y hoy juega en la Liga Mayor.",
+   "resena_fuentes": [
+    "DM de la academia a @bkbfanssv (2026-12-16)",
+    "fesabal: U21M en Apertura 2025 y Clausura 2025; Liga Mayor Clausura 2026"
+   ],
+   "slug": "lobos-bkb"
+  },
+  {
    "nombre": "Academia Ballers",
    "categorias": [
     "U14"

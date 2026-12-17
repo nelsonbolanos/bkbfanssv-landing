@@ -3,6 +3,34 @@
  "temporada": "Clausura 2026",
  "actualizado": "2026-12-16",
  "fichas": {
+  "lobos-bkb": {
+   "nombre": "A. Lobos BKB",
+   "historial": [
+    {
+     "temporada": "Apertura 2025",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": [
+      {
+       "cat": "21M",
+       "resultado": "Cuartos de final"
+      }
+     ]
+    },
+    {
+     "temporada": "Clausura 2025",
+     "equipos": [
+      "21M"
+     ],
+     "playoffs": []
+    }
+   ],
+   "clausura_2026": {
+    "equipos": [],
+    "resultados": []
+   }
+  },
   "ballers": {
    "nombre": "Academia Ballers",
    "historial": [
