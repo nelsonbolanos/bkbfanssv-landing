@@ -89,6 +89,10 @@
     .fes:hover { background: rgba(53,208,255,.2); }
     .g.hl { box-shadow: 0 0 0 2px var(--gold); }
     .about { color: #d9dbe4; }
+    .aviso { margin: .5rem 0 .4rem; padding: .7rem .85rem; border: 1px solid var(--gold); border-left-width: 4px; border-radius: .7rem; background: rgba(255,201,74,.1); color: var(--ink); font-size: .92rem; line-height: 1.45; }
+    .aviso b { color: var(--gold); }
+    .aviso a { color: var(--gold); font-weight: 700; white-space: nowrap; }
+    .oficial { margin: .4rem 0; font-size: .85rem; font-weight: 700; color: var(--cyan); }
     h4 { font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 1.1rem 0 .4rem; }
     .nav-links .nl { white-space: nowrap; }
     @media (max-width: 480px) { .nav-ig { display: none; } .nav-links { gap: .9rem; } }
@@ -286,15 +290,19 @@
   function hit(name) { return st.equipo && name === st.equipo; }
 
   function renderTables() {
-    $('p-tablas').innerHTML = cats().map(function (c) {
+    var cs = cats(), anyCalc = cs.some(function (c) { var T = D.tables[c.k]; return T && T.groups.length && T.src !== 'fesabal'; });
+    $('p-tablas').innerHTML = (anyCalc ? '<div class="aviso" style="margin-bottom:1.2rem"><b>Tablas no oficiales.</b> Mientras FESABAL no publique sus posiciones, las calculamos con los resultados finales. La tabla oficial es siempre la de FESABAL.</div>' : '') + cs.map(function (c) {
       var T = D.tables[c.k];
       var played = T && T.groups.some(function (gr) { return gr.rows.some(function (r) { return r.pj; }); });
-      return '<div class="catblock ' + c.r + '"><h2>' + esc(c.lab) + '</h2>' + (!T || !T.groups.length ? '<div class="empty">Aún sin tabla.</div>' : T.groups.map(function (gr) {
+      var fesLink = T && T.u ? ' <a href="' + esc(T.u) + '" target="_blank" rel="noopener" data-umami-event="serie_tabla_fesabal">Ver tabla en FESABAL ↗</a>' : '';
+      var head = !T || !T.groups.length ? '' : T.src === 'fesabal' ? '<p class="oficial">Tabla oficial de FESABAL.' + fesLink + '</p>'
+        : '<div class="aviso"><b>Tabla no oficial:</b> la calculamos con los resultados finales (2 pts por victoria, 1 por derrota). La tabla oficial es la de FESABAL.' + fesLink + '</div>';
+      return '<div class="catblock ' + c.r + '"><h2>' + esc(c.lab) + '</h2>' + head + (!T || !T.groups.length ? '<div class="empty">Aún sin tabla.</div>' : T.groups.map(function (gr) {
         return '<table><caption>' + esc(gr.g) + '</caption><thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>G</th><th>P</th><th class="hide-m">PF</th><th class="hide-m">PC</th><th>Dif</th><th>Pts</th></tr></thead><tbody>' +
           gr.rows.map(function (r, i) {
             return '<tr' + (hit(r.n) ? ' style="background:rgba(53,208,255,.12)"' : '') + '><td>' + (i + 1) + '</td><td class="b">' + esc(r.n) + '</td><td>' + r.pj + '</td><td>' + r.w + '</td><td>' + r.l + '</td><td class="hide-m">' + r.pf + '</td><td class="hide-m">' + r.pa + '</td><td>' + (r.dif > 0 ? '+' : '') + r.dif + '</td><td class="b">' + r.pts + '</td></tr>';
           }).join('') + '</tbody></table>';
-      }).join('') + '<p class="note">' + (!played ? 'Aún sin partidos terminados en esta categoría.' : T.src === 'fesabal' ? 'Tabla oficial de fesabal.' : 'Tabla calculada con los resultados finales (2 pts por victoria, 1 por derrota); la oficial de fesabal manda.') + '</p>') + '</div>';
+      }).join('') + (played ? '' : '<p class="note">Aún sin partidos terminados en esta categoría.</p>')) + '</div>';
     }).join('') || '<div class="empty">Sin categorías con estos filtros.</div>';
   }
 
