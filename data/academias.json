@@ -1531,17 +1531,17 @@
     "CTC BKB CLUB",
     "SIVAR SPORTS ACADEMY"
    ],
-   "municipio": null,
-   "departamento": null,
-   "lat": null,
-   "lng": null,
+   "municipio": "Antiguo Cuscatlán",
+   "departamento": "La Libertad",
+   "lat": 13.6756,
+   "lng": -89.2331,
    "aproximado": false,
    "precision": "municipio",
    "instagram": [
     "sivarsportsacademy"
    ],
    "buscando_jugadores": null,
-   "notas": "Sivar Sports Academy y CTC BKB Club comparten academia; en fesabal juegan como equipos separados.",
+   "notas": "Sivar Sports Academy y CTC BKB Club comparten academia; en fesabal juegan como equipos separados. Entrena en la cancha del Colegio San Francisco, Antiguo Cuscatlán (dato de Nelson).",
    "resena": "Comprometida con el desarrollo de jóvenes atletas, según su Instagram, compite junto a CTC BKB Club en U14, U16 y U18 de ambas ramas. Fue campeona de U14 masculino en el Apertura y el Clausura 2025 y de U18 femenino en el Apertura 2026. Un club para crecer en las dos ramas.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
