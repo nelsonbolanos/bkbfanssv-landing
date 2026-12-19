@@ -99,6 +99,9 @@
     @media (max-width: 420px) { .pill { padding: .42rem .62rem; font-size: .8rem; } .pill small { display: none; } }
     .fes { display: inline-flex; align-items: center; gap: .3rem; margin-top: .55rem; padding: .45rem .75rem; border-radius: .6rem; background: rgba(53,208,255,.1); border: 1px solid rgba(53,208,255,.35); color: var(--cyan); font-size: .8rem; font-weight: 700; text-decoration: none; }
     .fes:hover { background: rgba(53,208,255,.2); }
+    .lk { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .55rem; } .lk .fes { margin-top: 0; }
+    .reel { display: inline-flex; align-items: center; gap: .3rem; padding: .45rem .75rem; border-radius: .6rem; background: rgba(255,72,160,.1); border: 1px solid rgba(255,72,160,.4); color: #ff6fb5; font-size: .8rem; font-weight: 700; text-decoration: none; }
+    .reel:hover { background: rgba(255,72,160,.2); }
     .g.hl { box-shadow: 0 0 0 2px var(--gold); }
     .about { color: #d9dbe4; }
     .aviso { margin: .5rem 0 .4rem; padding: .7rem .85rem; border: 1px solid var(--gold); border-left-width: 4px; border-radius: .7rem; background: rgba(255,201,74,.1); color: var(--ink); font-size: .92rem; line-height: 1.45; }
@@ -289,7 +292,10 @@
       var j = g.jdp[0];
       extra = '<div class="ld"><div><b>' + (fem(g) ? 'Jugadora' : 'Jugador') + ' del Partido:</b> ' + esc(j.n) + ' · ' + j.pts + ' PTS, ' + j.reb + ' REB, ' + j.ast + ' AST</div></div>';
     }
-    if (open && g.u) extra += '<a class="fes" href="' + esc(g.u) + '" target="_blank" rel="noopener" data-umami-event="serie_fesabal">Ver estadísticas en FESABAL ↗</a>';
+    var lk = '';
+    if (g.reel) lk += '<a class="reel" href="' + esc(g.reel) + '" target="_blank" rel="noopener" data-umami-event="serie_reel">▶ Ver reel</a>';
+    if (open && g.u) lk += '<a class="fes" href="' + esc(g.u) + '" target="_blank" rel="noopener" data-umami-event="serie_fesabal">Ver estadísticas en FESABAL ↗</a>';
+    if (lk) extra += '<div class="lk">' + lk + '</div>';
     var stl = g.st === 'programado' ? h12(g.time) : g.st === 'final' ? 'Final' : 'En juego';
     return '<article class="g ' + c.r + ' ' + g.st + (g.tbd ? ' tbd' : '') + (st.partido === g.id ? ' hl' : '') + '" id="p-' + esc(g.id) + '"><div class="meta"><span class="cat">' + esc(c.lab) + '</span><span>' + esc(g.phase) + '</span><span class="st ' + g.st + '">' + stl + '</span></div><div class="ven">' + esc(g.venue) + (st.dia === 'todos' && g.st !== 'programado' ? ' · ' + h12(g.time) : '') + '</div>' +
       team(g.t[0], g.t[1], g) + team(g.t[1], g.t[0], g) + extra + '</article>';

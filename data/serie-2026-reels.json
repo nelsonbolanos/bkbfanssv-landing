@@ -1,0 +1,14 @@
+{
+  "_info": "Reels publicados por partido de la Serie 2026. Clave = id del juego en data/serie-2026.json; valor = [URL del reel, nota]. scripts/serie_json.py lo copia como games[].reel y la página muestra «▶ Ver reel».",
+  "90fcfadd-f97e-11f1-80a0-b13d2b1d660f": ["https://www.instagram.com/reel/DhGErXpsfZS/", "U19 M · San Salvador Sur vs Pumas Guatemala · 17-dic"],
+  "8accda1c-f97e-11f1-a690-3fbd037d7882": ["https://www.instagram.com/reel/DhF52gRMtsM/", "U19 M · APG Bulldogs vs Salvadoreños · 17-dic"],
+  "92c6a2c4-f97e-11f1-a3da-21ff7b7c596f": ["https://www.instagram.com/reel/DhF5tTUsFLg/", "U19 M · La Paz vs Pumas Guatemala · 17-dic"],
+  "5e8b47a0-f987-11f1-8a88-d3e781d1d1ea": ["https://www.instagram.com/reel/DhF2PSYysQo/", "U17 M · Fantasmas vs APG Bulldogs · 17-dic"],
+  "5c8dd6e6-f978-11f1-aa88-09ac04d1f0f3": ["https://www.instagram.com/reel/DhF2G2ES4Gn/", "U15 M · Itexsal vs Atlántida Honduras · 17-dic"],
+  "8bb07d1d-f98d-11f1-893c-9b8be0c40d92": ["https://www.instagram.com/reel/DhF18MDymb2/", "U15 F · Santa Tecla vs Fusalmo · 17-dic"],
+  "54c7bf04-f978-11f1-93c6-f3b2c67ed327": ["https://www.instagram.com/reel/DhF1zPfyokO/", "U15 M · Seven vs Grizzly Guatemala · 17-dic"],
+  "5863a0ff-f98f-11f1-96e6-e1cd28e7bc8d": ["https://www.instagram.com/reel/DhFzsUUyiPo/", "U17 F · Británica vs Salvadoreñas · 17-dic"],
+  "a6b5add9-f98a-11f1-8700-a15952e9e406": ["https://www.instagram.com/reel/DhFzZfRSv6H/", "U13 F · Sivar Sports Academy vs Águilas Sonsonate · 17-dic"],
+  "c0633921-f983-11f1-91b9-df9ba8c72f56": ["https://www.instagram.com/reel/DhFy-sXyFab/", "U23 M · Wolves de Quezalte vs Sharks Panamá · 17-dic"],
+  "7a4e1b50-f9b4-11f1-8d04-b5e8b7b6aa20": ["https://www.instagram.com/reel/DhFtHrBsgh0/", "U23 F · Pumas Guatemala 23 vs Huskies · 17-dic"]
+}
