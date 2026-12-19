@@ -187,13 +187,15 @@
     <div class="tabs" role="tablist">
       <button role="tab" data-tab="partidos" aria-selected="true">Partidos</button>
       <button role="tab" data-tab="resultados" aria-selected="false">Resultados</button>
-      <button role="tab" data-tab="tablas" aria-selected="false">Tablas</button>
+      <button role="tab" data-tab="tablas" aria-selected="false">Fase de grupos</button>
+      <button role="tab" data-tab="finales" aria-selected="false">Semis y finales</button>
       <button role="tab" data-tab="lideres" aria-selected="false">Líderes</button>
     </div>
 
     <section id="p-partidos"></section>
     <section id="p-resultados" hidden></section>
     <section id="p-tablas" hidden></section>
+    <section id="p-finales" hidden></section>
     <section id="p-lideres" hidden></section>
   </div>
 </main>
@@ -216,7 +218,7 @@
   var DOW = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
   var DOWL = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
   var COUNTRY = { GT: 'GUA', HN: 'HON', PA: 'PAN' };
-  var TABS = ['partidos', 'resultados', 'tablas', 'lideres'];
+  var TABS = ['partidos', 'resultados', 'tablas', 'finales', 'lideres'];
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function dObj(d) { var p = d.split('-'); return new Date(+p[0], p[1] - 1, +p[2]); }
@@ -300,7 +302,7 @@
     if (open && g.u) lk += '<a class="fes" href="' + esc(g.u) + '" target="_blank" rel="noopener" data-umami-event="serie_fesabal">Ver estadísticas en FESABAL ↗</a>';
     if (lk) extra += '<div class="lk">' + lk + '</div>';
     var stl = g.st === 'programado' ? h12(g.time) : g.st === 'final' ? 'Final' : 'En juego';
-    return '<article class="g ' + c.r + ' ' + g.st + (g.tbd ? ' tbd' : '') + (st.partido === g.id ? ' hl' : '') + '" id="p-' + esc(g.id) + '"><div class="meta"><span class="cat">' + esc(c.lab) + '</span><span>' + esc(g.phase) + '</span><span class="st ' + g.st + '">' + stl + '</span></div><div class="ven">' + esc(g.venue) + (st.dia === 'todos' && g.st !== 'programado' ? ' · ' + h12(g.time) : '') + '</div>' +
+    return '<article class="g ' + c.r + ' ' + g.st + (g.tbd ? ' tbd' : '') + (st.partido === g.id ? ' hl' : '') + '" id="p-' + esc(g.id) + '"><div class="meta"><span class="cat">' + esc(c.lab) + '</span><span>' + esc(g.phase) + '</span><span class="st ' + g.st + '">' + stl + '</span></div><div class="ven">' + esc(g.venue) + (st.ver === 'finales' ? ' · ' + DOW[dObj(g.date).getDay()] + ' ' + dObj(g.date).getDate() + (g.st !== 'programado' ? ' · ' + h12(g.time) : '') : st.dia === 'todos' && g.st !== 'programado' ? ' · ' + h12(g.time) : '') + '</div>' +
       team(g.t[0], g.t[1], g) + team(g.t[1], g.t[0], g) + extra + '</article>';
   }
 
@@ -354,6 +356,28 @@
     }).join('') || '<div class="empty">Sin categorías con estos filtros.</div>';
   }
 
+  // Semis y finales (Nelson 19 dic): todo lo que no es fase de grupos, por categoría y por ronda
+  var ROUNDS = [['Semifinales', /semifinal/i], ['Final', /^(gran )?final$/i], ['3er lugar', /3er lugar/i], ['Reclasificación', /reclasific|revancha/i]];
+  function isGroup(g) { return /^grupo/i.test(g.phase || ''); }
+  function renderFinales() {
+    var html = cats().map(function (c) {
+      var gs = D.games.filter(function (g) { return g.cat === c.k && !isGroup(g) && (!st.equipo || g.t[0].n === st.equipo || g.t[1].n === st.equipo); });
+      if (!gs.length) return '';
+      gs.sort(function (a, b) { return (a.date + a.time).localeCompare(b.date + b.time); });
+      var body = '', used = {};
+      ROUNDS.forEach(function (r) {
+        var rs = gs.filter(function (g) { return !used[g.id] && r[1].test(g.phase); });
+        rs.forEach(function (g) { used[g.id] = 1; });
+        if (rs.length) body += '<h4>' + r[0] + '</h4><div class="games">' + rs.map(card).join('') + '</div>';
+      });
+      var rest = gs.filter(function (g) { return !used[g.id]; });
+      if (rest.length) body += '<h4>Otros cruces</h4><div class="games">' + rest.map(card).join('') + '</div>';
+      return '<div class="catblock ' + c.r + '"><h2>' + esc(c.lab) + '</h2>' + body + '</div>';
+    }).join('');
+    $('p-finales').innerHTML = html ? '<p class="note" style="margin-bottom:1rem">Los cruces que dependen de otro partido se completan solos cuando ese partido termina.</p>' + html
+      : '<div class="empty">Sin semis ni finales con estos filtros.</div>';
+  }
+
   function renderLeaders() {
     $('p-lideres').innerHTML = cats().map(function (c) {
       var L = D.leaders[c.k] || [];
@@ -378,7 +402,7 @@
     TABS.forEach(function (t) { $('p-' + t).hidden = t !== st.ver; });
     var byDay = st.ver === 'partidos' || st.ver === 'resultados';
     $('days').style.opacity = byDay ? '' : '.4';
-    if (st.ver === 'partidos') renderPartidos(); else if (st.ver === 'resultados') renderResultados(); else if (st.ver === 'tablas') renderTables(); else renderLeaders();
+    if (st.ver === 'partidos') renderPartidos(); else if (st.ver === 'resultados') renderResultados(); else if (st.ver === 'tablas') renderTables(); else if (st.ver === 'finales') renderFinales(); else renderLeaders();
     writeHash();
     if (st.partido) { var el = document.getElementById('p-' + st.partido); if (el) setTimeout(function () { el.scrollIntoView({ block: 'center' }); }, 50); }
   }
