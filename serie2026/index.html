@@ -374,7 +374,7 @@
       if (rest.length) body += '<h4>Otros cruces</h4><div class="games">' + rest.map(card).join('') + '</div>';
       return '<div class="catblock ' + c.r + '"><h2>' + esc(c.lab) + '</h2>' + body + '</div>';
     }).join('');
-    $('p-finales').innerHTML = html ? '<p class="note" style="margin-bottom:1rem">Los cruces que dependen de otro partido se completan solos cuando ese partido termina.</p>' + html
+    $('p-finales').innerHTML = html ? '<p class="note" style="margin-bottom:1rem">Los cruces que dependen de otro partido se completan solos cuando ese partido termina. <b>**</b> = posición provisional: su grupo aún no termina (o hay empate sin resolver).</p>' + html
       : '<div class="empty">Sin semis ni finales con estos filtros.</div>';
   }
 
