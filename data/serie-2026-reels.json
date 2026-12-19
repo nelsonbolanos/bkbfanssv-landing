@@ -1,5 +1,8 @@
 {
   "_info": "Reels publicados por partido de la Serie 2026. Clave = id del juego en data/serie-2026.json; valor = [URL del reel, nota]. scripts/serie_json.py lo copia como games[].reel y la página muestra «▶ Ver reel».",
+  "b4260d50-f96b-11f1-86aa-1b80b02c68af": ["https://www.instagram.com/reel/DhGGcilAPuM/", "U17 M · Sharks Panamá 42-54 Martín Luna · 17-dic"],
+  "a82bd8a2-f98a-11f1-9473-11c19a8afe84": ["https://www.instagram.com/reel/DhGFF2jMR4P/", "U13 F · Itexsal 30-26 Martín Luna · 17-dic"],
+  "784aa092-f9b4-11f1-b432-b5e8b7b6aa20": ["https://www.instagram.com/reel/DhGE6TsMRh6/", "U23 F · Salvadoreñas 29-33 Talento Honduras · 17-dic"],
   "90fcfadd-f97e-11f1-80a0-b13d2b1d660f": ["https://www.instagram.com/reel/DhGErXpsfZS/", "U19 M · San Salvador Sur vs Pumas Guatemala · 17-dic"],
   "8accda1c-f97e-11f1-a690-3fbd037d7882": ["https://www.instagram.com/reel/DhF52gRMtsM/", "U19 M · APG Bulldogs vs Salvadoreños · 17-dic"],
   "92c6a2c4-f97e-11f1-a3da-21ff7b7c596f": ["https://www.instagram.com/reel/DhF5tTUsFLg/", "U19 M · La Paz vs Pumas Guatemala · 17-dic"],
