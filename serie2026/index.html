@@ -95,6 +95,10 @@
     .lcard li span:first-child { color: var(--muted); }
     .lcard li small { display: block; color: var(--muted); font-size: .72rem; }
     .lcard li .v { font-family: var(--head); font-size: 1.25rem; }
+    .lcard.dt { margin-bottom: .6rem; border-color: var(--gold); }
+    .lcard.dt li { grid-template-columns: 1.2rem 1fr auto; }
+    .lcard.dt li .v small { font-family: inherit; font-size: .65rem; text-align: right; }
+    .lcard.dt li .sl { color: var(--muted); font-size: .72rem; }
     .hide-m { display: none; }
     .ctl select { text-overflow: ellipsis; min-width: 0; }
     .tabs button { font-size: .82rem; padding: .55rem .2rem; }
@@ -380,8 +384,11 @@
 
   function renderLeaders() {
     $('p-lideres').innerHTML = cats().map(function (c) {
-      var L = D.leaders[c.k] || [];
-      return '<div class="catblock ' + c.r + '"><h2>' + esc(c.lab) + '</h2>' + (L.length ? '<div class="lgrid">' + L.map(function (b) {
+      var L = D.leaders[c.k] || [], Q = (D.dreamteam || {})[c.k] || [];
+      var dt = Q.length ? '<div class="lcard dt"><h3>⭐ Quinteto ideal del torneo</h3><ol>' + Q.map(function (r, i) {
+        return '<li' + (hit(r.team) ? ' style="color:var(--cyan)"' : '') + '><span>' + (i + 1) + '</span><span>' + esc(r.name) + '<small>' + esc(r.team) + (r.bib ? ' · #' + esc(r.bib) : '') + '</small><small class="sl">' + r.pts + ' pts · ' + r.reb + ' reb · ' + r.ast + ' ast por partido</small></span><span class="v">' + r.eff + '<small>EFF</small></span></li>';
+      }).join('') + '</ol><p class="note">Los 5 con mejor EFF por partido del torneo (mínimo la mitad de los partidos de su equipo). Fuente: estadísticas oficiales de fesabal.</p></div>' : '';
+      return '<div class="catblock ' + c.r + '"><h2>' + esc(c.lab) + '</h2>' + dt + (L.length ? '<div class="lgrid">' + L.map(function (b) {
         return '<div class="lcard"><h3>' + esc(b.lab) + '</h3><ol>' + b.rows.map(function (r, i) {
           return '<li' + (hit(r.t) ? ' style="color:var(--cyan)"' : '') + '><span>' + (i + 1) + '</span><span>' + esc(r.n) + '<small>' + esc(r.t) + '</small></span><span class="v">' + r.v + '</span></li>';
         }).join('') + '</ol></div>';
