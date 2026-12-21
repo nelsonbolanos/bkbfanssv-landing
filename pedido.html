@@ -104,10 +104,16 @@
           <label class="opt"><input type="radio" name="plan" value="mensual" /><div><b>Mensual</b><span class="pr">$20</span> <span>/ mes · hasta 4 partidos con video al mes · entrega en 72 h</span></div></label>
           <label class="opt"><input type="radio" name="plan" value="temporada" /><div><b>Temporada completa</b><span class="pr">$60</span> <span>pago único · <span class="cur-label">temporada actual</span> · anuario y clips en máximo 24 h</span></div></label>
           <label class="opt"><input type="radio" name="plan" value="pasada" /><div><b>Temporada pasada</b><span class="pr">$60</span> <span>pago único · una temporada por pedido · anuario y clips en máximo 24 h</span></div></label>
-          <label class="opt" id="serie-opt" hidden><input type="radio" name="plan" value="serie" /><div><b>Serie Internacional 2026</b><span class="pr">$25</span> <span>pago único · 17-20 dic · reel y corte 16:9 de cada partido con video, post y story de cada partido</span></div></label>
+          <label class="opt" id="serie-opt" hidden><input type="radio" name="plan" value="serie2026" /><div><b>Serie Internacional 2026</b><span class="pr">$25</span> <span>pago único · 17-20 dic · reel y corte 16:9 de cada partido con video, post y story de cada partido</span></div></label>
         </div>
         <div id="serie-wrap" hidden>
           <p class="hint" style="margin-top:1rem">Equipos de El Salvador, Guatemala, Honduras y Panamá. Solo se puede pedir un jugador/a con al menos un partido con video: Aloud Sports TV no transmitió todas las canchas. Los partidos sin video llevan post y story con las estadísticas oficiales de fesabal, sin reel. La Serie no incluye anuario de temporada.</p>
+          <span class="q" style="margin-top:1rem">¿Quiere los reels narrados, con voz de comentarista, o solo con el sonido del partido?</span>
+          <div class="who" role="radiogroup" aria-label="Reels narrados o con el sonido del partido">
+            <label class="opt"><input type="radio" name="narrado" value="si" />Narrados (voz de comentarista)</label>
+            <label class="opt"><input type="radio" name="narrado" value="no" />Solo con el sonido del partido</label>
+          </div>
+          <p class="hint">Narrados: con las mismas jugadas, un comentarista las cuenta con su nombre y el marcador. Los revisamos uno por uno antes de entregarlos.</p>
         </div>
         <div id="past-wrap" hidden>
           <label class="f" style="margin-top:1rem">¿Qué temporada?
@@ -219,7 +225,9 @@
   var PLANS = { mensual: { name: 'Mensual $20/mes', link: STRIPE_MENSUAL },
                 temporada: { name: 'Temporada completa $60', link: STRIPE_TEMPORADA },
                 pasada: { name: 'Temporada pasada $60', link: STRIPE_PASADA },
-                serie: { name: 'Serie Internacional 2026 $25', link: STRIPE_SERIE } };
+                serie2026: { name: 'Serie Internacional 2026 $25', link: STRIPE_SERIE } };
+  // plan=serie = nombre viejo del plan (links ya compartidos): se normaliza a serie2026
+  var PLAN_ALIAS = { serie: 'serie2026' };
   var CAT_ORDER = ['U13 Femenino', 'U13 Masculino', 'U13 Masculino · Segunda División',
                    'U14 Femenino', 'U14 Masculino', 'U15 Femenino', 'U15 Masculino', 'U15-17 Masculino · Segunda División',
                    'U16 Femenino', 'U16 Masculino', 'U17 Femenino', 'U17 Masculino', 'U18 Femenino', 'U18 Masculino',
@@ -246,7 +254,7 @@
     if (p === 'pasada') {
       pastSeasons().forEach(function (s) { sel.appendChild(opt(s.season, s.label)); });
       sel.value = $('past').value || keep; sel.disabled = false;
-    } else if (p === 'serie') {
+    } else if (p === 'serie2026') {
       series().forEach(function (s) { sel.appendChild(opt(s.season, s.label)); });
       sel.disabled = series().length < 2;
     } else {
@@ -335,6 +343,7 @@
   function missing() {
     var m = [], who = radio('who');
     if (!plan()) m.push('el plan');
+    if (plan() === 'serie2026' && !radio('narrado')) m.push('si quiere los reels narrados');
     if (!who) m.push('quién hace el pedido');
     if (who === 'menor') return ['que el pedido lo haga su madre, padre o tutor/a'];
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($('email').value.trim())) m.push('un correo válido');
@@ -350,7 +359,7 @@
   function update() {
     var p = plan(), who = radio('who');
     $('past-wrap').hidden = p !== 'pasada';
-    $('serie-wrap').hidden = p !== 'serie';
+    $('serie-wrap').hidden = p !== 'serie2026';
     $('minor').hidden = who !== 'menor';
     $('rest').hidden = who === 'menor';
     $('p3').disabled = who === 'menor';
@@ -398,7 +407,7 @@
     $('o-id').textContent = id;
     var sum = $('o-sum'); sum.innerHTML = '';
     [['Plan', o.plan], ['Temporada', o.season], ['Categoría', o.cat], ['Equipo', o.team], ['Dorsal', '#' + o.bib],
-     ['Código del jugador/a', o.code], ['Partidos con video', o.video]].concat(ig ? [['Instagram', '@' + ig]] : []).forEach(function (x) {
+     ['Código del jugador/a', o.code], ['Partidos con video', o.video]].concat(p === 'serie2026' ? [['Reels', radio('narrado') === 'si' ? 'Narrados (voz de comentarista)' : 'Solo con el sonido del partido']] : []).concat(ig ? [['Instagram', '@' + ig]] : []).forEach(function (x) {
       var dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = x[0]; dd.textContent = x[1]; sum.appendChild(dt); sum.appendChild(dd);
     });
     $('f').hidden = true; $('done').hidden = false; window.scrollTo(0, 0);
@@ -411,6 +420,7 @@
     var body = { id: id, plan: p, season: season, season_label: o.season, cat: o.cat, team: team, bib: bib,
                  code: isManual ? '' : player.id, manual: isManual, email: $('email').value.trim(), wa: $('wa').value.trim(),
                  ig: ig, who: radio('who'), terms: terms, origen: origen() };
+    if (p === 'serie2026') body.narrado = radio('narrado');
     medir('pedido_enviado', { plan: p });
     // the service answers with the Wompi link (main) and can take ~10 s on a cold start: never leave before it answers;
     // the generic Stripe link is only the fallback if it fails or does not answer in 25 s
@@ -445,6 +455,10 @@
     pastSeasons().forEach(function (s) { $('past').appendChild(opt(s.season, s.label)); });
     var c = current(); document.querySelectorAll('.cur-label').forEach(function (e) { e.textContent = c.label; });
     var q = new URLSearchParams(location.search), qp = q.get('plan'), qs = q.get('temporada');
+    if (PLAN_ALIAS[qp]) {
+      qp = PLAN_ALIAS[qp]; q.set('plan', qp);
+      try { history.replaceState(null, '', location.pathname + '?' + q.toString() + location.hash); } catch (e) {}
+    }
     if (PLANS[qp]) document.querySelector('input[name=plan][value=' + qp + ']').checked = true;
     if (qs && pastSeasons().some(function (s) { return s.season === qs; })) $('past').value = qs;
     $('serie-opt').hidden = !series().length;
