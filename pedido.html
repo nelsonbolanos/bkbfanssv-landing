@@ -104,6 +104,10 @@
           <label class="opt"><input type="radio" name="plan" value="mensual" /><div><b>Mensual</b><span class="pr">$20</span> <span>/ mes · hasta 4 partidos con video al mes · entrega en 72 h</span></div></label>
           <label class="opt"><input type="radio" name="plan" value="temporada" /><div><b>Temporada completa</b><span class="pr">$60</span> <span>pago único · <span class="cur-label">temporada actual</span> · anuario y clips en máximo 24 h</span></div></label>
           <label class="opt"><input type="radio" name="plan" value="pasada" /><div><b>Temporada pasada</b><span class="pr">$60</span> <span>pago único · una temporada por pedido · anuario y clips en máximo 24 h</span></div></label>
+          <label class="opt" id="serie-opt" hidden><input type="radio" name="plan" value="serie" /><div><b>Serie Internacional 2026</b><span class="pr">$25</span> <span>pago único · 17-20 dic · reel y corte 16:9 de cada partido con video, post y story de cada partido</span></div></label>
+        </div>
+        <div id="serie-wrap" hidden>
+          <p class="hint" style="margin-top:1rem">Equipos de El Salvador, Guatemala, Honduras y Panamá. Solo se puede pedir un jugador/a con al menos un partido con video: Aloud Sports TV no transmitió todas las canchas. Los partidos sin video llevan post y story con las estadísticas oficiales de fesabal, sin reel. La Serie no incluye anuario de temporada.</p>
         </div>
         <div id="past-wrap" hidden>
           <label class="f" style="margin-top:1rem">¿Qué temporada?
@@ -132,10 +136,10 @@
               <input type="email" id="email" autocomplete="email" inputmode="email" placeholder="nombre@correo.com" />
             </label>
             <label class="f">WhatsApp del responsable
-              <input type="tel" id="wa" autocomplete="tel" inputmode="tel" placeholder="+503 7000 0000" />
+              <input type="tel" id="wa" autocomplete="tel" inputmode="tel" placeholder="+503 7000 0000" maxlength="30" />
             </label>
           </div>
-          <p class="hint">Ahí le llegan el anuario y el link de su carpeta privada. Nunca le pedimos el contacto del menor.</p>
+          <p class="hint">Ahí le llegan el anuario y el link de su carpeta privada. WhatsApp con el código de su país (+503, +502, +504, +507…). Nunca le pedimos el contacto del menor.</p>
 
           <span class="q" style="margin-top:1.4rem">Jugador/a</span>
           <div class="row c2">
@@ -210,12 +214,16 @@
   var STRIPE_MENSUAL = "https://buy.stripe.com/6oU14pfFWgFS6AE6wHbAs00";
   var STRIPE_TEMPORADA = "https://buy.stripe.com/fZu7sNalCexK9MQcV5bAs01";
   var STRIPE_PASADA = "https://buy.stripe.com/eVq5kFbpGdtG6AEf3dbAs02";
+  var STRIPE_SERIE = "https://buy.stripe.com/aFa5kF1P64XaaQU9ITbAs05";
 
   var PLANS = { mensual: { name: 'Mensual $20/mes', link: STRIPE_MENSUAL },
                 temporada: { name: 'Temporada completa $60', link: STRIPE_TEMPORADA },
-                pasada: { name: 'Temporada pasada $60', link: STRIPE_PASADA } };
-  var CAT_ORDER = ['U14 Femenino', 'U14 Masculino', 'U16 Femenino', 'U16 Masculino', 'U18 Femenino', 'U18 Masculino',
-                   'U21 Femenino', 'U21 Masculino', 'Liga Mayor Femenina', 'Liga Mayor'];
+                pasada: { name: 'Temporada pasada $60', link: STRIPE_PASADA },
+                serie: { name: 'Serie Internacional 2026 $25', link: STRIPE_SERIE } };
+  var CAT_ORDER = ['U13 Femenino', 'U13 Masculino', 'U13 Masculino · Segunda División',
+                   'U14 Femenino', 'U14 Masculino', 'U15 Femenino', 'U15 Masculino', 'U15-17 Masculino · Segunda División',
+                   'U16 Femenino', 'U16 Masculino', 'U17 Femenino', 'U17 Masculino', 'U18 Femenino', 'U18 Masculino',
+                   'U19 Femenino', 'U19 Masculino', 'U21 Femenino', 'U21 Masculino', 'Liga Mayor Femenina', 'Liga Mayor'];
   var NOT_LISTED = '__no__';
   var $ = function (id) { return document.getElementById(id); };
   var idx = null, rosters = {}, player = null;
@@ -225,7 +233,9 @@
   }
   function radio(name) { var r = document.querySelector('input[name=' + name + ']:checked'); return r ? r.value : ''; }
   function plan() { return radio('plan'); }
-  function pastSeasons() { return idx ? idx.seasons.filter(function (s) { return !s.current; }).reverse() : []; }
+  // the Serie Internacional is its own plan ($25), never a past season of plan "pasada"
+  function pastSeasons() { return idx ? idx.seasons.filter(function (s) { return !s.current && s.kind !== 'serie'; }).reverse() : []; }
+  function series() { return idx ? idx.seasons.filter(function (s) { return s.kind === 'serie'; }).reverse() : []; }
   function current() { return idx ? idx.seasons.filter(function (s) { return s.current; })[0] : null; }
   function label(season) { var s = idx && idx.seasons.filter(function (x) { return x.season === season; })[0]; return s ? s.label : season; }
 
@@ -236,6 +246,9 @@
     if (p === 'pasada') {
       pastSeasons().forEach(function (s) { sel.appendChild(opt(s.season, s.label)); });
       sel.value = $('past').value || keep; sel.disabled = false;
+    } else if (p === 'serie') {
+      series().forEach(function (s) { sel.appendChild(opt(s.season, s.label)); });
+      sel.disabled = series().length < 2;
     } else {
       var c = current(); sel.appendChild(opt(c.season, c.label + (p ? '' : ' (temporada actual)'))); sel.disabled = true;
     }
@@ -266,13 +279,15 @@
     // temporada pasada: una categoría sin ningún partido con video no se puede pedir (ni por «No aparece»)
     CAT_ORDER.filter(function (c) { return cats[c]; }).forEach(function (c) {
       var none = !d.current && d.by_cat && d.by_cat[c] && !d.by_cat[c].games_video;
-      $('cat').appendChild(opt(c, none ? c + ' · sin video esta temporada' : c, none));
+      $('cat').appendChild(opt(c, none ? c + ' · sin video ' + where(d) : c, none));
     });
     $('cat').disabled = false;
     var pct = Math.round(100 * d.games_video / Math.max(1, d.games));
     $('load-msg').textContent = d.label + ': ' + d.games_video + ' de ' + d.games + ' partidos tienen video (' + pct + ' %).';
     $('load-msg').hidden = false;
   }
+
+  function where(d) { return d.kind === 'serie' ? 'en la Serie' : 'esta temporada'; }
 
   function fillTeams() {
     resetFrom('team'); var c = $('cat').value; if (!c) return update();
@@ -281,7 +296,7 @@
     // temporada pasada: un equipo sin ninguna jugadora/jugador con video tampoco se puede pedir
     Object.keys(teams).sort().forEach(function (t) {
       var none = !d.current && !teams[t];
-      $('team').appendChild(opt(t, none ? t + ' · sin video esta temporada' : t, none));
+      $('team').appendChild(opt(t, none ? t + ' · sin video ' + where(d) : t, none));
     });
     $('team').appendChild(opt(NOT_LISTED, 'No aparece mi equipo'));
     $('team').disabled = false; update();
@@ -335,6 +350,7 @@
   function update() {
     var p = plan(), who = radio('who');
     $('past-wrap').hidden = p !== 'pasada';
+    $('serie-wrap').hidden = p !== 'serie';
     $('minor').hidden = who !== 'menor';
     $('rest').hidden = who === 'menor';
     $('p3').disabled = who === 'menor';
@@ -431,6 +447,7 @@
     var q = new URLSearchParams(location.search), qp = q.get('plan'), qs = q.get('temporada');
     if (PLANS[qp]) document.querySelector('input[name=plan][value=' + qp + ']').checked = true;
     if (qs && pastSeasons().some(function (s) { return s.season === qs; })) $('past').value = qs;
+    $('serie-opt').hidden = !series().length;
     fillSeason(); update();
   }).catch(function () { $('load-msg').textContent = 'No se pudo cargar el roster. Recargue la página.'; });
   update();
