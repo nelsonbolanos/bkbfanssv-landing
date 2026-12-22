@@ -459,6 +459,7 @@
       qp = PLAN_ALIAS[qp]; q.set('plan', qp);
       try { history.replaceState(null, '', location.pathname + '?' + q.toString() + location.hash); } catch (e) {}
     }
+    if (qp === 'serie2026') qp = 'serie'; // link of the Serie announcement
     if (PLANS[qp]) document.querySelector('input[name=plan][value=' + qp + ']').checked = true;
     if (qs && pastSeasons().some(function (s) { return s.season === qs; })) $('past').value = qs;
     $('serie-opt').hidden = !series().length;
