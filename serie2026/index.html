@@ -384,10 +384,11 @@
 
   function renderLeaders() {
     $('p-lideres').innerHTML = cats().map(function (c) {
-      var L = D.leaders[c.k] || [], Q = (D.dreamteam || {})[c.k] || [];
+      var L = D.leaders[c.k] || [], Q = (D.dreamteam || {})[c.k] || [], qr = (D.quintetos || {})[c.k];
+      var qa = qr ? '<div class="lk"><a class="reel" href="' + esc(qr) + '" target="_blank" rel="noopener" data-umami-event="serie_quinteto" data-umami-event-cat="' + esc(c.k) + '">▶ Ver reel del quinteto titular</a></div>' : '';
       var dt = Q.length ? '<div class="lcard dt"><h3>⭐ Quinteto ideal del torneo</h3><ol>' + Q.map(function (r, i) {
         return '<li' + (hit(r.team) ? ' style="color:var(--cyan)"' : '') + '><span>' + (i + 1) + '</span><span>' + esc(r.name) + '<small>' + esc(r.team) + (r.bib ? ' · #' + esc(r.bib) : '') + '</small><small class="sl">' + r.pts + ' pts · ' + r.reb + ' reb · ' + r.ast + ' ast por partido</small></span><span class="v">' + r.eff + '<small>EFF</small></span></li>';
-      }).join('') + '</ol><p class="note">Los 5 con mejor EFF por partido del torneo (mínimo la mitad de los partidos de su equipo). Fuente: estadísticas oficiales de fesabal.</p></div>' : '';
+      }).join('') + '</ol>' + qa + '<p class="note">Los 5 con mejor EFF por partido del torneo (mínimo la mitad de los partidos de su equipo). Fuente: estadísticas oficiales de fesabal.</p></div>' : qa;
       return '<div class="catblock ' + c.r + '"><h2>' + esc(c.lab) + '</h2>' + dt + (L.length ? '<div class="lgrid">' + L.map(function (b) {
         return '<div class="lcard"><h3>' + esc(b.lab) + '</h3><ol>' + b.rows.map(function (r, i) {
           return '<li' + (hit(r.t) ? ' style="color:var(--cyan)"' : '') + '><span>' + (i + 1) + '</span><span>' + esc(r.n) + '<small>' + esc(r.t) + '</small></span><span class="v">' + r.v + '</span></li>';
