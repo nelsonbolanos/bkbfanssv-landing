@@ -1563,19 +1563,24 @@
    ],
    "municipio": "Santa Ana",
    "departamento": "Santa Ana",
-   "lat": 13.9942,
-   "lng": -89.5597,
-   "aproximado": true,
-   "precision": "municipio",
+   "lat": 13.97985,
+   "lng": -89.57129,
+   "aproximado": false,
+   "precision": "sede",
    "instagram": [
     "santanecosbasketballclub"
    ],
-   "buscando_jugadores": null,
-   "notas": "",
+   "buscando_jugadores": [
+    "U14M",
+    "U14F",
+    "U18F"
+   ],
+   "notas": "Entrena en la cancha del Centro Escolar María Consoladora del Carpinello, Santa Ana. Para el Apertura 2027 mantiene sus categorías y suma U18 femenino. Busca jugadores para U14 masculino, U14 femenino y U18 femenino. Contacto: WhatsApp 7618-1169. Según la academia.",
    "resena": "«Más que un club, somos una familia», dice su Instagram. Este club de Santa Ana compite en seis categorías del Clausura 2026, con el camino completo de U14 a U21 masculino y equipos femeninos en U14 y U16. Un lugar para crecer de categoría en categoría.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
-    "Instagram @santanecosbasketballclub (bio, 2026-12-16): «Más que un club, somos una familia. Santa Ana, El Salvador.»"
+    "Instagram @santanecosbasketballclub (bio, 2026-12-16): «Más que un club, somos una familia. Santa Ana, El Salvador.»",
+    "Mensaje de la academia a @bkbfanssv (2026-12-23)"
    ],
    "slug": "santanecos",
    "logo": "assets/academias/logos/santanecos.webp",
@@ -1635,22 +1640,23 @@
     "SEVEN",
     "SEVEN ACADEMY"
    ],
-   "municipio": null,
-   "departamento": null,
-   "lat": null,
-   "lng": null,
-   "aproximado": false,
+   "municipio": "Santa Tecla",
+   "departamento": "La Libertad",
+   "lat": 13.6735,
+   "lng": -89.2912,
+   "aproximado": true,
    "precision": "municipio",
    "instagram": [
     "se7enbkbclub"
    ],
-   "buscando_jugadores": null,
-   "notas": "",
+   "buscando_jugadores": [],
+   "notas": "Entrena en Santa Tecla; la cancha y el horario los da el club cuando le escriben. Para el Apertura 2027 tiene base en todas sus categorías y no está reclutando, pero quien quiera sumarse es bienvenido. También compite en la Liga Nacional de Baloncesto (2.ª y 3.ª categoría). Contacto: WhatsApp 6307-2463 (coach Ernesto Lahud) o su Instagram y Facebook. Según el club.",
    "resena": "Con el lema «Formación, competencia, disciplina», compite en el Clausura 2026 con el camino completo de U14 a U21 masculino y un equipo U18 femenino. Llegó a semifinales de U21 en el Apertura 2026. Un club para crecer de categoría en categoría, en las dos ramas.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
     "fesabal: U21M Apertura 2026, semifinal",
-    "Instagram @se7enbkbclub (bio, 2026-12-16): «SE7EN BASKETBALL CLUB está comprometido con el desarrollo deportivo. Formación Competencia Disciplina»"
+    "Instagram @se7enbkbclub (bio, 2026-12-16): «SE7EN BASKETBALL CLUB está comprometido con el desarrollo deportivo. Formación Competencia Disciplina»",
+    "Mensaje del club a @bkbfanssv (2026-12-23)"
    ],
    "slug": "seven",
    "logo": "assets/academias/logos/seven.webp",
