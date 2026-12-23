@@ -755,10 +755,10 @@
    ],
    "municipio": "Nejapa",
    "departamento": "San Salvador",
-   "lat": 13.81888,
-   "lng": -89.25546,
-   "aproximado": true,
-   "precision": "colonia",
+   "lat": 13.81826,
+   "lng": -89.22846,
+   "aproximado": false,
+   "precision": "sede",
    "instagram": [
     "bkb.elcambio"
    ],
@@ -766,7 +766,7 @@
     "U16M",
     "U18M"
    ],
-   "notas": "Entrena en el polideportivo de El Cambio, Nejapa. Busca jugadores para el Apertura 2027: U16 masculino (nacidos en 2010 y 2011) y U18 masculino (nacidos en 2009 y 2010). La inscripción es gratis. Contacto: Instagram @bkb.elcambio o WhatsApp 7110-5957. Según la academia; el punto del mapa marca la lotificación El Cambio.",
+   "notas": "Entrena en el Polideportivo Vitoria Gasteiz de Nejapa (Calle San Blas). Busca jugadores para el Apertura 2027: U16 masculino (nacidos en 2010 y 2011) y U18 masculino (nacidos en 2009 y 2010). La inscripción es gratis. Contacto: Instagram @bkb.elcambio o WhatsApp 7110-5957. Según la academia.",
    "resena": "Academia de baloncesto que, según su Instagram, está en Nejapa y Quezaltepeque. En el Clausura 2026 compite en U16 y U18 masculino, y ya tuvo equipo U18 en el Apertura 2026. Una opción para que los jóvenes de la zona sigan creciendo y compitiendo en liga.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
