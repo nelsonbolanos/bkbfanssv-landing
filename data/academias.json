@@ -753,22 +753,26 @@
    "nombres_fesabal": [
     "EL CAMBIO B.C."
    ],
-   "municipio": "Nejapa / Quezaltepeque",
-   "departamento": "San Salvador / La Libertad",
-   "lat": 13.8167,
-   "lng": -89.2333,
+   "municipio": "Nejapa",
+   "departamento": "San Salvador",
+   "lat": 13.81888,
+   "lng": -89.25546,
    "aproximado": true,
-   "precision": "municipio",
+   "precision": "colonia",
    "instagram": [
     "bkb.elcambio"
    ],
-   "buscando_jugadores": null,
-   "notas": "Según su Instagram está en Nejapa y Quezaltepeque; el punto del mapa marca Nejapa.",
+   "buscando_jugadores": [
+    "U16M",
+    "U18M"
+   ],
+   "notas": "Entrena en el polideportivo de El Cambio, Nejapa. Busca jugadores para el Apertura 2027: U16 masculino (nacidos en 2010 y 2011) y U18 masculino (nacidos en 2009 y 2010). La inscripción es gratis. Contacto: Instagram @bkb.elcambio o WhatsApp 7110-5957. Según la academia; el punto del mapa marca la lotificación El Cambio.",
    "resena": "Academia de baloncesto que, según su Instagram, está en Nejapa y Quezaltepeque. En el Clausura 2026 compite en U16 y U18 masculino, y ya tuvo equipo U18 en el Apertura 2026. Una opción para que los jóvenes de la zona sigan creciendo y compitiendo en liga.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
     "fesabal: U18M Apertura 2026",
-    "Instagram @bkb.elcambio (bio, 2026-12-16): «El Cambio. nejapa, Quezaltepeque. -Academia. -U- 16/17/18»"
+    "Instagram @bkb.elcambio (bio, 2026-12-16): «El Cambio. nejapa, Quezaltepeque. -Academia. -U- 16/17/18»",
+    "Mensaje de la academia a @bkbfanssv (2026-12-22)"
    ],
    "slug": "el-cambio",
    "logo": "assets/academias/logos/el-cambio.webp",
@@ -837,14 +841,15 @@
     "adfusalmo"
    ],
    "buscando_jugadores": null,
-   "notas": "",
+   "notas": "Sus academias deportivas tienen baloncesto, fútbol, taekwondo, patinaje y vóleibol. Inscripción: $15 (incluye camisa, carnet y la primera mensualidad); mensualidad: $10. Según la academia.",
    "resena": "Sus academias deportivas compiten en cinco categorías: U14 femenino y masculino, U16 femenino y U18 y U21 masculino. Ha estado en cada torneo desde el Apertura 2025, fue finalista de U16 femenino en el Apertura 2025 y llegó a semifinales de U21 en el Apertura 2026.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
     "fesabal: aparece en Apertura 2025, Clausura 2025, Apertura 2026 y Clausura 2026",
     "fesabal: subcampeón U16F Apertura 2025",
     "fesabal: U21M Apertura 2026, semifinal",
-    "Instagram @adfusalmo (bio, 2026-12-16): «Forma parte de nuestras Academias Deportivas.»"
+    "Instagram @adfusalmo (bio, 2026-12-16): «Forma parte de nuestras Academias Deportivas.»",
+    "Mensaje de la academia a @bkbfanssv (2026-12-22)"
    ],
    "slug": "fusalmo",
    "logo": "assets/academias/logos/fusalmo.webp",
