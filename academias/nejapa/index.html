@@ -94,7 +94,7 @@
         <h2>Dónde está</h2>
         <dl><dt>Ubicación</dt><dd>Nejapa, San Salvador</dd><dt>Instagram</dt><dd><a href="https://instagram.com/nejapabc_" target="_blank" rel="noopener">@nejapabc_</a></dd></dl>
         <div id="mapa" aria-label="Mapa de la academia"></div>
-        
+        <p class="busca">Busca jugadores: U18 masculino, U21 masculino</p><p class="nota">Entrena en el Polideportivo Vitoria Gasteiz de Nejapa. Recibe a todo jugador de 16 años en adelante para U18 y U21 masculino: quien quiera puede acercarse a entrenar, con disciplina, constancia y amor al baloncesto. También tiene un equipo femenino U21 que no está inscrito en torneos de fesabal. Contacto: Instagram @nejapabc_. Según el club.</p>
       </section>
       <section class="box">
         <h2>Clausura 2026</h2>
@@ -119,7 +119,7 @@
 // Mapa solo de El Salvador (máscara invertida), centrado en el punto de la academia; zoom hasta la calle.
 window.addEventListener('DOMContentLoaded', function () {
   if (!window.L) return;
-  var p = [13.8167, -89.2333], sede = false;
+  var p = [13.81826, -89.22846], sede = true;
   var mapa = L.map('mapa', { scrollWheelZoom: false, zoomSnap: 0.25, maxZoom: 18, maxBoundsViscosity: 1 });
   mapa.createPane('mascara').style.zIndex = 350;
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18,

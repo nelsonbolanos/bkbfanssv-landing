@@ -1121,19 +1121,23 @@
    ],
    "municipio": "Nejapa",
    "departamento": "San Salvador",
-   "lat": 13.8167,
-   "lng": -89.2333,
-   "aproximado": true,
-   "precision": "municipio",
+   "lat": 13.81826,
+   "lng": -89.22846,
+   "aproximado": false,
+   "precision": "sede",
    "instagram": [
     "nejapabc_"
    ],
-   "buscando_jugadores": null,
-   "notas": "",
+   "buscando_jugadores": [
+    "U18M",
+    "U21M"
+   ],
+   "notas": "Entrena en el Polideportivo Vitoria Gasteiz de Nejapa. Recibe a todo jugador de 16 años en adelante para U18 y U21 masculino: quien quiera puede acercarse a entrenar, con disciplina, constancia y amor al baloncesto. También tiene un equipo femenino U21 que no está inscrito en torneos de fesabal. Contacto: Instagram @nejapabc_. Según el club.",
    "resena": "Club de Nejapa que, según su Instagram, tiene equipo U21 y también una academia para las categorías inferiores. En el Clausura 2026 compite en U18 y U21 masculino. Una opción para que los jóvenes de la zona sigan jugando y creciendo en el baloncesto de competencia.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
-    "Instagram @nejapabc_ (bio, 2026-12-16): «nejapa BC representando en sub 21 y también nuestra academia en inferiores»"
+    "Instagram @nejapabc_ (bio, 2026-12-16): «nejapa BC representando en sub 21 y también nuestra academia en inferiores»",
+    "Mensaje del club a @bkbfanssv (2026-12-24)"
    ],
    "slug": "nejapa",
    "logo": "assets/academias/logos/nejapa.webp",
