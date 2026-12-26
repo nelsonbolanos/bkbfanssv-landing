@@ -1796,21 +1796,25 @@
    "nombres_fesabal": [
     "WOLVES ACADEMY"
    ],
-   "municipio": null,
-   "departamento": null,
-   "lat": null,
-   "lng": null,
+   "municipio": "San Salvador",
+   "departamento": "San Salvador",
+   "lat": 13.71571,
+   "lng": -89.20814,
    "aproximado": false,
-   "precision": "municipio",
+   "precision": "sede",
    "instagram": [
     "academy_wolves_sv"
    ],
-   "buscando_jugadores": null,
-   "notas": "",
+   "buscando_jugadores": [
+    "U21M",
+    "U21F"
+   ],
+   "notas": "Entrena en el Parque El Roble, San Salvador, a un costado de la Universidad de El Salvador. Tiene las puertas abiertas para jugadoras y jugadores U21, femenino y masculino. Contacto: Instagram @academy_wolves_sv y teléfonos 6972-8008 o 7604-5650. Planea cambiar de sede en febrero; lo avisará. Según la academia.",
    "resena": "Wolves Academy compite en U21 masculino en el Clausura 2026, la última etapa de las Ligas de Desarrollo fesabal. Una opción para jóvenes que quieren seguir jugando baloncesto de competencia, entrenar con un grupo y prepararse para el salto al nivel mayor.",
    "resena_fuentes": [
     "fesabal Clausura 2026: categorías inscritas",
-    "Instagram @academy_wolves_sv (bio, 2026-12-16): «Sub 21 Masculino. Sub 21 Femenino»"
+    "Instagram @academy_wolves_sv (bio, 2026-12-16): «Sub 21 Masculino. Sub 21 Femenino»",
+    "Mensaje de la academia a @bkbfanssv (2026-12-26)"
    ],
    "slug": "wolves",
    "logo": "assets/academias/logos/wolves.webp",
