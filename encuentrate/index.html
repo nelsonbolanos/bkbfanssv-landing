@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Encuéntrate · Serie Internacional U23 · bkbfanssv</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <img src="logo-badge.png" alt="bkbfanssv" class="logo">
+  <div>
+    <h1>Encuéntrate</h1>
+    <p class="sub">Serie Internacional 2026 · U23</p>
+  </div>
+  <span class="pilot">PILOTO</span>
+</header>
+
+<main>
+  <section id="pick" class="card">
+    <p class="lead">¿Jugaste la Serie U23? Encuentra tus jugadas y dinos en cuáles sales tú.</p>
+    <div class="steps">
+      <div class="seg" id="cats"></div>
+      <select id="team" disabled><option>Elige tu equipo</option></select>
+      <select id="player" disabled><option>Elige tu nombre</option></select>
+    </div>
+    <p class="reward">⭐ Tus jugadas confirmadas entran a <b>tus clips</b> y a <b>tu resumen personal</b>.</p>
+  </section>
+
+  <section id="me" class="hidden">
+    <div class="who card">
+      <div>
+        <div class="name" id="pname"></div>
+        <div class="meta" id="pmeta"></div>
+      </div>
+      <div class="score"><b id="nconf">0</b><span>confirmadas</span></div>
+    </div>
+
+    <div class="stage card">
+      <div class="vwrap">
+        <div id="yt"></div>
+        <div id="tap" class="tap hidden"><span class="dot hidden" id="dot"></span></div>
+        <div class="vempty" id="vempty">Toca una jugada de la lista para verla</div>
+      </div>
+      <div class="cliphead" id="cliphead"></div>
+      <div class="vctl">
+        <button id="replay" title="Repetir">↺ Repetir</button>
+        <button id="early" title="Empezar 5 s antes">−5 s</button>
+        <button id="late" title="Seguir 5 s más">+5 s</button>
+        <button id="markbtn" class="ghost" title="Toca el video donde estás">📍 Marcar dónde estoy</button>
+      </div>
+      <p class="hint hidden" id="markhint">Pausa cuando te veas y toca encima de ti en el video.</p>
+      <div class="votes">
+        <button data-v="yes" class="yes">Soy yo</button>
+        <button data-v="no" class="no">No soy yo</button>
+        <button data-v="unseen" class="unseen">No se ve</button>
+      </div>
+      <div class="state" id="state"></div>
+    </div>
+
+    <div class="filters">
+      <label><input type="checkbox" id="near" checked> Incluir jugadas cercanas</label>
+      <span id="count"></span>
+    </div>
+    <div id="list"></div>
+
+    <section class="card send">
+      <h3>¿Tienes tu propio video?</h3>
+      <p>Mándanos tu video por DM de Instagram a <a href="https://instagram.com/bkbfanssv" target="_blank" rel="noopener">@bkbfanssv</a>
+        con tu nombre, equipo y el partido. Lo revisamos y lo sumamos a tus jugadas.</p>
+    </section>
+    <button id="back" class="link">← Elegir otro jugador</button>
+  </section>
+</main>
+
+<footer>
+  Jugadas según las estadísticas oficiales de fesabal · Video: FESABAL Streaming.<br>
+  Cada «Soy yo» se valida con las estadísticas oficiales del partido.
+</footer>
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="app.js"></script>
+</body>
+</html>
