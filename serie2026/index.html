@@ -36,6 +36,11 @@
     .homenaje li { margin: .15rem 0; }
     .homenaje .src { color: var(--muted); font-size: .75rem; margin: .5rem 0 0; }
     .homenaje .src a { color: inherit; }
+    .t10 { display: grid; gap: .5rem; margin-top: .6rem; }
+    @media (min-width: 700px) { .t10 { grid-template-columns: 1fr 1fr; } }
+    .t10 .it { background: var(--panel); border: 1px solid var(--line); border-radius: .7rem; padding: .6rem .75rem; }
+    .t10 .it b { display: block; font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); }
+    .t10 .it span { display: block; font-size: .92rem; margin: .15rem 0 .45rem; overflow-wrap: anywhere; }
     .upd b { color: var(--ink); font-weight: 700; }
     .bar { position: sticky; top: 58px; z-index: 5; background: rgba(11,16,32,.94); backdrop-filter: blur(10px); margin: 0 calc(-1 * var(--pad)); padding: .6rem var(--pad) .55rem; border-bottom: 1px solid var(--line); }
     .row { display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; }
@@ -157,6 +162,12 @@
       <h2>Reel y corte de cada partido · $25 pago único</h2>
       <p class="hs">Reel 9:16 y corte 16:9 de cada partido con video, más post y story de cada partido con sus estadísticas oficiales. En español e inglés.</p>
       <p class="hr"><a href="/pedido.html?plan=serie2026" data-umami-event="pedir_plan" data-umami-event-plan="serie2026" style="color:var(--pink)">▶ Pedir los highlights de la Serie</a></p>
+    </section>
+    <section class="homenaje" id="top10" aria-label="Top 10 de la Serie" hidden>
+      <p class="hk">🔥 Top 10 de la Serie</p>
+      <h2>Las 10 mejores jugadas de cada día y su ganador</h2>
+      <p class="hs">Un reel por día con las 10 mejores jugadas, y el reel de la jugada ganadora según los votos.</p>
+      <div class="t10" id="top10-list"></div>
     </section>
     <section class="homenaje" id="homenaje" aria-label="Ficha homenaje a José Roberto Carrillo Schlenker">
       <p class="hk" id="homenaje-evento">🏀 Homenaje · Vie 18 dic · 6:00 p.m. · Cancha 3, Gimnasio Nacional José Adolfo Pineda</p>
@@ -286,6 +297,14 @@
     var o = new Date(w.getTime() - 6 * 3600e3), hh = o.getUTCHours(), mm = ('0' + o.getUTCMinutes()).slice(-2);
     var live = D.games.filter(function (g) { return g.st === 'en_curso'; }).length;
     $('upd').innerHTML = 'Actualizado <b>' + DOW[o.getUTCDay()] + ' ' + o.getUTCDate() + ' · ' + h12(hh + ':' + mm) + '</b>' + (live ? ' · ' + live + ' en juego' : '') + ' · estadísticas oficiales de fesabal';
+  }
+
+  function renderTop10() {
+    var T = (D.top10 || []).slice().sort(function (a, b) { return a.dia - b.dia || (a.tipo === 'ganador') - (b.tipo === 'ganador'); });
+    $('top10').hidden = !T.length;
+    $('top10-list').innerHTML = T.map(function (r) {
+      return '<div class="it"><b>' + (r.tipo === 'ganador' ? '🏆 Ganador día ' : 'Top 10 · Día ') + esc(r.dia) + '</b><span>' + esc(r.titulo) + '</span><a class="reel" href="' + esc(r.url) + '" target="_blank" rel="noopener" data-umami-event="serie_top10" data-umami-event-dia="' + esc(r.dia + '-' + r.tipo) + '">▶ Ver reel</a></div>';
+    }).join('');
   }
 
   function match(g) {
@@ -423,7 +442,7 @@
 
   function load(first) {
     return fetch('/data/serie-2026.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
-      D = j; if (first) { setup(); fillTeams(); focusGame(); } else fillTeams(); upd(); render();
+      D = j; if (first) { setup(); fillTeams(); focusGame(); } else fillTeams(); upd(); renderTop10(); render();
     }).catch(function () { if (first) $('upd').textContent = 'No se pudieron cargar los datos. Intenta de nuevo en un momento.'; });
   }
 
